@@ -1,0 +1,166 @@
+{
+  "id": 279,
+  "slug": "como-calcular-cuantos-metros-de-hilo-necesita-una-prenda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Cómo Calcular Cuántos Metros de Hilo Consume Cada Tipo de Prenda",
+  "metaDescription": "Guía práctica sobre cuantos metros de hilo lleva una prenda: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "cuantos metros de hilo lleva una prenda",
+  "secondaryKeywords": [
+    "cuantos metros de hilo lleva una prenda guia",
+    "cuantos metros de hilo lleva una prenda paso a paso",
+    "cuantos metros de hilo lleva una prenda costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"cuantos metros de hilo lleva una prenda\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Coats Moon Pack Conos"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1188,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H · ELx705",
+    "needleSize": "75/11 a 90/14",
+    "pointType": "Universal / Stretch / Jeans",
+    "fabricMatch": "Camisas, pantalones, vestidos, sudaderas y ropa de hogar"
+  },
+  "directAnswer": "Una puntada recta estándar consume unos 2,5 metros de hilo por cada metro de costura (sumando hilo superior y canilla), mientras que un zigzag consume de 4 a 5 metros y una remalladora overlock de 4 hilos dispara el gasto a 14-18 metros por cada metro cosido. Así, un pantalón vaquero o camisa en máquina plana gasta entre 90 y 150 metros de hilo, pero si se remalla completo supera los 350 metros totales.",
+  "recommendedProduct": {
+    "badge": "Stock inteligente para taller",
+    "title": "Coats Moon Pack Conos Poliéster 1.000 Yardas (Colores Básicos)",
+    "subtitle": "Conos de 914 metros ideales para no quedarte a medias en remalladora, cortinas o confección en serie",
+    "features": [
+      "Cada cono rinde más de 9 carretes domésticos estándar de 100 metros",
+      "Calibre 120s versátil para sobrehilar en overlock y coser proyectos grandes",
+      "Tonos esenciales (blanco, negro, crudo, marino) listos para cualquier prenda"
+    ],
+    "queryES": "Coats Moon conos hilo poliester pack",
+    "queryUS": "Coats Moon polyester thread cones set",
+    "ctaLabel": "Ver conos Coats Moon en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué un metro de costura nunca equivale a un metro de hilo",
+      "level": 2,
+      "paragraphs": [
+        "Quedarse sin hilo a falta de medio dobladillo en un color exacto es una de las frustraciones más habituales al coser. Muchos principiantes miden las costuras del patrón con la cinta métrica pensando que con un carrete de 100 metros les sobrará para dos prendas, sin contar con la geometría tridimensional de la puntada.",
+        "En una máquina de pespunte recto normal, el hilo superior baja hasta el centro de la tela, enlaza con el hilo de la canilla y vuelve a subir. Eso significa que para avanzar un metro lineal en tela plana de grosor medio se consumen aproximadamente 2,5 metros de hilo entre arriba y abajo (alrededor de 1,3 m arriba y 1,2 m en la bobina). En tejidos gruesos como vaquero o abrigos con guata, ese factor sube a 3 metros de hilo por cada metro cosido."
+      ]
+    },
+    {
+      "heading": "El factor multiplicador de la remalladora (overlock) y el zigzag",
+      "level": 2,
+      "paragraphs": [
+        "Si sobrehilas bordes con el zigzag de tu máquina doméstica para que no se deshilachen, el consumo se duplica frente a la puntada recta porque el hilo recorre diagonales continuas de lado a lado: calcula entre 4,5 y 5,5 metros de hilo por cada metro de borde sobrehilado.",
+        "Cuando entra en juego una remalladora overlock, la cifra se multiplica de forma espectacular. Una overlock de 3 hilos consume unos 10 a 12 metros de hilo por cada metro de tela (la mayor parte en los dos áncoras superior e inferior), mientras que una overlock de 4 hilos en camisetas o sudaderas gasta entre 14 y 18 metros por cada metro cosido. A eso hay que añadir el desperdicio natural de las cadenetas al entrar y salir de cada pieza."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de taller",
+        "text": "Para saber si te llega un carrete de 100 metros en máquina plana: mide el total de metros de costura de tu prenda, multiplícalo por 2,8 (si vas a sobrehilar con zigzag o hacer pespuntes, multiplica por 4) y añade un 15 % de margen para pruebas y remates."
+      }
+    },
+    {
+      "heading": "Tabla de consumo aproximado por tipo de prenda (máquina plana vs overlock)",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta tabla orientativa para calcular de antemano si te basta con un carrete de 100 metros, necesitas uno de 200-500 metros o conviene comprar conos:"
+      ],
+      "table": {
+        "caption": "Consumo estimado de hilo en metros según el tipo de prenda y máquina empleada",
+        "headers": [
+          "Prenda o proyecto",
+          "Solo máquina plana (recta)",
+          "Plana + sobrehilado zigzag",
+          "Confección en Overlock 4 hilos"
+        ],
+        "rows": [
+          [
+            "Camiseta básica de manga corta",
+            "50 - 70 m (triple recta)",
+            "110 - 140 m",
+            "180 - 240 m totales"
+          ],
+          [
+            "Camisa de vestir con puños y ojales",
+            "110 - 150 m",
+            "190 - 240 m",
+            "300 - 380 m totales"
+          ],
+          [
+            "Pantalón vaquero o chino",
+            "130 - 180 m (más torzal)",
+            "220 - 280 m",
+            "350 - 450 m totales"
+          ],
+          [
+            "Vestido amplio con falda fruncida",
+            "140 - 200 m",
+            "260 - 340 m",
+            "420 - 550 m totales"
+          ],
+          [
+            "Sudadera con capucha y bolsillo",
+            "90 - 120 m",
+            "180 - 230 m",
+            "320 - 420 m totales"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuántos metros caben en una canilla doméstica estándar",
+      "level": 2,
+      "paragraphs": [
+        "Otro cálculo muy práctico en el taller es saber cuánto rinde una sola canilla (bobina Clase 15) llena antes de tener que parar a redevanar. Con hilo de poliéster estándar calibre No. 100 (Tex 30) como Gütermann Coselotodo, una bobina Clase 15 llena por completo almacena entre 55 y 70 metros de hilo.",
+        "Teniendo en cuenta que el hilo de la canilla aporta aproximadamente la mitad del consumo en una puntada recta equilibrada, una sola bobina bien devanada te alcanzará para coser unos 40 a 50 metros lineales de costura recta continua. Si vas a coser cortinas largas, una falda de capa entera o un edredón de patchwork, devana dos o tres canillas antes de sentarte a la máquina."
+      ],
+      "bullets": [
+        "Hilo grueso (Tex 70 / torzal de vaquero): en una canilla Clase 15 solo caben unos 20-25 metros.",
+        "Hilo fino de bordado en bobina (#60 / #90): caben hasta 100-120 metros en la misma canilla.",
+        "En remalladora overlock, los dos áncoras consumen aproximadamente el 70 % del hilo total y las dos agujas el 30 % restante."
+      ]
+    },
+    {
+      "heading": "Cómo ahorrar hilo sin comprometer la resistencia de las costuras",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no conviene escatimar puntadas en zonas de tensión (como tiros o sisas), sí puedes optimizar el gasto de hilo con buenos hábitos. El primero es ajustar la longitud de puntada: una puntada de 1,8 mm consume un 35 % más de hilo que una de 2,5 mm sin aportar más resistencia en telas medias.",
+        "En segundo lugar, cuando uses la remalladora en un color muy especial y solo tengas un carrete caro, pon el color exacto únicamente en la aguja izquierda y en el áncora superior (que son los visibles si se abre un poco la costura o por el derecho), y rellena el áncora inferior y la aguja derecha con conos neutros de blanco, crudo o negro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un carrete de 100 metros alcanza para hacer un vestido completo?",
+      "answer": "Si el vestido es sencillo y no lleva falda muy ancha ni sobrehilado en zigzag (porque usas costura francesa o remalladora aparte), un carrete de 100 m suele llegar muy justo. Si vas a sobrehilar todos los márgenes con zigzag, compra al menos un carrete de 200 m o dos de 100 m."
+    },
+    {
+      "question": "¿Por qué la remalladora gasta muchísimo más hilo en los áncoras que en las agujas?",
+      "answer": "Porque los hilos de los áncoras tienen que envolver por completo el grosor del borde de la tela formando bucles anchos por arriba y por abajo, mientras que los hilos de las agujas atraviesan la tela en línea casi recta."
+    },
+    {
+      "question": "¿Cuántos metros de hilo necesito para hacer dos cortinas largas?",
+      "answer": "Un par de cortinas de 2,5 metros de alto con dobladillos laterales y bajo ancho en máquina plana recta suelen consumir entre 80 y 120 metros de hilo, por lo que conviene comprar directamente un carrete de 200 o 500 metros."
+    },
+    {
+      "question": "¿Gasta más hilo una puntada elástica triple recta que una recta normal?",
+      "answer": "Sí, exactamente el triple: la máquina da dos pasos hacia delante y uno hacia atrás en cada avance, consumiendo alrededor de 7,5 metros de hilo por cada metro lineal de costura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+    "tabla-maestra-compatibilidad-hilo-aguja-y-tela"
+  ]
+}

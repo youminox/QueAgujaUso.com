@@ -1,0 +1,168 @@
+{
+  "id": 161,
+  "slug": "como-saber-si-la-maquina-de-coser-esta-fuera-de-tiempo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Saber si Tu Máquina de Coser Está Fuera de Tiempo (Desfasada)",
+  "metaDescription": "Guía práctica sobre maquina de coser fuera de tiempo sintomas: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "maquina de coser fuera de tiempo sintomas",
+  "secondaryKeywords": [
+    "maquina de coser fuera de tiempo sintomas guia",
+    "maquina de coser fuera de tiempo sintomas paso a paso",
+    "maquina de coser fuera de tiempo sintomas costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"maquina de coser fuera de tiempo sintomas\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (HAx1)",
+    "needleSize": "80/12 nueva para prueba",
+    "pointType": "Universal nueva (descartar aguja doblada)",
+    "fabricMatch": "Comprobación de sincronización barra de aguja vs garfio"
+  },
+  "directAnswer": "Una máquina de coser está fuera de tiempo (desincronizada) cuando la punta del garfio inferior no pasa justo por encima del ojo de la aguja en el momento en que esta empieza a subir tras su punto más bajo. Los síntomas claros son puntadas completamente ausentes en telas normales, ruidos metálicos de choque en el portabobinas o rotura instantánea de la aguja nueva al hacer zigzag.",
+  "recommendedProduct": {
+    "badge": "Prueba diagnóstica",
+    "title": "Schmetz Universal 130/705 H (Pack 80/12)",
+    "subtitle": "Agujas alemanas rectas de precisión para verificar si el fallo es de sincronización o de aguja doblada",
+    "features": [
+      "Vástago perfectamente recto para realizar la prueba visual de tiempo sin desviaciones",
+      "Calibre estándar 80/12 ideal para comprobar la costura en algodón de prueba",
+      "Talón plano 130/705 H compatible con garfios rotativos horizontales y oscilantes verticales"
+    ],
+    "queryES": "Schmetz Universal 80 12 agujas maquina coser",
+    "queryUS": "Schmetz Universal 80/12 sewing machine needles",
+    "ctaLabel": "Ver Schmetz 80/12 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué significa realmente que una máquina esté fuera de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "En una máquina de coser, dos piezas deben moverse en sincronía absoluta: la barra vertical que sostiene la aguja y el garfio giratorio u oscilante que sujeta la canilla inferior. Para que se forme una puntada, la aguja debe bajar hasta el fondo, iniciar su subida unos 2 a 2,5 milímetros para que se forme el bucle de hilo detrás del ojo, y justo en ese instante la punta afilada del garfio debe pasar rozando el rebaje de la aguja para capturar ese bucle.",
+        "Cuando la máquina sufre un golpe fuerte —por ejemplo, al tirar de un vaquero grueso mientras la aguja está clavada o tras chocar con un alfiler metálico o el borde del prensatelas—, el eje del garfio o la barra de aguja pueden deslizarse unas décimas de milímetro. Ese mínimo desfase rompe la coordinación y la máquina queda 'fuera de tiempo'."
+      ]
+    },
+    {
+      "heading": "Descarta primero los falsos positivos antes de llevarla al taller",
+      "level": 2,
+      "paragraphs": [
+        "Antes de asumir que tu máquina necesita una reparación técnica, debes saber que el 85 % de las veces que alguien cree que su máquina está fuera de tiempo, el problema es simplemente una aguja ligeramente doblada, mal insertada hasta el tope o del tipo incorrecto para el tejido.",
+        "Realiza siempre estas cuatro comprobaciones previas sobre un trozo de algodón plano (popelín o sábana vieja):"
+      ],
+      "bullets": [
+        "Instala una aguja Schmetz Universal 80/12 completamente nueva, empujándola hasta el tope superior con la cara plana hacia atrás.",
+        "Reenhebra por completo el hilo superior con el prensatelas arriba y vuelve a colocar la canilla comprobando su sentido de giro.",
+        "Limpia con un pincel toda la pelusa acumulada debajo de la placa de agujas y alrededor del portabobinas.",
+        "Prueba puntada recta estándar (largo 2,5 mm) sobre dos capas de algodón normal, sin estirar la tela."
+      ]
+    },
+    {
+      "heading": "Cómo hacer la prueba visual de sincronización en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Si tras montar una aguja nueva sobre algodón normal la máquina sigue sin hacer puntadas o golpea abajo, puedes comprobar visualmente si está fuera de tiempo sin necesidad de herramientas especiales. Retira el prensatelas, quita los dos tornillos de la placa metálica de agujas y extrae la canilla y el portabobinas (o la cápsula negra en garfios horizontales).",
+        "Gira el volante lentamente hacia ti observando la punta de la aguja y la punta metálica del garfio inferior. En puntada recta centrada, la aguja debe llegar a su punto más bajo y comenzar a subir: justo cuando ha subido unos 2 milímetros, la punta del garfio debe pasar exactamente por detrás de la aguja, entre 0,5 y 1 milímetro por encima del ojo (justo en el rebaje). Si el garfio pasa por debajo del ojo, demasiado arriba del rebaje o choca contra el acero de la aguja, la máquina está desfasada."
+      ],
+      "callout": {
+        "label": "Prueba clave en zigzag ancho",
+        "text": "Pon la máquina en el zigzag más ancho (5 mm o 7 mm) y gira el volante despacio a mano. El garfio debe enlazar correctamente tanto cuando la aguja baja en el extremo izquierdo como en el extremo derecho. Si solo falla en el lado derecho, hay un desfase leve de tiempo."
+      }
+    },
+    {
+      "heading": "Tabla de síntomas: ¿está fuera de tiempo o es otro fallo?",
+      "level": 2,
+      "paragraphs": [
+        "Distinguir un problema de sincronización de un atasco de tensión o de una aguja inadecuada te ahorra viajes innecesarios al servicio técnico.",
+        "Compara lo que hace tu máquina con esta tabla diagnóstica:"
+      ],
+      "table": {
+        "caption": "Diferencias entre máquina fuera de tiempo y fallos comunes de costura",
+        "headers": [
+          "Síntoma observado",
+          "¿Es fuera de tiempo?",
+          "Causa real más probable",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "No cose nada ni en algodón con aguja nueva",
+            "Muy probable",
+            "Garfio desfasado respecto al ojo de la aguja",
+            "Comprobar visualmente sin placa y llevar a taller"
+          ],
+          [
+            "Golpe metálico seco al girar a mano sin tela",
+            "Sí (o barra movida)",
+            "La punta del garfio o la aguja chocan contra el metal",
+            "No forzar el motor; revisar altura de barra o garfio"
+          ],
+          [
+            "Salta puntadas solo en licra o costuras gruesas",
+            "No",
+            "Aguja inadecuada (falta Stretch o calibre 90/14)",
+            "Cambiar a aguja Stretch 75/11 o Jeans 90/14"
+          ],
+          [
+            "Hace nidos enormes debajo pero sí enlaza",
+            "No",
+            "Enhebrado con prensatelas bajado o canilla mal puesta",
+            "Reenhebrar arriba con prensatelas subido"
+          ],
+          [
+            "Solo salta en el lado derecho del zigzag",
+            "Posible desfase leve",
+            "Tiempo muy ajustado al límite o aguja algo torcida",
+            "Probar aguja nueva; si persiste, calibrar garfio"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué suele ser mejor acudir al técnico en máquinas modernas",
+      "level": 2,
+      "paragraphs": [
+        "En máquinas mecánicas antiguas totalmente metálicas con correa o engranajes accesibles, un usuario habilidoso puede aflojar los prisioneros del eje del garfio y recalibrar la distancia siguiendo un manual de servicio. Sin embargo, en la mayoría de máquinas domésticas actuales —especialmente computarizadas con carcasas selladas y engranajes helicoidales—, acceder al eje exige desmontar media carcasa y ajustar tolerancias de 0,05 milímetros entre la aguja y el garfio.",
+        "Un ajuste impreciso en casa puede hacer que la punta del garfio roce la aguja y la rompa a alta velocidad, o que quede demasiado lejos y siga saltando puntadas. Si la prueba visual confirma el desfase, un servicio técnico autorizado lo recalibra en menos de una hora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta arreglar una máquina de coser fuera de tiempo?",
+      "answer": "Una puesta a punto con recalibración de tiempo en un servicio técnico suele costar entre 45 € y 85 € en España (o 60 $ - 110 $ USD), dependiendo de si hay que sustituir algún engranaje plástico dañado o la cápsula del portabobinas."
+    },
+    {
+      "question": "¿Qué provoca con más frecuencia que una máquina se salga de tiempo?",
+      "answer": "Tirar con fuerza de la tela por detrás mientras la aguja está clavada (doblando la barra o forzando el eje), intentar coser varias capas de cuero o vaquero a toda velocidad con aguja fina, o un choque directo contra un alfiler grueso."
+    },
+    {
+      "question": "¿Puede la barra de aguja haber subido en lugar de moverse el garfio?",
+      "answer": "Sí. En muchas máquinas modernas diseñadas con embragues de seguridad, un golpe fuerte hacia arriba desplaza la altura de la barra de aguja antes de romper los engranajes del garfio. El síntoma es idéntico y requiere volver a situar la barra a su altura de fábrica."
+    },
+    {
+      "question": "¿Si la máquina cose bien en recta pero falla en zigzag, está fuera de tiempo?",
+      "answer": "Puede estar ligeramente fuera de tiempo o tener la caja del portabobinas marcada por pinchazos de aguja. Si ya probaste una aguja nueva 80/12 y sigue saltando sistemáticamente el lado derecho del zigzag, conviene revisarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

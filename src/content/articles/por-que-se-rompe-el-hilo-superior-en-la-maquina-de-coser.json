@@ -1,0 +1,163 @@
+{
+  "id": 61,
+  "slug": "por-que-se-rompe-el-hilo-superior-en-la-maquina-de-coser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Por Qué Se Rompe el Hilo Superior al Coser: Diagnóstico Rápido",
+  "metaDescription": "Guía práctica sobre por que se rompe el hilo superior maquina coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "por que se rompe el hilo superior maquina coser",
+  "secondaryKeywords": [
+    "por que se rompe el hilo superior maquina coser guia",
+    "por que se rompe el hilo superior maquina coser paso a paso",
+    "por que se rompe el hilo superior maquina coser costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"por que se rompe el hilo superior maquina coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Coselotodo",
+    "Schmetz Topstitch 90/14"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1296,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "80/12 a 100/16 (o Topstitch 90/14)",
+    "pointType": "Universal o Topstitch (ojo ampliado)",
+    "fabricMatch": "Diagnóstico de tensión y fricción en todo tejido"
+  },
+  "directAnswer": "El hilo superior se rompe en la máquina de coser por cuatro causas principales: tensión superior excesiva, enhebrado incorrecto fuera del tirahilos o con el prensatelas bajado, aguja despuntada o demasiado fina para el grosor del hilo, e hilo envejecido o de baja calidad que se deshilacha por fricción. Revisa primero la ruleta de tensión (déjala entre 3 y 5), vuelve a enhebrar con el prensatelas arriba y sustituye la aguja.",
+  "recommendedProduct": {
+    "badge": "Solución de taller",
+    "title": "Hilo Gütermann Coselotodo 100% Poliéster",
+    "subtitle": "Hilo de filamento continuo sin pelusa ni nudos para evitar roturas por fricción en máquinas domésticas",
+    "features": [
+      "Alta resistencia a la tracción y paso suave por los discos de tensión",
+      "No suelta pelusa que obstruya el garfio ni el portacanillas",
+      "Compatible con agujas 70/10, 80/12 y 90/14 en todo tipo de costuras"
+    ],
+    "queryES": "Gutermann Coselotodo pack hilos maquina coser",
+    "queryUS": "Gutermann Sew All polyester thread set",
+    "ctaLabel": "Ver hilos Gütermann en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Protocolo de 60 segundos para frenar las roturas de hilo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el hilo superior se parte en mitad de una costura, la reacción instintiva suele ser girar la ruleta de tensión sin orden. Sin embargo, el 70% de las roturas se resuelven siguiendo un orden lógico de comprobación desde el carrete hasta la aguja.",
+        "Antes de tocar tornillos o desmontar la placa de aguja, detén la máquina, corta los restos de hilo atrapados y aplica estas cuatro comprobaciones rápidas:"
+      ],
+      "bullets": [
+        "Sube el prensatelas por completo y vuelve a enhebrar el recorrido superior desde el principio; si enhebras con el prensatelas bajado, los discos de tensión están cerrados y el hilo queda flotando fuera de ellos.",
+        "Comprueba que el hilo pasa por el ojal de la palanca tirahilos (la pieza metálica que sube y baja) y por la guía situada justo encima de la aguja.",
+        "Verifica que el carrete gira libremente en el portacarretes y que el hilo no se ha enganchado en la muesca lateral de la bobina de plástico.",
+        "Coloca la ruleta de tensión superior en el valor neutro (habitualmente 4) y haz una prueba sobre un retal doble de algodón."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico según dónde y cómo se rompe el hilo",
+      "level": 2,
+      "paragraphs": [
+        "El aspecto de la punta del hilo roto revela exactamente qué pieza está provocando la rotura. Un corte seco y limpio indica tensión excesiva o una rebaba metálica cortante, mientras que un extremo deshilachado como un pincel delata rozamiento continuo en el ojo de la aguja o hilo en mal estado.",
+        "Consulta esta tabla para localizar el fallo exacto y aplicar la corrección adecuada:"
+      ],
+      "table": {
+        "caption": "Diagnóstico técnico de rotura del hilo superior según síntomas",
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Hilo deshilachado justo encima del ojo de la aguja",
+            "Aguja demasiado fina para el hilo o con el ojo rayado",
+            "Cambia a aguja nueva 90/14 o Schmetz Topstitch 90/14"
+          ],
+          [
+            "Rotura seca acompañada de puntada muy tirante",
+            "Tensión superior demasiado alta (números 6 a 9)",
+            "Baja el dial de tensión a 3,5 - 4,5 y prueba en retal"
+          ],
+          [
+            "El hilo se rompe al dar las primeras 3 o 4 puntadas",
+            "Hilo enganchado en el carrete o fuera del tirahilos",
+            "Reenhebra con prensatelas arriba y revisa el tope del carrete"
+          ],
+          [
+            "El hilo se parte al cruzar costuras gruesas o vaquero",
+            "Flexión de la aguja que golpea la chapa o garfio",
+            "Monta aguja Jeans 100/16 y reduce la velocidad"
+          ],
+          [
+            "Roturas aleatorias tras golpear un alfiler",
+            "Rebaba metálica en la placa de aguja o en el garfio",
+            "Pule suavemente con lija de agua muy fina (grano 1000) o revisa en taller"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El papel oculto del ojo de la aguja y el hilo envejecido",
+      "level": 2,
+      "paragraphs": [
+        "Cada puntada obliga al hilo superior a atravesar el ojo de la aguja dos veces hacia arriba y hacia abajo a gran velocidad. Si estás utilizando un hilo decorativo, metalizado o de pespunte grueso con una aguja estándar 70/10 u 80/12, la fricción dentro del ojo deshace la torsión del hilo en pocos centímetros hasta partirlo.",
+        "Para hilos más gruesos o delicados, la solución más efectiva es montar una aguja Schmetz Topstitch 90/14, diseñada con un ojo alargado y una ranura frontal más profunda que protege el hilo al entrar en la tela. También conviene desconfiar de carretes antiguos heredados o hilos muy económicos de bazar: el algodón viejo pierde elasticidad con la humedad y la luz, y los hilos baratos tienen nudos microscópicos que se traban en los discos de tensión."
+      ],
+      "callout": {
+        "label": "Prueba rápida del hilo",
+        "text": "Toma unos 30 centímetros del carrete entre las manos y da un tirón seco pero moderado. Si el hilo se rompe con facilidad sin ofrecer resistencia elástica, está pasado y se partirá continuamente en la máquina."
+      }
+    },
+    {
+      "heading": "Cómo revisar la placa de aguja y el garfio por si hay rebabas",
+      "level": 2,
+      "paragraphs": [
+        "Si ya cambiaste el hilo, montaste una aguja nueva de calidad y bajaste la tensión, pero el hilo sigue cortándose de forma limpia cada pocos centímetros, inspecciona la zona inferior. Cuando una aguja choca contra un alfiler o tira de la tela hacia ti mientras coses, la punta puede crear una diminuta muesca afilada en el orificio de la chapa metálica o en el borde del portacanillas.",
+        "Desmonta la placa de aguja siguiendo el manual de tu máquina y pasa la yema del dedo o una media de nailon fina por el borde del orificio central y por la parte superior del garfio. Si notas un enganchón en la media o un relieve áspero al tacto, esa rebaba está actuando como una cuchilla sobre el hilo superior. Una pasada muy suave con lija de agua grano 1000 o 1200 devuelve la suavidad al metal."
+      ]
+    },
+    {
+      "heading": "Ajustes preventivos en el portacarretes y la posición de la aguja",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que suele pasar desapercibido es la orientación del carrete y el tamaño del tope plástico. En máquinas horizontales, el hilo debe desenrollarse desde la parte inferior del carrete sin rozar el borde plástico del tope; si usas un tope más pequeño que el diámetro del carrete, el hilo puede engancharse en la ranura de sujeción de la bobina y provocar un tirón brusco que parte el hilo al instante.",
+        "Por último, comprueba siempre que la aguja está insertada hasta el fondo del tope superior con la cara plana mirando hacia atrás (o hacia el lado indicado en máquinas de carga lateral). Una aguja colocada unos milímetros más abajo o ligeramente girada altera el sincronismo con el garfio y somete al hilo superior a tirones irregulares en cada lazada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué número debe estar la tensión superior para que no se rompa el hilo?",
+      "answer": "En la mayoría de máquinas domésticas (Singer, Brother, Alfa, Janome), el rango normal para algodón medio con hilo estándar se sitúa entre 3,5 y 5. Si subes por encima de 6 o 7 sin necesidad, la presión de los discos puede partir el hilo."
+    },
+    {
+      "question": "¿Por qué se rompe el hilo solo cuando coso en zigzag o puntadas elásticas?",
+      "answer": "Al hacer zigzag la aguja se desplaza lateralmente y recorre más hilo en cada puntada. Si la aguja está ligeramente doblada o la tensión está alta, el hilo roza con más fuerza en el orificio de la placa o en el ojo de la aguja y se parte."
+    },
+    {
+      "question": "¿Influye el hilo de la canilla en que se rompa el hilo superior?",
+      "answer": "Indirectamente sí. Si la canilla está mal devanada (floja o con bucles) o el portacanillas tiene pelusa acumulada en el muelle de tensión, el hilo inferior se frena y genera tirones que terminan rompiendo el hilo superior."
+    },
+    {
+      "question": "¿Qué hago si el hilo se rompe justo después de hacer un ojal o rematar?",
+      "answer": "Asegúrate de girar el volante ligeramente hacia ti al terminar la costura para que la palanca tirahilos quede en su punto más alto antes de levantar el prensatelas y tirar de la tela. Si tiras con el tirahilos abajo, fuerzas el hilo y la aguja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": 83,
+  "slug": "como-coser-telas-elasticas-sin-remalladora-en-maquina-normal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Coser Telas Elásticas en Máquina Normal sin Remalladora",
+  "metaDescription": "Guía práctica sobre como coser telas elasticas sin remalladora: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como coser telas elasticas sin remalladora",
+  "secondaryKeywords": [
+    "como coser telas elasticas sin remalladora guia",
+    "como coser telas elasticas sin remalladora paso a paso",
+    "como coser telas elasticas sin remalladora costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como coser telas elasticas sin remalladora\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Stretch 75/11",
+    "Gütermann Maraflex"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 993,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-S / H-SUK",
+    "needleSize": "75/11 o 90/14",
+    "pointType": "Stretch (licra) o Jersey (algodón elástico)",
+    "fabricMatch": "Camisetas, mallas, sudadera, ropa interior y baño"
+  },
+  "directAnswer": "Sí puedes coser telas elásticas con acabado limpio en una máquina de coser normal sin remalladora. Solo necesitas tres ajustes obligatorios: montar una aguja Stretch 75/11 o Jersey 80/12 (nunca Universal), seleccionar una puntada que ceda (zigzag estrecho de 0,5-1 mm o puntada elástica triple) y evitar estirar la tela al coser. Para dobladillos invisibles sin ondas, la aguja doble Stretch o el hilo elástico Gütermann Maraflex dan resultados de tienda.",
+  "recommendedProduct": {
+    "badge": "Combo ganador",
+    "title": "Schmetz Stretch 75/11 + Hilo Elástico Gütermann Maraflex",
+    "subtitle": "La combinación exacta para coser punto y licra en máquina doméstica sin que revienten las costuras",
+    "features": [
+      "La aguja Stretch 75/11 evita saltos de puntada en licra y spandex",
+      "El hilo Maraflex permite coser incluso con puntada recta sin que se rompa al estirar",
+      "Compatible con cualquier máquina doméstica básica Singer, Brother, Alfa o Janome"
+    ],
+    "queryES": "Schmetz Stretch 75 11 y Gutermann Maraflex",
+    "queryUS": "Schmetz Stretch 75/11 Gutermann Maraflex thread",
+    "ctaLabel": "Ver Schmetz Stretch y Maraflex en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué no hace falta remalladora para coser camisetas, mallas y sudaderas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una remalladora overlock agiliza mucho la confección en serie, una máquina de coser doméstica convencional —incluso una mecánica sencilla de 9 o 12 puntadas— puede coser prácticamente cualquier prenda de punto. La ventaja adicional de los tejidos de punto (como el jersey de algodón, la felpa de sudadera o la licra) es que no se deshilachan al cortarlos, por lo que ni siquiera necesitas sobrehilar los márgenes interiores.",
+        "El único requisito real es que la costura acompañe la elasticidad de la prenda sin partirse al ponértela, y que la tela no salga estirada y ondulada como una lechuga."
+      ]
+    },
+    {
+      "heading": "Tabla de agujas y puntadas elásticas en máquina convencional",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas coser una camiseta de punto con puntada recta normal y poliéster estándar, en cuanto estires el escote escucharás un chasquido y el hilo se romperá. Para evitarlo, tienes cuatro opciones de puntada disponibles en casi cualquier máquina:",
+        "Elige la combinación de aguja y puntada según la zona de la prenda:"
+      ],
+      "table": {
+        "caption": "Guía de costura elástica en máquina de coser doméstica sin remalladora",
+        "headers": [
+          "Zona o tipo de tela",
+          "Aguja recomendada",
+          "Puntada en máquina normal",
+          "Ajuste en mm"
+        ],
+        "rows": [
+          [
+            "Costura lateral de camiseta (jersey algodón)",
+            "Jersey (SUK) 80/12 o Stretch 75/11",
+            "Zigzag estrecho o puntada rayo",
+            "Ancho 0,8 mm / Largo 2,5 mm"
+          ],
+          [
+            "Ropa de baño, mallas y licra muy elástica",
+            "Stretch 75/11",
+            "Zigzag de 3 pasos o puntada rayo",
+            "Ancho 3-4 mm / Largo 1,5-2,0 mm"
+          ],
+          [
+            "Dobladillo de bajo y mangas (efecto recubridora)",
+            "Aguja doble Stretch 4,0/75",
+            "Puntada recta (con 2 hilos arriba)",
+            "Largo 3,0 mm / Ancho 0 mm"
+          ],
+          [
+            "Sudadera gruesa (felpa perchada)",
+            "Stretch o Jersey 90/14",
+            "Triple recta elástica o falso overlock",
+            "Largo 2,5 - 3,0 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco del hilo elástico Maraflex y la aguja doble para dobladillos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu máquina no tiene puntada de rayo ni falso overlock, o si odias el aspecto del zigzag en los dobladillos vistos, tienes dos soluciones modernas que funcionan en cualquier máquina doméstica:",
+        "Por un lado, la aguja doble Stretch (con separación de 4 mm y grosor 75/11): se coloca en el mismo soporte de aguja, se enhebra con dos carretes arriba y crea dos líneas rectas paralelas por el derecho y un zigzag elástico por el revés, imitando exactamente a una recubridora. Por otro lado, el hilo elástico Gütermann Maraflex (usado tanto arriba como en la canilla con tensión baja) permite coser en puntada recta normal obteniendo costuras que estiran sin romperse."
+      ],
+      "callout": {
+        "label": "Consejo de taller contra el efecto lechuga",
+        "text": "Nunca tires de la tela elástica mientras la máquina está cosiendo. Si tu máquina tiene regulador de presión del prensatelas, bájalo al mínimo; si no lo tiene, coloca una tira de papel de seda debajo del dobladillo o pega cinta de carrocero suave en la suela del pie para que no estire la prenda."
+      }
+    },
+    {
+      "heading": "Cómo evitar que la máquina se coma el borde de la tela al empezar",
+      "level": 2,
+      "paragraphs": [
+        "Las telas finas de punto tienen tendencia a meterse por el hueco ovalado de la placa de aguja justo en la primera puntada. Para evitar enredos y atascos desde el primer segundo:",
+        "Aplica estas cuatro costumbres rápidas:"
+      ],
+      "bullets": [
+        "Empieza a coser a 1 cm hacia dentro del borde (o sobre un retal pequeño previo) y luego haz un par de puntadas atrás.",
+        "Sujeta los cabos de hilo superior e inferior hacia atrás con los dedos durante las tres primeras puntadas.",
+        "Usa prensatelas de doble arrastre (walking foot) si coses rayas o cuadros en punto y no quieres que se descuadren.",
+        "Plancha con vapor las costuras terminadas sin arrastrar la plancha (solo apoyando y levantando) para asentar las ondas."
+      ]
+    },
+    {
+      "heading": "Cuándo evitar la puntada triple recta en telas finas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas máquinas domésticas incluyen la puntada elástica triple (dos pasos adelante y uno atrás). Aunque es muy resistente para tiros de pantalón deportivo o sudaderas gruesas, resulta casi imposible de descoser si te equivocas y tiende a estirar y ondular las camisetas finas de algodón o viscosa. En prendas ligeras, el zigzag estrecho (ancho 0,8 mm y largo 2,5 mm) o el hilo Maraflex ofrecen un resultado mucho más plano y rápido de corregir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor puntada para coser licra sin remalladora?",
+      "answer": "La mejor puntada para uniones de licra o bañadores es el zigzag estrecho (ancho 0,8-1 mm, largo 2,5 mm) o la puntada elástica en zigzag de tres pasos, siempre combinada con una aguja Stretch 75/11."
+    },
+    {
+      "question": "¿Se puede usar aguja doble en cualquier máquina de coser?",
+      "answer": "Sí, en cualquier máquina doméstica que tenga puntada zigzag (placa de aguja con ranura ancha y garfio frontal o rotativo estándar). Recuerda seleccionar únicamente puntada recta con ancho 0 mm para que las dos agujas no choquen contra la placa."
+    },
+    {
+      "question": "¿Por qué se me saltan puntadas al coser tela de camiseta?",
+      "answer": "Casi siempre ocurre por usar una aguja Universal en lugar de una aguja Stretch o Jersey (Ballpoint). La aguja Stretch tiene un rebaje especial en la caña que permite al garfio atrapar el hilo incluso cuando la tela elástica se adhiere ligeramente a la aguja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

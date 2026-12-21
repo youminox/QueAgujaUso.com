@@ -1,0 +1,166 @@
+{
+  "id": 291,
+  "slug": "como-coser-escotes-de-camiseta-con-rib-en-overlock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Calcular y Coser Cuellos de Rib en Camisetas con Overlock",
+  "metaDescription": "Guía práctica sobre como coser cuello rib camiseta en overlock: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como coser cuello rib camiseta en overlock",
+  "secondaryKeywords": [
+    "como coser cuello rib camiseta en overlock guia",
+    "como coser cuello rib camiseta en overlock paso a paso",
+    "como coser cuello rib camiseta en overlock costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como coser cuello rib camiseta en overlock\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz ELx705 SUK"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "ELx705 SUK / HAx1 SP (Remalladora 4 hilos)",
+    "needleSize": "80/12 (punto medio) o 90/14 (sudadera)",
+    "pointType": "Punta de bola media (SUK)",
+    "fabricMatch": "Camisetas de jersey, sudaderas, puños de canalé (rib) y licra"
+  },
+  "directAnswer": "Para coser un cuello de camiseta con rib o canalé en remalladora overlock sin que quede abombado ni ondulado, mide exactamente el contorno del escote terminado y corta la tira de rib entre un 80 % y un 85 % de esa medida (si el rib tiene poca elasticidad, usa un 88-90 %), más el margen de costura. Divide tanto el escote como la tira en cuartos, estira únicamente el rib (nunca la camiseta) mientras pasas la overlock de 4 hilos con diferencial en 1,0-1,2 y asienta con vapor al terminar.",
+  "recommendedProduct": {
+    "badge": "Agujas esenciales para overlock en punto",
+    "title": "Schmetz ELx705 SUK (Punta de Bola para Remalladora)",
+    "subtitle": "Agujas reforzadas con doble ranura y punta de bola para coser capas gruesas de canalé y jersey en overlock sin saltar puntadas",
+    "features": [
+      "Sistema ELx705 con doble ranura que evita saltos de puntada a alta velocidad",
+      "Punta de bola SUK que separa las mallas del canalé y la camiseta sin perforarlas",
+      "Compatible con la mayoría de remalladoras domésticas (Brother, Singer, Juki, Elna, Babylock)"
+    ],
+    "queryES": "Schmetz ELx705 SUK agujas remalladora",
+    "queryUS": "Schmetz ELx705 SUK serger needles",
+    "ctaLabel": "Ver agujas Schmetz ELx705 SUK en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "La regla matemática exacta para calcular el largo del rib",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno por el que un cuello de camiseta queda levantado y ondulado como una lechuga es cortar la tira de rib igual de larga que el escote, o guiarse a ojo sin medir el tejido real. La tira del cuello debe ir ligeramente tensada para recoger la curva del escote y obligarlo a pegarse plano al pecho y a la clavícula.",
+        "Para calcularlo sin fallos, mide con cinta métrica flexible el contorno completo de la abertura del escote de tu camiseta ya cerrada por ambos hombros (colocando la cinta de canto sobre la línea de costura). Multiplica esa cifra por el porcentaje de reducción adecuado según la elasticidad del canalé que vayas a usar, y añade al final 1,5 o 2 cm para la costura de cierre de la tira."
+      ]
+    },
+    {
+      "heading": "Tabla de porcentajes según el tipo de canalé o tela del cuello",
+      "level": 2,
+      "paragraphs": [
+        "No todos los tejidos de cuello recuperan igual. Un canalé 1x1 con elastano tiene mucha fuerza elástica y permite reducir al 80 %, mientras que si usas la misma tela de algodón sin elastano de la camiseta necesitas darle más holgura para que la cabeza pase cómoda:"
+      ],
+      "table": {
+        "caption": "Fórmula de cálculo de tira de cuello según elasticidad del tejido",
+        "headers": [
+          "Material de la tira del cuello",
+          "Porcentaje del escote",
+          "Ejemplo (escote de 50 cm)",
+          "Diferencial overlock"
+        ],
+        "rows": [
+          [
+            "Canalé / Rib con elastano (muy elástico)",
+            "78 % - 82 %",
+            "39 - 41 cm (+ 1,5 cm margen)",
+            "1,0 - 1,2"
+          ],
+          [
+            "Canalé 1x1 100 % algodón",
+            "83 % - 85 %",
+            "41,5 - 42,5 cm (+ 1,5 cm)",
+            "1,0 - 1,2"
+          ],
+          [
+            "Punto jersey con elastano (misma tela)",
+            "85 % - 88 %",
+            "42,5 - 44 cm (+ 1,5 cm)",
+            "1,0 - 1,3"
+          ],
+          [
+            "Punto jersey 100 % algodón (sin lycra)",
+            "88 % - 92 %",
+            "44 - 46 cm (+ 1,5 cm)",
+            "1,2 - 1,5"
+          ],
+          [
+            "Puño de sudadera grueso (French Terry)",
+            "82 % - 86 %",
+            "41 - 43 cm (+ 1,5 cm)",
+            "1,0"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo dividir en cuartos y sujetar con pinzas sin deformar el escote",
+      "level": 2,
+      "paragraphs": [
+        "Cierra primero la tira de rib en forma de anillo cosiendo sus extremos cortos derecho con derecho (en máquina plana o remalladora), abre la costura y dóblala a lo largo revés con revés formando un aro doble de unos 2 a 2,5 cm de ancho terminado.",
+        "Ahora divide tanto el aro de rib como el escote de la camiseta en cuatro partes exactas usando alfileres o pinzas Wonder Clips. Atención: el centro de la espalda y el centro del delantero son puntos fijos, pero los cuartos laterales de la camiseta NO siempre coinciden con las costuras de los hombros (porque el escote delantero es más profundo que el trasero). Dobla el escote haciendo coincidir los centros delantero y trasero para marcar los cuartos reales."
+      ],
+      "bullets": [
+        "Coloca la costura de unión del aro de rib en el centro trasero o junto a la costura del hombro izquierdo para ocultarla.",
+        "Si usas alfileres metálicos en la overlock, clávalos lejos del borde de corte para no chocar nunca contra la cuchilla.",
+        "Usa 4 pinzas Wonder Clips en los cuartos y añade 4 más en los puntos intermedios si el escote es muy amplio."
+      ]
+    },
+    {
+      "heading": "Técnica de costura en remalladora overlock (4 hilos)",
+      "level": 2,
+      "paragraphs": [
+        "Monta dos agujas Schmetz ELx705 SUK 80/12 y configura la overlock en puntada de seguridad de 4 hilos. Empieza a coser en el centro trasero o junto al hombro izquierdo colocando las tres capas alineadas (camiseta debajo + doble capa de rib encima) y asegurándote de que la cuchilla apenas recorte 1 o 2 mm de pelusa, sin comerse el ancho del cuello.",
+        "Mientras avanzas de una pinza a la siguiente, estira suavemente el aro de rib con ambas manos (sujetando por delante y por detrás del prensatelas) hasta que quede plano contra la camiseta, pero NUNCA estires la tela de la camiseta. Al completar la vuelta, solapa 1,5 cm sobre el inicio de la costura y desvía suavemente las telas hacia la izquierda para salir sin cortar los hilos ya cosidos."
+      ],
+      "callout": {
+        "label": "Cómo evitar que el cuello quede 'de pie' tras coser",
+        "text": "Es normal que al salir de la remalladora el cuello parezca ligeramente fruncido o levantado. Antes de juzgarlo, vaporiza toda la costura en redondo con la plancha (sin arrastrar, solo presionando y levantando) sobre una almohadilla curva y verás cómo el escote se asienta completamente plano."
+      }
+    },
+    {
+      "heading": "Pespunte de carga opcional para un acabado de tienda",
+      "level": 2,
+      "paragraphs": [
+        "Para que el margen de la overlock no se dé la vuelta hacia fuera al lavar la camiseta, puedes tumbar la costura hacia abajo (hacia el cuerpo de la camiseta) y pasar un pespunte de carga por el derecho a unos 2 mm del borde del rib.",
+        "Puedes hacerlo con una máquina recubridora, con aguja gemela (Stretch 75/11) o simplemente con una puntada elástica estrecha o recta larga (3,2 mm) en tu máquina plana usando hilo de poliéster resistente. Ese pespunte fija el margen de manera definitiva y da un aspecto limpio profesional."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo coser el cuello de rib con una remalladora de 3 hilos en lugar de 4 hilos?",
+      "answer": "Es mucho mejor usar 4 hilos en el escote porque la segunda aguja aporta una costura de seguridad recta paralela al sobrehilado. Con 3 hilos, al estirar el cuello para meter la cabeza, la puntada tiende a abrirse dejando ver los hilos entre la camiseta y el rib."
+    },
+    {
+      "question": "¿Qué hago si el cuello me quedó con ondas después de plancharlo?",
+      "answer": "Si las ondas persisten tras vaporizar bien la zona, significa que la tira de rib era demasiado larga para la elasticidad de ese escote o que estiraste la camiseta mientras cosías. Descoser la overlock, acortar el aro de rib 2 o 3 cm y volver a montarlo lo soluciona al instante."
+    },
+    {
+      "question": "¿Puedo usar la misma tela de la camiseta para hacer el cuello si no tengo rib/canalé?",
+      "answer": "Sí, siempre que la tela de la camiseta tenga al menos un 4-5 % de elastano (licra). Corta la tira en el sentido de máxima elasticidad (normalmente a lo ancho de la tela, perpendicular al orillo) y usa un porcentaje algo mayor (85-88 % del escote)."
+    },
+    {
+      "question": "¿Qué ancho debe tener la tira de rib antes de doblarla?",
+      "answer": "Para un cuello clásico de camiseta de adulto (que quede de 1,8 a 2 cm visto), corta la tira de unos 5 a 5,5 cm de ancho total: al doblarla por la mitad quedan 2,5 cm y, tras descontar 0,7 cm de margen en la overlock, el cuello visto queda en unos 1,8 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

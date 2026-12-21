@@ -1,0 +1,159 @@
+{
+  "id": 211,
+  "slug": "como-limpiar-pelusa-cuchillas-y-ancoras-de-una-overlock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Limpiar Pelusa y Lubricar las Áncoras de una Remalladora",
+  "metaDescription": "Guía práctica sobre limpiar lubricar remalladora overlock paso a paso: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "limpiar lubricar remalladora overlock paso a paso",
+  "secondaryKeywords": [
+    "limpiar lubricar remalladora overlock paso a paso guia",
+    "limpiar lubricar remalladora overlock paso a paso paso a paso",
+    "limpiar lubricar remalladora overlock paso a paso costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"limpiar lubricar remalladora overlock paso a paso\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Aceite Prym Mecánica Fina"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1104,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ],
+  "needleBadge": {
+    "systemCode": "Mantenimiento Overlock",
+    "needleSize": "Aceite parafina transparente",
+    "pointType": "Pincel seco + pinzas largas",
+    "fabricMatch": "Brother M343D/1034D, Singer, Juki MO y cualquier remalladora doméstica"
+  },
+  "directAnswer": "Para limpiar y lubricar una remalladora (overlock) sin dañar los áncores debes desenchufarla, abrir las tapas frontal y lateral, retirar toda la pelusa con pincel seco y pinzas largas (nunca soplar con aire comprimido hacia dentro del motor) y aplicar una sola gota de aceite transparente de mecánica fina en las barras de las áncoras, la barra de aguja y el eje de la cuchilla móvil. Tras engrasar, cose 20 cm en un retal viejo para absorber el exceso.",
+  "recommendedProduct": {
+    "badge": "Lubricante seguro",
+    "title": "Aceite Prym para Máquinas de Coser y Mecánica Fina (100 ml)",
+    "subtitle": "Aceite mineral blanco libre de resinas y ácidos para lubricar áncoras y ejes de remalladoras sin manchar ni atascar engranajes",
+    "features": [
+      "Fórmula transparente sin resinas que no se espesa ni forma pasta con la pelusa",
+      "Botella con cánula fina de precisión para dosificar una sola gota por punto",
+      "Apto para máquinas de coser domésticas, remalladoras overlock y tijeras"
+    ],
+    "queryES": "aceite Prym maquina de coser mecanica fina",
+    "queryUS": "Sewing Machine Clear Oil Precision Dropper",
+    "ctaLabel": "Ver aceite Prym en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué una remalladora acumula diez veces más pelusa que una máquina normal",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que pisas el pedal de una remalladora, las cuchillas recortan el borde de la tela justo encima de los engranajes abiertos de las áncoras y de los dientes de arrastre. Ese polvillo textil mezclado con fibras de algodón, forro polar o felpa cae directamente en las articulaciones metálicas inferiores.",
+        "Si dejas que esa pelusa se compacte durante meses junto con el aceite de fábrica, forma una masa dura parecida al fieltro que frena el motor, cambia las tensiones de los hilos y acaba sacando de punto la sincronización entre aguja y áncora. Limpiar la overlock de forma regular es el mantenimiento más barato para evitar visitas al taller."
+      ]
+    },
+    {
+      "heading": "Herramientas seguras y qué no debes usar jamás al limpiar",
+      "level": 2,
+      "paragraphs": [
+        "Para una limpieza completa en cinco minutos solo necesitas un pincel de cerdas medianas algo firmes, unas pinzas largas de punta curva (las mismas de enhebrar), un paño de microfibra seco y un frasco de aceite mineral blanco específico para máquinas de coser.",
+        "Hay dos prohibiciones absolutas en cualquier servicio técnico: primero, jamás uses espray de aire comprimido a presión directamente hacia el interior, porque empuja la pelusa profundamente dentro de los rodamientos sellados del motor donde ya no podrás sacarla; segundo, nunca uses aceites multiusos tipo WD-40 ni aceite de cocina, porque se resecan y gripan las piezas."
+      ],
+      "bullets": [
+        "Si quieres aspirar restos profundos, utiliza una boquilla estrecha de aspirador suave en lugar de soplar aire hacia dentro.",
+        "Desenchufa siempre la remalladora de la corriente eléctrica antes de meter pinceles o pinzas cerca de las cuchillas."
+      ]
+    },
+    {
+      "heading": "Tabla de frecuencia y puntos exactos de limpieza y lubricación",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta desmontar carcasas ni tocar tornillos internos cada semana. Sigue este calendario práctico según la intensidad de tu costura:"
+      ],
+      "table": {
+        "caption": "Calendario de mantenimiento preventivo para remalladoras domésticas",
+        "headers": [
+          "Frecuencia",
+          "Zona de la remalladora",
+          "Acción recomendada",
+          "Producto"
+        ],
+        "rows": [
+          [
+            "Después de cada proyecto (o telas con pelo)",
+            "Zona de cuchillas, dientes y placa",
+            "Retirar pelusa y recortes con pincel y pinzas",
+            "Pincel seco / pinzas"
+          ],
+          [
+            "Cada 10–15 horas de uso",
+            "Áncoras superior e inferior y carriles",
+            "Limpiar a fondo y aplicar 1 gota por articulación",
+            "Aceite transparente fino"
+          ],
+          [
+            "Cada 10–15 horas de uso",
+            "Eje de cuchilla móvil y barra de aguja",
+            "Aplicar 1 gota en la guía deslizante superior",
+            "Aceite transparente fino"
+          ],
+          [
+            "Cada 2 proyectos",
+            "Discos de tensión superiores",
+            "Pasar un trozo de tela doblada o hilo grueso sin nudos",
+            "Paño seco (sin aceite)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso: cómo limpiar y engrasar las áncoras en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "1) Apaga y desenchufa la remalladora, levanta el prensatelas y retira la tela o hilos si prefieres trabajar cómodo. 2) Abre la tapa frontal y la tapa lateral izquierda (si es abatible) para dejar al descubierto las dos áncoras metálicas. 3) Con el pincel seco y las pinzas largas, extrae toda la pelusa atrapada entre los dientes de arrastre, debajo de la cuchilla fija y en los rincones inferiores.",
+        "4) Gira el volante a mano despacio para ver qué piezas metálicas rozan y se deslizan entre sí: localiza la barra de la áncora superior, el eje de la áncora inferior, la guía de la cuchilla móvil y la parte superior de la barra de aguja. 5) Aplica una sola gota minúscula de aceite en cada punto móvil (nunca sobre los discos de tensión ni sobre las correas de goma). 6) Gira el volante diez vueltas a mano para repartir el aceite y cose 20 cm sobre un retal viejo antes de volver a tu prenda."
+      ],
+      "callout": {
+        "title": "Limpia también los platillos de tensión",
+        "text": "Si de repente un hilo de la remalladora sale demasiado flojo aunque tengas el dial al 5, suele haber una mota de pelusa atrapada entre los discos metálicos de ese dial. Pon la tensión a 0, sube el prensatelas y pasa el borde de una tela de algodón fina entre los platillos para arrastrar la suciedad."
+      }
+    },
+    {
+      "heading": "Señales de que la máquina pide limpieza y aceite de inmediato",
+      "level": 2,
+      "paragraphs": [
+        "Tu remalladora te avisa con el oído mucho antes de averiarse. Si notas que el sonido habitual suave y rítmico se vuelve más agudo, metálico o chirriante, o si al girar el volante con la mano percibes una resistencia seca y pesada, detente y realiza una limpieza completa con una gota de aceite en los ejes.",
+        "Tras limpiar y lubricar, notarás al instante que la máquina recupera su suavidad silenciosa y que las tensiones de las cuatro bobinas vuelven a equilibrarse con regularidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar WD-40 para engrasar mi remalladora overlock?",
+      "answer": "No, nunca uses WD-40 ni aerosoles multiusos. El WD-40 es un desplazador de humedad y disolvente que reseca la lubricación original de fábrica y deja residuos pegajosos que atraen pelusa. Usa exclusivamente aceite mineral blanco transparente para máquinas de coser."
+    },
+    {
+      "question": "¿Por qué no se recomienda usar aire comprimido en lata para limpiar la overlock?",
+      "answer": "Porque el chorro de aire a alta presión empuja las pelusas finas hacia el fondo del chasis, metiéndolas dentro de los engranajes cerrados, placas electrónicas y rodamientos del motor donde se apelmazan."
+    },
+    {
+      "question": "¿Cuánto aceite hay que poner en las áncoras de la remalladora?",
+      "answer": "Muy poco: una sola gota pequeña en cada punto de fricción metálica indicada en el manual de tu modelo. El exceso de aceite solo sirve para manchar la tela y convertir la pelusa nueva en una pasta gris."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo limpiar la remalladora si coso forro polar o felpa?",
+      "answer": "Los tejidos con pelo como el forro polar, el borreguito o la felpa de sudadera sueltan muchísima fibra. Conviene pasar el pincel seco por las cuchillas y dientes nada más terminar cada prenda hecha con esos materiales."
+    }
+  ]
+}

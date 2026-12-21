@@ -1,0 +1,161 @@
+{
+  "id": 103,
+  "slug": "como-hacer-fruncido-elastico-nido-de-abeja-shirring",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Cómo Hacer Fruncido Elástico (Shirring / Nido de Abeja) a Máquina",
+  "metaDescription": "Guía práctica sobre como hacer fruncido elastico shirring canilla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como hacer fruncido elastico shirring canilla",
+  "secondaryKeywords": [
+    "como hacer fruncido elastico shirring canilla guia",
+    "como hacer fruncido elastico shirring canilla paso a paso",
+    "como hacer fruncido elastico shirring canilla costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como hacer fruncido elastico shirring canilla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Hilo Elástico Canilla"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+    "tabla-maestra-compatibilidad-hilo-aguja-y-tela"
+  ],
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "80/12 (fina) o 90/14 (media)",
+    "pointType": "Universal / Microtex en algodón ligero",
+    "fabricMatch": "Cuerpos de vestidos de verano, puños, cinturas y blusas en algodón o viscosa"
+  },
+  "directAnswer": "Para hacer fruncido elástico (shirring o nido de abeja) a máquina debes bobinar el hilo elástico en la canilla inferior a mano con una tensión suave pero firme (nunca con el devanador automático estirándolo demasiado), mantener hilo normal de poliéster en la aguja superior, alargar la puntada recta a 3,5–4 mm y coser filas paralelas separadas 1 cm entre sí por el derecho de la tela. Al terminar, aplica un golpe de vapor con la plancha sin aplastar.",
+  "recommendedProduct": {
+    "badge": "Hilo clave",
+    "title": "Gütermann Hilo Elástico para Canilla (Bobina de 10 m)",
+    "subtitle": "Hilo elástico de alta recuperación pensado específicamente para fruncidos nido de abeja sin perder elasticidad tras los lavados",
+    "features": [
+      "Núcleo elástico recubierto de poliéster suave al contacto con la piel",
+      "Se adapta perfectamente a canillas estándar de máquinas domésticas",
+      "Recupera la forma tras aplicar vapor sin ceder con el uso diario"
+    ],
+    "queryES": "Gutermann hilo elastico canilla shirring",
+    "queryUS": "Gutermann Elastic Thread for Shirring",
+    "ctaLabel": "Ver hilo elástico Gütermann en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El secreto del éxito está en cómo bobinas la canilla a mano",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que el fruncido nido de abeja a veces queda totalmente plano y no encoge nada es casi siempre la misma: haber llenado la canilla usando el devanador automático de la máquina o haberla enrollado con demasiada fuerza. Si estiras al máximo la goma al enrollarla en la canilla, pierde su capacidad de contracción; si la enrollas totalmente suelta sin tensión, no recogerá la tela.",
+        "Enrolla el hilo elástico a mano sobre la canilla vacía girándola despacio mientras mantienes el hilo ligeramente tenso entre los dedos —justo lo suficiente para que quede asentado firme sin estirar la goma—. Si tu máquina tiene canillero vertical con tornillo de tensión en el portabobinas, comprueba que el hilo elástico salga suave pasando por la ranura; en máquinas con canillero horizontal superior, colócala normalmente y evita forzar la lengüeta."
+      ]
+    },
+    {
+      "heading": "Configuración paso a paso de aguja, puntada y tensión",
+      "level": 2,
+      "paragraphs": [
+        "Para que la goma trabaje libremente por el revés mientras el hilo superior forma un pespunte limpio por el derecho, la máquina necesita una puntada larga. Una puntada corta de 2 mm aprisiona el hilo elástico e impide que frunza.",
+        "Sigue estos cuatro pasos exactos en un retal de prueba antes de lanzarte al cuerpo del vestido:"
+      ],
+      "bullets": [
+        "Monta una aguja Universal 80/12 (o 70/10 en gasas muy finas) y enhebra arriba con hilo de poliéster normal del color de la tela.",
+        "Ajusta la longitud de puntada recta entre 3,5 y 4 mm (cuanto más larga, mayor recogido).",
+        "Cose siempre con el derecho de la tela mirando hacia arriba, usando el borde del prensatelas como guía para mantener 1 cm exacto entre filas.",
+        "No uses el botón de retroceso automático al principio y al final de cada línea, porque suele enredar el hilo elástico: deja cabos largos y átalos al terminar o remata solo en el margen de costura."
+      ]
+    },
+    {
+      "heading": "Tabla de cálculo de tela y ajustes según tejido",
+      "level": 2,
+      "paragraphs": [
+        "El nido de abeja consume bastante ancho de tela porque la encoge aproximadamente a la mitad o algo menos de su medida original. Calcula siempre el ancho necesario sobre una muestra previa de 20 cm:"
+      ],
+      "table": {
+        "caption": "Guía rápida de fruncido elástico según tipo de tela",
+        "headers": [
+          "Tejido",
+          "Multiplicador de ancho aprox.",
+          "Largo de puntada",
+          "Tensión superior recomendada"
+        ],
+        "rows": [
+          [
+            "Batista, gasa doble y algodón fino",
+            "2x a 2,5x la medida final",
+            "3,5 – 4,0 mm",
+            "Estándar (4) o 4,5"
+          ],
+          [
+            "Popelín de algodón medio",
+            "1,8x a 2x la medida final",
+            "3,8 – 4,0 mm",
+            "4,5 – 5 (subir un poco)"
+          ],
+          [
+            "Viscosa o rayón fluido",
+            "2x a 2,2x la medida final",
+            "3,5 mm",
+            "3,5 – 4"
+          ],
+          [
+            "Lino ligero lavado",
+            "1,7x a 2x la medida final",
+            "4,0 mm",
+            "4,5 – 5"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo coser las filas rectas y activar la magia del vapor",
+      "level": 2,
+      "paragraphs": [
+        "Al coser la primera fila, la tela apenas se fruncirá; no te asustes ni toques todavía la tensión. A partir de la tercera o cuarta fila paralela, la pieza empezará a recogerse sola. Cuando cosas las filas siguientes, estira con suavidad la tela ya fruncida delante y detrás del prensatelas para que quede plana mientras pasa bajo la aguja, pero sin tirar del avance de la máquina.",
+        "Cuando hayas completado todas las filas del panel, llega el paso definitivo: acerca la plancha con mucho vapor a un centímetro por encima del revés de la tela (sin apoyar el peso de la plancha encima) o da toques breves de vapor. El calor hace que las fibras de elastano de Gütermann se encojan de golpe y dejen el nido de abeja compacto, uniforme y elástico."
+      ],
+      "callout": {
+        "title": "Cómo cerrar las costuras laterales de un cuerpo fruncido",
+        "text": "Una vez fruncido el panel delantero y trasero, cose las costuras laterales derecho con derecho en puntada recta normal (largo 2,5 mm) pasando justo por encima de los extremos de las filas elásticas y rematando bien arriba y abajo para que ninguna goma se escape."
+      }
+    },
+    {
+      "heading": "Qué hacer si el fruncido no recoge en máquinas con canillero horizontal",
+      "level": 2,
+      "paragraphs": [
+        "Algunas máquinas modernas con canillero horizontal superior tienen muy poca fricción en la salida de la bobina, por lo que el hilo elástico sale demasiado flojo y apenas frunce aunque lo enrolles bien a mano. En ese caso, prueba primero a subir la tensión del hilo superior entre 5 y 6 para que el hilo superior tire hacia arriba de la goma.",
+        "Si ni aun así recoge lo suficiente, nunca toques el tornillo lacado de la caja de bobina estándar si no tienes otra de repuesto: compra una segunda caja de canilla económica para tu modelo y aprieta un cuarto de vuelta su tornillo lateral dedicándola exclusivamente a costura con hilo elástico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me frunce el hilo elástico en la canilla?",
+      "answer": "Las tres causas principales son: haber bobinado la canilla con el devanador automático estirando demasiado la goma, usar una longitud de puntada demasiado corta (menor de 3 mm) o tener la tensión superior demasiado baja. Enrolla a mano sin estirar, sube el largo a 4 mm y aplica vapor al final."
+    },
+    {
+      "question": "¿Cuántos metros de hilo elástico necesito para el cuerpo de un vestido?",
+      "answer": "Depende del número de filas y del ancho del panel, pero un cuerpo estándar de mujer de 12 a 15 filas suele consumir entre 2 y 3 bobinas de 10 metros (unos 20–30 metros en total). Conviene comprar siempre 2 o 3 carretes del mismo color."
+    },
+    {
+      "question": "¿Se puede hacer fruncido nido de abeja sobre tela gruesa como vaquero o lona?",
+      "answer": "No funciona bien en telas rígidas o pesadas porque la goma fina de la canilla no tiene fuerza suficiente para comprimir una sarga gruesa. El shirring luce espectacular en telas ligeras y fluidas como algodón fino, batista, gasa, viscosa y lino ligero."
+    },
+    {
+      "question": "¿Puedo usar hilo elástico también arriba en la aguja?",
+      "answer": "No. El hilo elástico es demasiado grueso para pasar por el ojo y los discos de tensión superiores; siempre va únicamente en la canilla inferior, mientras que arriba se usa hilo normal de poliéster."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": 159,
+  "slug": "anatomia-de-una-aguja-de-maquina-de-coser-partes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Anatomía de una Aguja de Máquina: Talón, Ojo, Canaleta y Rebaje",
+  "metaDescription": "Guía práctica sobre partes de una aguja de maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "partes de una aguja de maquina de coser",
+  "secondaryKeywords": [
+    "partes de una aguja de maquina de coser guia",
+    "partes de una aguja de maquina de coser paso a paso",
+    "partes de una aguja de maquina de coser costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"partes de una aguja de maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1291,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (HAx1)",
+    "needleSize": "60/8 a 120/19",
+    "pointType": "Geometría completa de aguja doméstica",
+    "fabricMatch": "Comprensión técnica para evitar saltos y roturas de hilo"
+  },
+  "directAnswer": "Una aguja de máquina de coser doméstica se compone de seis partes clave: el talón (parte superior con una cara plana trasera para orientarla), el cono de transición, el vástago o caña, la canaleta o ranura frontal (donde se aloja el hilo al perforar), el rebaje o chaflán trasero (que permite al garfio capturar el bucle) y el ojo junto a la punta, cuyo perfil define qué tejido puede atravesar sin dañarlo.",
+  "recommendedProduct": {
+    "badge": "Estándar de referencia",
+    "title": "Schmetz Universal 130/705 H Surtido (70/10 - 100/16)",
+    "subtitle": "Pack de agujas alemanas con código de color en el talón para identificar calibres y geometrías",
+    "features": [
+      "Mecanizado de precisión con rebaje profundo y canaleta pulida sin rebabas",
+      "Sistema 130/705 H de talón plano compatible con prácticamente todas las máquinas domésticas",
+      "Surtido práctico que permite comparar grosores de vástago y ojo según el tejido"
+    ],
+    "queryES": "Schmetz Universal 130 705 H surtido agujas",
+    "queryUS": "Schmetz Universal 130/705 H assorted needles",
+    "ctaLabel": "Ver Schmetz Universal en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué conocer las partes de la aguja resuelve el 80 % de fallos al coser",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista todas las agujas parecen un simple alambre afilado con un agujero, pero en realidad son pequeñas piezas de ingeniería milimétrica. Cada hendidura, plano o curva en el acero cumple una función mecánica precisa durante las centésimas de segundo que tarda el garfio en formar una puntada.",
+        "Cuando entiendes para qué sirve la canaleta frontal o el rebaje trasero, dejas de adivinar por qué se deshilacha un hilo grueso o por qué la máquina salta puntadas sobre licra: sabes exactamente qué parte de la aguja está fallando y qué variante geométrica necesitas montar."
+      ]
+    },
+    {
+      "heading": "Del talón al cono: cómo se sujeta y orienta la aguja en la máquina",
+      "level": 2,
+      "paragraphs": [
+        "El talón (o cabo) es la parte superior más gruesa que se introduce dentro de la abrazadera de la barra de aguja. En las agujas domésticas estándar (sistema 130/705 H o HAx1), el talón es cilíndrico por delante y completamente plano por detrás. Esa cara plana garantiza que el usuario siempre coloque la aguja en la orientación correcta (cara plana hacia atrás en la mayoría de máquinas actuales) y evita que gire sobre su eje al perforar telas duras.",
+        "Justo debajo del talón se encuentra el cono, una zona inclinada que sirve para facilitar la entrada de la aguja en el soporte y, en marcas como Schmetz, lleva pintadas dos bandas de color: la banda superior indica el tipo de punta (por ejemplo, azul para Jeans, amarillo para Stretch) y la banda inferior indica el calibre o grosor (70/10, 80/12, 90/14, etc.)."
+      ]
+    },
+    {
+      "heading": "Vástago, canaleta frontal y rebaje trasero: la mecánica de la puntada",
+      "level": 2,
+      "paragraphs": [
+        "El vástago (o caña) es la sección cilíndrica larga cuyo diámetro determina el número de la aguja: una 80/12 mide 0,80 mm de grosor, mientras que una 100/16 mide 1,00 mm. Si pasas la uña por la cara delantera de la aguja notarás un surco vertical que baja desde el cono hasta el ojo: es la canaleta o ranura larga. Su misión es esconder el hilo superior dentro del perfil de acero mientras la aguja atraviesa la tela, evitando que el roce contra el tejido queme o deshilache el hilo.",
+        "En la cara opuesta (la parte trasera, justo encima del ojo) existe una muesca rebajada llamada chaflán o rebaje (scarf). Cuando la aguja baja al punto muerto inferior y empieza a subir, el hilo queda frenado por la tela y forma un pequeño bucle en ese hueco. La punta del garfio rotativo pasa rozando a menos de 0,1 mm del rebaje para enganchar ese bucle; si colocas la aguja al revés, el garfio no encuentra el rebaje y la máquina no hace ninguna puntada."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la canaleta con la uña",
+        "text": "Si alguna vez dudas de si tu hilo es demasiado grueso para la aguja, apoya el hilo dentro de la canaleta frontal: si el hilo sobresale por fuera del surco en lugar de quedar alojado en él, necesitas subir a una aguja más gruesa o a una Topstitch."
+      }
+    },
+    {
+      "heading": "Tabla técnica de las partes de la aguja y fallos asociados",
+      "level": 2,
+      "paragraphs": [
+        "Cada problema recurrente de costura suele estar conectado directamente con una zona específica de la aguja. Identificar esa relación ahorra cambios innecesarios en los discos de tensión.",
+        "Esta tabla detalla la función de cada parte y qué ocurre cuando su tamaño o estado no es el adecuado:"
+      ],
+      "table": {
+        "caption": "Anatomía completa de la aguja doméstica 130/705 H y síntomas de fallo",
+        "headers": [
+          "Parte de la aguja",
+          "Ubicación",
+          "Función mecánica",
+          "Fallo si está mal o inadecuada"
+        ],
+        "rows": [
+          [
+            "Talón plano",
+            "Extremo superior",
+            "Fija la aguja a la barra en la orientación exacta",
+            "Si va al revés o sin llegar al tope, no enlaza puntadas"
+          ],
+          [
+            "Vástago / caña",
+            "Cuerpo central",
+            "Aporta rigidez y define el calibre (60/8 a 120/19)",
+            "Si es muy fino para tela gruesa, se flexiona y rompe"
+          ],
+          [
+            "Canaleta (ranura larga)",
+            "Cara frontal vertical",
+            "Protege el hilo superior de la fricción con la tela",
+            "Si es estrecha para el hilo, este se deshilacha y parte"
+          ],
+          [
+            "Rebaje / chaflán",
+            "Cara trasera sobre el ojo",
+            "Permite que la punta del garfio pase pegada al bucle",
+            "Si es insuficiente (en licra), provoca puntadas saltadas"
+          ],
+          [
+            "Ojo",
+            "Orificio inferior",
+            "Guía el hilo y facilita la formación del lazo",
+            "Ojo con rebabas o pequeño rompe hilos metálicos/bordado"
+          ],
+          [
+            "Punta",
+            "Extremo inferior",
+            "Perfora o aparta las fibras del tejido según su perfil",
+            "Punta despuntada o errónea hace carreras en el punto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El ojo y la punta: lo que cambia entre Universal, Jersey, Jeans y Topstitch",
+      "level": 2,
+      "paragraphs": [
+        "La parte inferior de la aguja concentra las mayores diferencias entre familias. Por ejemplo, una aguja Topstitch o Embroidery lleva un ojo mucho más largo y una canaleta más profunda que una Universal del mismo calibre, permitiendo coser con hilos gruesos de pespunte o rayón delicado sin rozamiento.",
+        "En cuanto a la punta, una Microtex es cónica y muy afilada para cortar con limpieza microfibras y sedas; una Jersey o Stretch tiene punta redondeada de bola para colarse entre las mallas sin romper hilos de elastano; y una Jeans combina un vástago reforzado con una punta media muy aguda que penetra sargas tupidas sin desviarse."
+      ],
+      "bullets": [
+        "Universal: punta ligeramente redondeada válida para algodón, lino y poliéster estándar.",
+        "Stretch: punta de bola media + rebaje más profundo para evitar saltos en lycra.",
+        "Microtex: punta aguda extrafina para costuras milimétricas en seda y popelín.",
+        "Topstitch / Bordado: ojo alargado y canaleta profunda para hilos gruesos o delicados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las agujas domésticas tienen un lado plano arriba y las industriales son redondas?",
+      "answer": "Las máquinas domésticas están diseñadas para que cualquier usuario pueda cambiar la aguja en segundos sin herramientas de calibración; el talón plano obliga a colocar la canaleta y el rebaje en su posición exacta. Las industriales usan talón redondo porque los mecánicos las orientan manualmente con precisión para distintos tipos de garfio."
+    },
+    {
+      "question": "¿Cómo sé si una aguja tiene una muesca invisible en la punta?",
+      "answer": "Pasa la punta de la aguja suavemente sobre una media de nailon fina o sobre la uña del pulgar. Si engancha un hilo de la media o notas un pequeño arañazo en la uña, la punta está doblada o despuntada y debes desecharla de inmediato."
+    },
+    {
+      "question": "¿Qué significan las dos cifras del tamaño, como 80/12 o 90/14?",
+      "answer": "El primer número (80, 90) es la medida métrica europea en centésimas de milímetro (0,80 mm o 0,90 mm de grosor del vástago). El segundo número (12, 14) corresponde al sistema numérico estadounidense/Singer equivalente."
+    },
+    {
+      "question": "¿Por qué la aguja Stretch tiene un rebaje distinto si mide igual que una Universal?",
+      "answer": "Porque los tejidos muy elásticos tienden a pegarse a la aguja cuando esta sube, impidiendo que se forme el bucle de hilo. Un rebaje más profundo permite que el garfio se acerque más y capture el hilo antes de que la tela lo arrastre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

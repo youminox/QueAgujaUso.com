@@ -1,0 +1,157 @@
+{
+  "id": 263,
+  "slug": "por-que-no-planchar-fuerte-sobre-hilo-nailon-monofilamento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Temperatura de Planchado Según Tipo de Hilo (Evita Derretir Costuras)",
+  "metaDescription": "Guía práctica sobre temperatura plancha hilo poliester nailon algodon: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "temperatura plancha hilo poliester nailon algodon",
+  "secondaryKeywords": [
+    "temperatura plancha hilo poliester nailon algodon guia",
+    "temperatura plancha hilo poliester nailon algodon paso a paso",
+    "temperatura plancha hilo poliester nailon algodon costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"temperatura plancha hilo poliester nailon algodon\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Rowenta DW5280 Steam Force"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1083,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Seguridad Térmica",
+    "needleSize": "110 °C a 200 °C",
+    "pointType": "Algodón / Poliéster / Nailon",
+    "fabricMatch": "Planchado seguro de costuras, acolchado y bordados"
+  },
+  "directAnswer": "Aunque la tela de algodón o lino soporte 200 °C sin quemarse, el hilo con el que la has cosido puede fundirse mucho antes: el hilo invisible de nailon (monofilamento) se derrite alrededor de los 180-210 °C y se encoge o cristaliza desde los 130 °C, mientras que el hilo de rayón de bordado o el elástico PBT toleran mal el calor directo en seco. Usa siempre la temperatura del componente más sensible (hilo o tela) y protege las costuras sintéticas con un paño húmedo.",
+  "recommendedProduct": {
+    "badge": "Control térmico preciso",
+    "title": "Rowenta DW5280 Steam Force Plancha de Vapor de Precisión",
+    "subtitle": "Termostato estable con suela microperforada y punta de precisión para abrir costuras sin achicharrar hilos sintéticos",
+    "features": [
+      "Control exacto de temperatura por nivel de fibra (sintético, seda, lana, algodón)",
+      "Vapor concentrado en la punta para relajar costuras sin apoyar demasiado tiempo la suela",
+      "Suela Microsteam 400 HD de deslizamiento suave que no engancha pespuntes"
+    ],
+    "queryES": "Rowenta DW5280 plancha vapor costura",
+    "queryUS": "Rowenta DW5280 Steam Force iron",
+    "ctaLabel": "Ver plancha Rowenta en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El error invisible: mirar solo la etiqueta de la tela y olvidar el hilo",
+      "level": 2,
+      "paragraphs": [
+        "En costura y patchwork es habitual ajustar la plancha al máximo («Algodón / Lino», unos 200 °C) porque el tejido principal es popelín de algodón 100 %. Sin embargo, si has utilizado hilo invisible de nailon para acolchar a máquina, hilo elástico en un fruncido o hilo de bordar de rayón, la suela caliente tocará directamente ese filamento sintético.",
+        "Cuando un hilo termoplástico como el nailon o el polipropileno supera su umbral térmico, no arde con humo como el algodón: simplemente se encoge de golpe, se vuelve quebradizo como plástico duro o se funde formando bolitas rígidas que arañan la piel y parten la costura al primer tirón."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de temperatura máxima según composición del hilo",
+      "level": 2,
+      "paragraphs": [
+        "Cada fibra de hilo tiene un punto de reblandecimiento y un punto de fusión distintos. Antes de prensar una prenda terminada o un bloque de quilting, comprueba siempre qué hilo llevas en la aguja y en la canilla."
+      ],
+      "table": {
+        "caption": "Temperaturas máximas recomendadas de planchado según tipo de hilo de costura y bordado",
+        "headers": [
+          "Tipo de hilo",
+          "Temperatura segura máx.",
+          "Nivel en plancha (puntos)",
+          "Riesgo si te pasas de calor"
+        ],
+        "rows": [
+          [
+            "Algodón 100 % (ej. Aurifil / Quilting)",
+            "200 °C - 210 °C",
+            "3 puntos (Algodón / Lino)",
+            "Amarillea o chamusca si dejas la plancha quieta"
+          ],
+          [
+            "Poliéster estándar (Gütermann Coselotodo / Mara)",
+            "150 °C - 180 °C (hasta 200 °C breve con vapor)",
+            "2 puntos (Lana / Seda) a 2,5",
+            "Se cristaliza o pierde brillo si presionas en seco"
+          ],
+          [
+            "Nailon / Monofilamento invisible",
+            "110 °C - 135 °C máx.",
+            "1 punto (Sintético / Nailon)",
+            "Se derrite al instante formando bordes duros y cortantes"
+          ],
+          [
+            "Poliéster elástico PBT (Maraflex) / Goma",
+            "110 °C - 130 °C",
+            "1 punto (Baja temperatura)",
+            "Pierde toda la elasticidad y se queda rígido"
+          ],
+          [
+            "Rayón de bordado / Hilo metálico",
+            "120 °C - 150 °C (siempre del revés)",
+            "1 a 2 puntos con paño",
+            "El rayón se quema fácil; el metálico se delamina y destiñe"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué el hilo invisible de nailon es el más peligroso bajo la plancha",
+      "level": 2,
+      "paragraphs": [
+        "El hilo monofilamento transparente de nailon (muy usado para acolchado invisible, bajos rápidos o aplicaciones) es básicamente un hilo de pescar ultrafino. Su punto de fusión es mucho más bajo que la temperatura habitual de una plancha de algodón.",
+        "Si pasas la plancha caliente por encima de una colcha acolchada con nailon, el hilo se funde en milésimas de segundo, deja manchas brillantes pegajosas sobre la tela y libera el acolchado. Si necesitas hilo transparente en proyectos que luego se plancharán con frecuencia (como agarradores de cocina o manteles), sustituye el nailon por monofilamento de poliéster fino o usa hilo de algodón de color neutro."
+      ],
+      "bullets": [
+        "Jamás utilices hilo de nailon o poliéster en agarradores de horno, salvamanteles o manoplas: usa exclusivamente hilo 100 % algodón porque no se derrite al contacto con ollas calientes.",
+        "Si dudas de qué hilo transparente tienes en un carrete antiguo sin etiqueta, quema dos centímetros con un mechero lejos de telas: el algodón huele a papel quemado y deja ceniza gris; el poliéster y el nailon gotean formando una bolita negra dura."
+      ]
+    },
+    {
+      "heading": "Cómo planchar costuras con hilos sensibles sin quemarlos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando combinas un tejido natural que pide bastante temperatura (como lino o algodón grueso) con un hilo más delicado (bordado en rayón, hilo metálico o elástico Maraflex), no tienes que renunciar a dejar la prenda bien planchada: solo debes cambiar la técnica de prensado.",
+        "Dale la vuelta a la prenda para planchar siempre por el revés sobre una toalla suave o alfombrilla de lana, coloca un paño protector fino de algodón (planchador) entre la suela y la costura, y baja el termostato a temperatura media (1-2 puntos) usando ráfagas breves de vapor sin deslizar la plancha."
+      ],
+      "callout": {
+        "label": "Regla de los 3 segundos en bordados y aplicaciones",
+        "text": "Nunca apoyes la suela caliente directamente encima de un bordado metálico o de rayón por el derecho. Apoya la prenda boca abajo sobre una toalla mullida y presiona por el revés con paño húmedo durante máximo 2-3 segundos cada vez."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se derrite el hilo Gütermann Coselotodo de poliéster al planchar algodón?",
+      "answer": "En pasadas normales con vapor de 2 a 3 segundos no se derrite, ya que el poliéster de costura tiene un punto de fusión cercano a los 250 °C y resiste bien el planchado breve a temperatura media-alta. Solo corre riesgo si dejas la plancha en seco al máximo apoyada mucho rato."
+    },
+    {
+      "question": "¿Qué pasa si plancho con vapor un hilo elástico como Maraflex o hilo de goma?",
+      "answer": "Si aplicas calor extremo al máximo (200 °C) directamente sobre el hilo elástico de goma o PBT, las fibras pierden su recuperación elástica y el fruncido queda flácido. Plancha siempre a 1 punto (máximo 120-130 °C) o usa solo vapor a distancia sin aplastar el hilo."
+    },
+    {
+      "question": "¿Qué hilo debo usar si voy a coser manoplas de cocina o salvamanteles?",
+      "answer": "Usa siempre hilo 100 % algodón (como Gütermann Algodón o Aurifil 50 Wt / 40 Wt) tanto arriba como en la canilla, y guata 100 % algodón. Los hilos sintéticos de poliéster o nailon pueden fundirse si la manopla toca una bandeja recién salida del horno."
+    },
+    {
+      "question": "¿Cómo limpio la suela de la plancha si ya derretí hilo de nailon encima?",
+      "answer": "Desenchufa la plancha y espera a que esté tibia (no ardiendo). Frota la zona manchada con un paño de algodón empapado en vinagre blanco o usa una barra limpiadora específica para suelas de plancha; nunca raspes con estropajos metálicos o cuchillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+    "tabla-maestra-compatibilidad-hilo-aguja-y-tela"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": 89,
+  "slug": "por-que-se-traba-el-volante-o-hace-ruido-la-maquina-de-coser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Por Qué Se Traba el Volante o Suena Fuerte la Máquina de Coser",
+  "metaDescription": "Guía práctica sobre volante maquina de coser trabado ruido solucion: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "volante maquina de coser trabado ruido solucion",
+  "secondaryKeywords": [
+    "volante maquina de coser trabado ruido solucion guia",
+    "volante maquina de coser trabado ruido solucion paso a paso",
+    "volante maquina de coser trabado ruido solucion costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"volante maquina de coser trabado ruido solucion\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Aceite Singer Máquina de Coser"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (Desmontar en bloqueo)",
+    "needleSize": "Revisar punta y rectitud",
+    "pointType": "Aceite mineral blanco parafínico",
+    "fabricMatch": "Desbloqueo de garfio, devanador y mecanismo"
+  },
+  "directAnswer": "Cuando el volante de la máquina de coser se traba o hace un ruido fuerte al pisar el pedal, las causas más habituales son un hilo atascado en el garfio de la canilla, el embrague del devanador de bobinas activado por error, una aguja doblada golpeando la placa metálica o falta de limpieza y aceite en la lanzadera. Suelta el pedal de inmediato, apaga la máquina y revisa el portacanillas antes de forzar el volante.",
+  "recommendedProduct": {
+    "badge": "Mantenimiento de taller",
+    "title": "Aceite Singer Original para Máquina de Coser",
+    "subtitle": "Aceite mineral blanco refinado para liberar ejes metálicos y reducir el ruido seco en el garfio",
+    "features": [
+      "Lubricación limpia que no genera residuos gomosos ni mancha los tejidos",
+      "Boquilla fina de precisión para aplicar una gota exacta en el carril del garfio",
+      "Ideal tras desatascar hebras y limpiar pelusa acumulada"
+    ],
+    "queryES": "aceite Singer maquina de coser original",
+    "queryUS": "Singer all purpose sewing machine oil",
+    "ctaLabel": "Ver aceite Singer en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué hacer en los primeros 10 segundos cuando el volante se bloquea",
+      "level": 2,
+      "paragraphs": [
+        "Si escuchas un zumbido eléctrico sordo o un golpe seco y ves que la aguja no sube ni baja aunque pises el pedal, retira el pie del pedal al instante. Mantener el motor intentando girar contra un bloqueo mecánico puede recalentar el bobinado o quemar la correa dentada en pocos segundos.",
+        "Apaga el interruptor lateral, desenchufa el cable y prueba a girar suavemente el volante hacia ti con la mano. Nunca lo fuerces con alicates ni lo gires bruscamente en sentido contrario: si notas un tope elástico, hay hilo enrollado en el garfio; si el volante gira loco pero la aguja no se mueve, el problema está en el embrague del devanador."
+      ],
+      "callout": {
+        "label": "Falsa avería muy común",
+        "text": "Si pisas el pedal y el motor suena normal pero la aguja no se mueve, mira arriba a la derecha: casi seguro dejaste el eje del devanador de canillas empujado hacia la derecha tras llenar una bobina."
+      }
+    },
+    {
+      "heading": "Cómo desatascar el garfio y liberar un volante trabado por hilo",
+      "level": 2,
+      "paragraphs": [
+        "En más del 70 % de los bloqueos reales, un cabo de hilo ha caído dentro del carril metálico donde gira el garfio y se ha trenzado alrededor del eje hasta frenar la máquina. Para liberarlo sin dañar nada sigue este procedimiento:"
+      ],
+      "bullets": [
+        "Retira la aguja y el prensatelas, y desatornilla la placa metálica de aguja.",
+        "Saca la canilla y desmonta el portacanillas (o la cápsula plástica negra en máquinas horizontales).",
+        "Con unas pinzas finas y buena luz, extrae cada hebra de hilo atrapada en el carril metálico mientras balanceas el volante milímetro a milímetro hacia delante y atrás.",
+        "Cepilla toda la pelusa acumulada y, si tu máquina lleva garfio metálico vertical, aplica una sola gota de aceite especial en la pista circular antes de volver a montar."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico según el tipo de ruido o bloqueo",
+      "level": 2,
+      "paragraphs": [
+        "El sonido que hace la máquina antes de trabarse suele delatar exactamente qué pieza está fallando. Usa esta tabla para localizar el origen:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de volante trabado y ruidos anormales en máquina de coser",
+        "headers": [
+          "Síntoma / Ruido",
+          "Causa probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Motor zumba pero el volante no gira nada",
+            "Hilo enrollado en el eje del garfio o grasa reseca por años parada",
+            "Desmonta portacanillas, retira hebras y limpia/aceita"
+          ],
+          [
+            "Motor gira rápido pero la aguja no sube ni baja",
+            "Eje del devanador activado o volante desembragado",
+            "Empuja el eje del devanador a la izquierda o aprieta rueda central"
+          ],
+          [
+            "Golpe metálico seco (clac-clac) en cada puntada",
+            "Aguja doblada o mal metida rozando la placa o la cápsula",
+            "Cambia a aguja nueva y súbela hasta el tope"
+          ],
+          [
+            "Ruido áspero y chirrido continuo al coser rápido",
+            "Falta de lubricación en garfio o barra de aguja",
+            "Limpia pelusa y aplica 1 gota de aceite mineral transparente"
+          ],
+          [
+            "Volante duro tras golpear un alfiler o costura gruesa",
+            "Desalineación del garfio o barra de aguja doblada",
+            "Requiere ajuste de sincronización en servicio técnico"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué suena fuerte al coser: aguja despuntada y falta de aceite",
+      "level": 2,
+      "paragraphs": [
+        "Si tu máquina no está trabada pero ha empezado a sonar mucho más ruidosa de lo habitual —con un golpeteo rítmico o un roce metálico seco—, el primer sospechoso cuesta menos de un euro: la aguja. Una aguja que lleva demasiadas horas de uso o que ha rozado ligeramente una cremallera metálica desarrolla una microrebaba en la punta o se curva unas décimas, golpeando la tela y la placa con un ruido sordo en cada bajada.",
+        "El segundo sospechoso es la sequedad mecánica en máquinas de garfio vertical metálico (como Singer Promise, Alfa mecánicas o máquinas vintage). Cuando la pista del garfio se queda seca tras meses sin uso o tras absorber aceite con pelusa, el roce metal contra metal genera un zumbido agudo que desaparece al limpiar y aplicar una gota de aceite mineral blanco."
+      ]
+    },
+    {
+      "heading": "Cuándo NO debes intentar arreglarlo en casa",
+      "level": 2,
+      "paragraphs": [
+        "Tras limpiar el garfio, retirar cualquier hilo atrapado y cambiar la aguja, gira el volante a mano con la máquina desenchufada. Debe girar suave, silencioso y sin ningún punto duro en todo el recorrido de 360 grados.",
+        "Si después de limpiar por completo la zona inferior el volante sigue frenándose en un punto concreto de la vuelta o escuchas un clic metálico dentro del cabezal superior, detente y acude a un taller técnico. Forzar el motor cuando existe un engranaje interno fisurado o una barra desincronizada multiplica el coste de la reparación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se traba la máquina justo al pasar una costura gruesa de pantalón?",
+      "answer": "Al subir por un escalón grueso, el prensatelas queda inclinado hacia arriba, los dientes pierden tracción y la aguja flexa, golpeando la chapa o formando un nudo gigante abajo que bloquea el garfio. Usa aguja Jeans 100/16 y una placa elevadora detrás del pie."
+    },
+    {
+      "question": "¿Qué hago si el volante de una máquina antigua lleva años duro o bloqueado?",
+      "answer": "El aceite viejo se oxida y se convierte en barniz pegajoso. Desenchufa la máquina, limpia la zona del garfio y los puntos metálicos accesibles con un poco de aceite nuevo para máquinas de coser, deja actuar unas horas y mueve el volante suavemente hasta que suelte."
+    },
+    {
+      "question": "¿Es normal que las máquinas Singer Heavy Duty suenen más fuerte que una Brother?",
+      "answer": "Sí, dentro de un orden. Las máquinas mecánicas rápidas con motor de 1.100 ppm tienen un sonido mecánico más marcado que una máquina electrónica moderna de 700-800 ppm, aunque nunca deben emitir chirridos ni golpeteos metálicos."
+    },
+    {
+      "question": "¿Puede una canilla de tamaño equivocado trabar el volante?",
+      "answer": "Sí. Meter una canilla ligeramente más alta (por ejemplo, una Clase 15 en un portacanillas Clase 66) o una bobina metálica deformada hace que la tapa o el garfio choquen con ella y bloqueen el giro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

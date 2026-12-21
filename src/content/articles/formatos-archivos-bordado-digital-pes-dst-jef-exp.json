@@ -1,0 +1,174 @@
+{
+  "id": 147,
+  "slug": "formatos-archivos-bordado-digital-pes-dst-jef-exp",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Formatos de Archivos de Bordado Explicados: PES, DST, JEF y EXP",
+  "metaDescription": "Guía práctica sobre formatos archivos bordado pes dst jef diferencias: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "formatos archivos bordado pes dst jef diferencias",
+  "secondaryKeywords": [
+    "formatos archivos bordado pes dst jef diferencias guia",
+    "formatos archivos bordado pes dst jef diferencias paso a paso",
+    "formatos archivos bordado pes dst jef diferencias costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"formatos archivos bordado pes dst jef diferencias\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Brother PE900"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-E (Embroidery) / DBxK5",
+    "needleSize": "75/11 (estándar) y 90/14 (telas densas o metalizados)",
+    "pointType": "Embroidery (ojo amplio pulido, punta bola ligera)",
+    "fabricMatch": "Algodón, piqué, felpa, gorras, toallas y parches con entretela"
+  },
+  "directAnswer": "Los archivos de bordado digital no son imágenes (como JPG o SVG), sino listas de coordenadas X-Y que indican a la aguja dónde clavarse. Cada fabricante lee un formato nativo distinto: PES para Brother y Babylock, JEF para Janome y Elna, EXP para Bernina/Melco, VP3 para Husqvarna/Pfaff, y DST (Tajima) como estándar industrial universal que casi todas las máquinas aceptan, aunque sin guardar los colores exactos del hilo.",
+  "recommendedProduct": {
+    "badge": "Bordadora doméstica con Wi-Fi y lectura PES/DST",
+    "title": "Brother PE900 (Bastidor 13x18 cm)",
+    "subtitle": "Lee archivos PES y DST mediante USB o transferencia inalámbrica Artspira / PE-Design desde el ordenador",
+    "features": [
+      "Área de bordado de 130 x 180 mm (5\" x 7\") ideal para escudos, nombres y prendas",
+      "Pantalla táctil a color y cortahílos automático entre saltos",
+      "Compatible con archivos PES nativos y DST industriales"
+    ],
+    "queryES": "Brother PE900 bordadora",
+    "queryUS": "Brother PE900 embroidery machine",
+    "ctaLabel": "Ver Brother PE900 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué contiene realmente un archivo de bordado frente a un JPG o SVG",
+      "level": 2,
+      "paragraphs": [
+        "Una confusión muy común al estrenar una máquina de bordar es intentar copiar un logotipo en PNG, JPG o incluso un vector SVG en el pendrive USB esperando que la máquina lo borde. Ninguna bordadora puede leer una imagen normal directamente porque una fotografía solo describe píxeles de color, no la dirección de los hilos ni la densidad de las puntadas.",
+        "Un archivo de bordado (como .PES, .DST o .JEF) es en realidad un código de máquina herramienta: contiene miles de instrucciones secuenciales con coordenadas milimétricas (X, Y), órdenes de parada para cambiar de color, comandos de corte de hilo (trim) y saltos entre bloques. Pasar de una imagen a un archivo de puntadas se llama picaje o digitalización."
+      ],
+      "callout": {
+        "label": "No cambies la extensión a mano",
+        "text": "Renombrar un archivo 'logo.jpg' o 'logo.dst' escribiendo '.pes' al final no convierte el archivo; solo lo corrompe y la máquina mostrará 'formato no válido'. Necesitas un software de bordado o conversor real para traducir entre formatos de puntada."
+      }
+    },
+    {
+      "heading": "Tabla de compatibilidad: qué formato usa cada marca de bordadora",
+      "level": 2,
+      "paragraphs": [
+        "Cuando descargas o compras un diseño de bordado profesional en Etsy o tiendas especializadas, suelen entregarte una carpeta comprimida con ocho o diez extensiones diferentes. Solo debes copiar a tu memoria USB la extensión que corresponde al fabricante de tu máquina.",
+        "Esta tabla recoge los formatos más extendidos en talleres domésticos e industriales y sus particularidades técnicas:"
+      ],
+      "table": {
+        "caption": "Equivalencia de formatos de archivos de bordado digital por marca",
+        "headers": [
+          "Extensión",
+          "Marcas compatibles",
+          "¿Guarda paleta de colores?",
+          "Particularidades técnicas"
+        ],
+        "rows": [
+          [
+            ".PES",
+            "Brother, Babylock, Deco",
+            "Sí (paleta exacta Brother)",
+            "El más popular en domésticas; existen versiones antiguas (v1-v6) y recientes (v10+)"
+          ],
+          [
+            ".DST",
+            "Tajima y casi todas las industriales/domésticas",
+            "No (muestra colores aleatorios)",
+            "Estándar industrial fiable; guarda paradas de color pero no el tono RGB"
+          ],
+          [
+            ".JEF",
+            "Janome, Elna, Kenmore",
+            "Sí (paleta Janome)",
+            "Muy sensible a que el diseño quepa exactamente dentro del bastidor configurado"
+          ],
+          [
+            ".EXP",
+            "Bernina, Melco",
+            "Parcial (usa archivo .INF anexo)",
+            "Formato limpio de Bernina; en modelos antiguos requiere el trío .EXP + .INF + .BMP"
+          ],
+          [
+            ".VP3 / .VIP",
+            "Husqvarna Viking, Pfaff",
+            "Sí (incluye datos de hilo reales)",
+            "Conserva información detallada de sombras, capas y orden de bloques"
+          ],
+          [
+            ".XXX",
+            "Singer (Futura, Legacy, XL)",
+            "Sí",
+            "Formato específico de Singer; las modernas también suelen leer .DST"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "PES vs DST: por qué tu diseño se ve en colores raros en pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Si cargas un archivo .DST en una bordadora doméstica como la Brother PE900 o una Janome, es habitual asustarse al ver en la pantalla LCD un oso polar bordado en verde neón y fucsia. Esto no significa que el archivo esté dañado.",
+        "El formato .DST nació para máquinas industriales multicabezal donde el operario asigna manualmente los conos físicos a cada aguja (aguja 1 negro, aguja 2 blanco, etc.). Por eso .DST solo guarda la orden 'parada para cambio de color', pero no el color real. Basta con seguir la hoja de ruta (color chart PDF) que acompaña al diseño y enhebrar el tono correcto en cada paso."
+      ]
+    },
+    {
+      "heading": "Por qué la máquina no ve el archivo en el USB (errores habituales)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso eligiendo el formato correcto (.PES o .JEF), muchas veces conectas el pendrive a la máquina y la pantalla aparece vacía. Casi siempre se debe a restricciones del tamaño de bastidor o de formato de la memoria USB.",
+        "Revisa estos puntos técnicos antes de pensar que el puerto USB está averiado:"
+      ],
+      "bullets": [
+        "Diseño más grande que el bastidor: si tu máquina tiene bastidor de 10x10 cm y el archivo .PES mide 10,2 cm, la máquina lo ocultará automáticamente por seguridad.",
+        "Archivo comprimido (.ZIP o .RAR): las bordadoras no descomprimen carpetas; extrae primero el archivo .PES/.JEF en el ordenador antes de copiarlo al USB.",
+        "Versión de .PES demasiado moderna: una máquina Brother antigua puede rechazar un .PES v11; al convertirlo, guarda como PES v6 o usa .DST.",
+        "Pendrive demasiado grande o mal formateado: usa memorias USB de 4 a 16 GB formateadas en FAT32 y con nombres de archivo cortos sin tildes ni caracteres raros."
+      ]
+    },
+    {
+      "heading": "Precaución crítica al escalar o convertir formatos de bordado",
+      "level": 2,
+      "paragraphs": [
+        "Existen programas gratuitos como Ink/Stitch (extensión de Inkscape) o Wilcom TrueSizer que permiten convertir entre PES, DST, JEF y EXP con seguridad. Sin embargo, ten mucho cuidado si decides cambiar el tamaño del diseño durante la conversión.",
+        "Si reduces un bordado un 30 % sin recalcular automáticamente el número de puntadas, concentrarás demasiados hilos en un espacio diminuto y romperás agujas (o harás un agujero en la tela). Como regla segura en archivos ya compilados, no escales más de un ±10 % salvo que uses un software que regenere la densidad de puntada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor software gratuito para convertir entre PES, JEF y DST?",
+      "answer": "Wilcom TrueSizer (en su versión gratuita de escritorio o web) y Embrilliance Express permiten abrir y convertir diseños entre los principales formatos manteniendo la calidad, mientras que Ink/Stitch sobre Inkscape es la mejor opción gratuita si además quieres crear picajes propios desde cero."
+    },
+    {
+      "question": "¿Por qué mi máquina Brother no lee un archivo .PES que compré?",
+      "answer": "Las dos causas más frecuentes son que las dimensiones del bordado superen el área máxima de tu bastidor (por ejemplo, intentar meter un diseño de 13x18 cm en una máquina de 10x10 cm) o que el archivo se haya guardado en una versión de PES más reciente que el firmware de tu máquina."
+    },
+    {
+      "question": "¿Es mejor bordar con archivos .PES o .DST en una máquina doméstica?",
+      "answer": "Si tienes una Brother o Babylock, el .PES nativo es más cómodo porque conserva los colores aproximados en pantalla y facilita identificar cada parte del dibujo. El .DST es igual de preciso en la puntada y sirve como respaldo universal si el .PES da algún error de versión."
+    },
+    {
+      "question": "¿Qué aguja conviene usar al probar archivos de bordado densos?",
+      "answer": "Empieza siempre con una aguja Embroidery 75/11 (130/705 H-E) para diseños estándar sobre algodón o piqué con estabilizador recortable (cutaway) o arrancable. Si el diseño es muy denso o usas hilo metalizado, sube a calibre 90/14."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

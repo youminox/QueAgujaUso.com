@@ -1,0 +1,162 @@
+{
+  "id": 33,
+  "slug": "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Qué Aguja Usar para Coser Licra, Spandex y Telas Deportivas",
+  "metaDescription": "Guía práctica sobre que aguja usar para coser licra spandex: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "que aguja usar para coser licra spandex",
+  "secondaryKeywords": [
+    "que aguja usar para coser licra spandex guia",
+    "que aguja usar para coser licra spandex paso a paso",
+    "que aguja usar para coser licra spandex costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"que aguja usar para coser licra spandex\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Stretch 130/705 H-S 75/11"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-jean-mezclilla-y-vaqueros"
+  ],
+  "needleBadge": {
+    "systemCode": "130/705 H-S (HAx1 SP)",
+    "needleSize": "75/11 (fina) y 90/14 (gruesa)",
+    "pointType": "Punta de bola media + chaflán rebajado (Stretch)",
+    "fabricMatch": "Licra, spandex, bañadores, mallas deportivas y ropa de baile"
+  },
+  "directAnswer": "Para coser licra, spandex y telas deportivas sin saltos de puntada debes usar una aguja Stretch (sistema 130/705 H-S o HAx1 SP) en calibre 75/11 para tejidos finos y de baño, o 90/14 para licra gruesa de compresión y elásticos. A diferencia de la aguja Universal o la Jersey básica, la aguja Stretch tiene un chaflán especial que evita que el tejido elástico tire del hilo y haga fallar al garfio.",
+  "recommendedProduct": {
+    "badge": "Elección de taller",
+    "title": "Schmetz Stretch 130/705 H-S (75/11 y 90/14)",
+    "subtitle": "Agujas específicas de banda amarilla con chaflán profundo para eliminar los saltos de puntada en licra y spandex",
+    "features": [
+      "Punta de bola media que aparta las fibras sintéticas sin perforarlas ni crear carreras",
+      "Chaflán rebajado y ojo especial optimizado para tejidos con alto porcentaje de elastano",
+      "Compatibles con todas las máquinas domésticas Singer, Brother, Alfa, Janome y Juki"
+    ],
+    "queryES": "Schmetz Stretch 130/705 H-S 75/11 agujas licra",
+    "queryUS": "Schmetz Stretch 130/705 H-S 75/11 Needles",
+    "ctaLabel": "Ver Schmetz Stretch en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué falla una aguja normal (y a veces la Jersey) sobre la licra",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una aguja Universal afilada entra en un tejido de licra o spandex, corta microscópicamente los finos filamentos de elastano. Al estirar la prenda o lavarla, esos hilos cortados se retraen y dejan pequeños agujeros o carreras junto a la costura. Pero incluso si cambias a una aguja Jersey estándar (punta de bola), en tejidos deportivos muy elásticos aparece otro problema distinto: el salto de puntadas.",
+        "La licra contiene entre un 12 % y un 25 % de elastano, lo que hace que la tela se abrace al vástago metálico cuando la aguja sube. Ese tirón hacia arriba impide que se forme el pequeño bucle de hilo necesario para que la punta del garfio lo atrape. La aguja Stretch (H-S / HAx1 SP) corrige ese fallo mecánico gracias a un rebaje trasero más profundo (chaflán) que mantiene el bucle estable justo en la trayectoria del garfio."
+      ]
+    },
+    {
+      "heading": "Tabla de calibres de aguja Stretch según el tipo de tela deportiva",
+      "level": 2,
+      "paragraphs": [
+        "No todas las telas con elastano tienen el mismo peso ni la misma densidad. Elegir el calibre correcto entre 75/11 y 90/14 marca la diferencia entre una costura plana y una tela fruncida:",
+        "Consulta esta tabla rápida antes de enhebrar tu máquina:"
+      ],
+      "table": {
+        "caption": "Guía de calibre e hilo para tejidos elásticos deportivos y de baño",
+        "headers": [
+          "Tipo de tejido",
+          "Aguja recomendada",
+          "Hilo ideal",
+          "Puntada aconsejada"
+        ],
+        "rows": [
+          [
+            "Licra fina de bikini, tul elástico y lencería",
+            "Stretch 75/11 (130/705 H-S)",
+            "Poliéster fino o estándar (100–120)",
+            "Zigzag estrecho (ancho 1,5 / largo 2,5)"
+          ],
+          [
+            "Camisetas técnicas transpirables (dry-fit)",
+            "Stretch 75/11 o Microtex 70/10 si no cede mucho",
+            "Poliéster 100 % continuo",
+            "Zigzag de 3 pasos o puntada elástica"
+          ],
+          [
+            "Mallas de yoga, leggings y licra de compresión",
+            "Stretch 90/14 (130/705 H-S)",
+            "Poliéster resistente (calibre 100)",
+            "Zigzag 3 pasos o sobrehilado elástico"
+          ],
+          [
+            "Neopreno fino (1–2 mm) y gomas de cintura",
+            "Stretch 90/14 o Super Stretch",
+            "Poliéster de buena tracción",
+            "Zigzag medio (ancho 3 / largo 3)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ajustes exactos en la máquina de coser para que la costura no se rompa",
+      "level": 2,
+      "paragraphs": [
+        "Montar la aguja Stretch es el primer paso, pero la configuración de puntada e hilo es igual de determinante. Nunca cosas licra con puntada recta normal en costuras que vayan a recibir tensión (como sisas, tiros de malla o escotes), porque el hilo recto no tiene reserva de longitud y chascará en cuanto te pongas la prenda.",
+        "Aplica estos cuatro ajustes en tu máquina antes de empezar la prenda:"
+      ],
+      "bullets": [
+        "Selecciona una puntada con elasticidad: zigzag estrecho (ancho 1,5 mm, largo 2,5 mm) para uniones laterales, o zigzag de tres pasos para fijar gomas de bañador.",
+        "Usa hilo 100 % poliéster de buena calidad en la aguja y en la canilla (nunca hilo 100 % algodón, que es rígido y se parte al estirar).",
+        "Reduce ligeramente la presión del prensatelas si tu máquina tiene ese ajuste, para evitar que el pie estire la licra formando costuras onduladas ('efecto lechuga').",
+        "No tires de la tela ni por delante ni por detrás: deja que los dientes de arrastre la muevan con naturalidad."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que la máquina se trague el borde de la licra al empezar",
+      "level": 2,
+      "paragraphs": [
+        "Las telas de baño y el tul elástico son tan finos y flexibles que, al dar la primera puntada justo en la esquina, la aguja puede empujar la tela hacia abajo dentro de la placa de aguja y formar un nudo en el canillero.",
+        "Para evitarlo sin esfuerzo, coloca un trocito de papel de seda o entretela hidrosoluble debajo del primer centímetro de costura y retíralo al terminar, o empieza a coser un centímetro hacia dentro, da dos puntadas atrás hacia el borde y continúa hacia delante."
+      ],
+      "callout": {
+        "title": "Truco rápido si tu máquina sigue saltando puntadas",
+        "text": "Si incluso con una aguja Stretch 75/11 nueva notas algún salto puntual en licra muy brillante o plastificada, coloca una tira fina de papel de seda o cinta hidrosoluble encima de la línea de costura y cose sobre ella. Luego solo tienes que rasgar el papel o mojarlo."
+      }
+    },
+    {
+      "heading": "Acabado profesional en bajos: aguja doble Stretch",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres lograr en una máquina doméstica convencional ese bajo limpio de dos líneas paralelas por el derecho que traen las mallas y camisetas deportivas comerciales, utiliza una aguja doble Stretch (habitualmente 2,5/75 o 4,0/75). Estas agujas dobles montan dos cañas paralelas unidas a un único talón plano estándar 130/705 H, de modo que encajan sin adaptadores en cualquier máquina doméstica capaz de hacer zigzag.",
+        "Al enhebrar dos carretes de poliéster arriba y una canilla normal abajo, el revés de la costura forma un zigzag continuo que acompaña la elasticidad del tejido sin reventar el hilo al estirar. Para que el bajo no forme un pequeño cordón elevado entre las dos líneas (efecto túnel), baja ligeramente la tensión superior del hilo entre 2,5 y 3,5 y alarga la puntada recta a 3 o 3,5 mm. Realiza siempre una prueba previa sobre un retal sobrante de la misma licra y estíralo con firmeza en sentido transversal para comprobar que las costuras ceden sin chasquear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una aguja Jersey (punta de bola) en lugar de una Stretch para licra?",
+      "answer": "En punto de algodón con poco elastano (5 % máximo) la Jersey funciona bien. Sin embargo, en licra deportiva o tejido de bañador con mucho spandex, la aguja Jersey suele saltar puntadas porque no tiene el chaflán rebajado específico de la Stretch."
+    },
+    {
+      "question": "¿Qué número de aguja Stretch elijo: 75/11 o 90/14?",
+      "answer": "Elige 75/11 para licra fina de bikini, mallas ligeras, camisetas técnicas y lencería. Sube a 90/14 solo cuando cosas licra gruesa de compresión, varias capas con goma elástica gruesa o neopreno fino."
+    },
+    {
+      "question": "¿Por qué quedan onduladas las costuras al coser ropa deportiva?",
+      "answer": "Ocurre porque el prensatelas aplasta y estira la tela mientras avanza. Para corregirlo, afloja la presión del prensatelas si tu máquina lo permite, alarga un poco la puntada (a 2,8–3 mm) o utiliza un prensatelas de doble arrastre."
+    },
+    {
+      "question": "¿Sirve la aguja Stretch en una remalladora (overlock)?",
+      "answer": "Algunas remalladoras domésticas aceptan agujas planas HAx1 SP (Super Stretch), pero otras exigen exclusivamente agujas ELx705 con doble ranura. Consulta siempre el manual de tu remalladora antes de montarlas."
+    }
+  ]
+}

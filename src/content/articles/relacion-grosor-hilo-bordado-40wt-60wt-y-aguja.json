@@ -1,0 +1,161 @@
+{
+  "id": 243,
+  "slug": "relacion-grosor-hilo-bordado-40wt-60wt-y-aguja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Tabla de Hilo de Bordar (40 wt vs 60 wt) y Calibre de Aguja",
+  "metaDescription": "Guía práctica sobre hilo bordar 40 wt 60 wt aguja tabla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "hilo bordar 40 wt 60 wt aguja tabla",
+  "secondaryKeywords": [
+    "hilo bordar 40 wt 60 wt aguja tabla guia",
+    "hilo bordar 40 wt 60 wt aguja tabla paso a paso",
+    "hilo bordar 40 wt 60 wt aguja tabla costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"hilo bordar 40 wt 60 wt aguja tabla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "New brothread 40 wt",
+    "Schmetz Embroidery 75/11"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1139,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-E (Embroidery) / H-MET",
+    "needleSize": "65/9 (60 wt), 75/11 (40 wt) y 90/14 (30 wt / metalizado)",
+    "pointType": "Embroidery (ojo alargado pulido para alta velocidad)",
+    "fabricMatch": "Algodón, piqué de polo, gorras, toallas, satén y microtexto"
+  },
+  "directAnswer": "El calibre 40 wt es el estándar universal del bordado a máquina para rellenos, satenes y diseños normales, y debe combinarse con una aguja Embroidery 75/11 (130/705 H-E). En cambio, el hilo 60 wt es mucho más fino y se utiliza arriba para letras diminutas (menos de 5-6 mm) con aguja 65/9 o 70/10, o bien como hilo inferior específico de canilla/bobina para bordado.",
+  "recommendedProduct": {
+    "badge": "Estándar de bordado + aguja ideal",
+    "title": "Hilo de Bordar Poliéster 40 wt (New brothread) + Agujas Schmetz Embroidery 75/11",
+    "subtitle": "El poliéster trilobal 40 wt resiste lejía suave y lavados frecuentes, mientras que el ojo amplio de la aguja Schmetz H-E evita el deshilachado a 600-800 ppm",
+    "features": [
+      "Hilo 40 wt (120D/2) compatible con Brother, Janome, Bernina y bordadoras industriales",
+      "Aguja 75/11 con ranura profunda y ojo alargado específico para bordado rápido",
+      "Evita nidos inferiores y roturas continuas en satenes densos"
+    ],
+    "queryES": "Schmetz agujas bordado embroidery 75/11",
+    "queryUS": "Schmetz embroidery needles 75/11",
+    "ctaLabel": "Ver agujas de bordado 75/11 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué significa 40 wt frente a 60 wt (y por qué importa el sistema inverso)",
+      "level": 2,
+      "paragraphs": [
+        "En los hilos de bordado a máquina, la medida más extendida es el Weight (wt). Es un sistema inverso: cuanto más alto es el número, más fino es el hilo. Por eso un hilo 60 wt es notablemente más delgado que un 40 wt, y un 30 wt es bastante más grueso.",
+        "El hilo 40 wt (equivalente en poliéster/rayón a 120D/2) es la referencia sobre la que los digitalizadores calculan la densidad de casi todos los archivos .PES, .DST o .JEF comerciales. Si intentas bordar un relleno estándar diseñado para 40 wt usando un hilo 60 wt, se verá la tela del fondo entre las puntadas."
+      ],
+      "callout": {
+        "label": "Regla de la canilla en bordado",
+        "text": "En bordado a máquina, el hilo de la canilla/bobina debe ser siempre más fino que el de arriba (habitualmente 60 wt o 90 wt de poliéster especial para bobina). Así el hilo superior de 40 wt domina el dibujo y queda ligeramente arrastrado hacia el revés sin asomar puntitos blancos arriba."
+      }
+    },
+    {
+      "heading": "Tabla maestra de grosor de hilo de bordado, aguja y aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una aguja demasiado pequeña para un hilo grueso deshilacha el filamento en el ojo de la aguja en cuestión de segundos; elegir una aguja demasiado gruesa para hilo fino deja agujeros visibles alrededor de las letras pequeñas. Usa esta tabla técnica en tu taller:"
+      ],
+      "table": {
+        "caption": "Relación exacta entre grosor de hilo de bordado (wt), aguja 130/705 H-E y uso",
+        "headers": [
+          "Grosor de hilo",
+          "Aguja recomendada",
+          "Densidad / aplicación ideal",
+          "Observaciones de tensión"
+        ],
+        "rows": [
+          [
+            "60 wt (muy fino)",
+            "65/9 o 70/10 (Embroidery o Microtex)",
+            "Microtexto (< 5 mm altura), detalles finos y canilla de bordado",
+            "No usarlo en rellenos pensados para 40 wt o quedará calvo"
+          ],
+          [
+            "40 wt (estándar)",
+            "75/11 Embroidery (130/705 H-E)",
+            "90 % de los bordados: escudos, nombres, satén y tatami",
+            "Tensión estándar (en Brother suele ir en 4,0 o 3,0 con 60 wt abajo)"
+          ],
+          [
+            "30 wt (grueso)",
+            "90/14 Embroidery o Topstitch",
+            "Bordados rústicos, efecto lana/acolchado y pespunte decorativo",
+            "Reduce densidad en el software (~15 %) para no saturar"
+          ],
+          [
+            "Hilo metalizado (40 wt)",
+            "80/12 o 90/14 Metallic (H-MET)",
+            "Detalles navideños, heráldica y brillos sobre telas oscuras",
+            "Baja velocidad a 400 ppm, baja tensión superior y usa portaconos alto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo cambiar obligatoriamente de 40 wt a 60 wt en la aguja superior",
+      "level": 2,
+      "paragraphs": [
+        "El caso clásico donde el hilo 40 wt fracasa es al bordar textos muy pequeños —por ejemplo, un nombre debajo de un logotipo escolar o las iniciales en un puño de camisa con letras de 4 a 6 milímetros de altura—. Con hilo 40 wt y aguja 75/11, las columnas estrechas se empastan, la 'e' o la 'a' se cierran formando un pegote y las agujas sufren rozamiento.",
+        "Si cambias arriba a hilo de bordado 60 wt junto con una aguja 65/9 (o 70/10) y digitalizas o eliges fuentes diseñadas para microbordado, cada letra recupera su nitidez y las curvas salen limpias sin roturas de hilo."
+      ]
+    },
+    {
+      "heading": "Poliéster trilobal frente a rayón (viscosa) en calibre 40 wt",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del mismo calibre 40 wt encontrarás dos materiales principales en Amazon: poliéster trilobal y rayón (viscosa). El poliéster 40 wt (como New brothread o Madeira Polyneon) es el más resistente a la tracción, aguanta lavados frecuentes a alta temperatura y tolera lejía suave en uniformes o toallas.",
+        "El rayón 40 wt (como Madeira Classic o Sulky Rayon) ofrece un brillo más sedoso y suave al tacto en prendas delicadas o cuadros decorativos, aunque tiene menor resistencia a la rotura si la bordadora va muy rápido o la tela es muy dura como una gorra de lona."
+      ],
+      "bullets": [
+        "Ropa infantil, polos de trabajo, toallas y mochilas: poliéster 40 wt.",
+        "Mantelerías finas, trajes regionales, decoración y telas suaves: rayón 40 wt.",
+        "Letras diminutas y encaje libre (FSL) ultrafino: poliéster 60 wt."
+      ]
+    },
+    {
+      "heading": "Por qué la aguja Embroidery 75/11 evita roturas mejor que una Universal 75/11",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas midan 0,75 mm de diámetro, una aguja Universal 75/11 tiene un ojo más corto pensado para hilo de coser estándar. Al bordar a 600-800 puntadas por minuto, el hilo de bordado 40 wt pasa por el ojo decenas de veces por segundo antes de quedar fijado en la tela, sufriendo fricción y calor.",
+        "La aguja específica de bordado (130/705 H-E) tiene un ojo más largo y ancho, una ranura frontal más profunda y un rebaje especial (scarf) que protege el hilo de rayón o poliéster trilobal. Cambiar a una aguja H-E nueva cada 8 horas de bordado elimina la mayoría de deshilachados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar hilo de coser normal (50 wt algodón o poliéster) para bordar a máquina?",
+      "answer": "En una emergencia sí, pero no tiene el brillo del hilo de bordado 40 wt trilobal y es algo más rígido. Si usas algodón 50 wt mate para buscar un efecto rústico, monta aguja 80/12 y limpia el garfio con más frecuencia por la pelusa."
+    },
+    {
+      "question": "¿Qué hilo va en la canilla cuando bordo con 40 wt arriba?",
+      "answer": "Usa hilo específico de bobina/canilla para bordado (normalmente poliéster fino 60 wt o 90 wt blanco o negro). Solo debes usar el mismo hilo 40 wt arriba y abajo cuando bordas encaje exento (Free Standing Lace) o toallas donde se ven ambos lados."
+    },
+    {
+      "question": "¿Por qué se rompe el hilo 40 wt siempre en el mismo punto del bordado?",
+      "answer": "Suele deberse a un exceso de densidad de puntadas en el archivo digitalizado (muchas puntadas clavadas en el mismo milímetro), a una aguja 75/11 ya despuntada o con restos de pegamento de estabilizador adherente, o a que el cono se engancha al desenrollarse."
+    },
+    {
+      "question": "¿Qué aguja uso si bordo sobre camisetas elásticas con hilo 40 wt?",
+      "answer": "Si el punto es muy elástico y notas pequeños agujeros alrededor del bordado, cambia la aguja Embroidery estándar por una aguja Ballpoint / Jersey 75/11 o Embroidery Stretch (Organ HAx1 SP / Schmetz Jersey 75/11) junto con estabilizador recortable (cutaway)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": 297,
+  "slug": "guia-piquetes-y-muescas-de-corte-en-patronaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Cómo Hacer Piquetes y Muescas de Corte para Casar Mangas y Pinzas",
+  "metaDescription": "Guía práctica sobre piquetes y muescas de corte en patronaje: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "piquetes y muescas de corte en patronaje",
+  "secondaryKeywords": [
+    "piquetes y muescas de corte en patronaje guia",
+    "piquetes y muescas de corte en patronaje paso a paso",
+    "piquetes y muescas de corte en patronaje costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"piquetes y muescas de corte en patronaje\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Fiskars Cortahilos Micro-Tip"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1084,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Marcado de patronaje (Piquetes)",
+    "needleSize": "Corte 3 - 4 mm en margen de 1 cm",
+    "pointType": "Piquete hacia dentro vs hacia fuera",
+    "fabricMatch": "Mangas, cinturas, pinzas y cremalleras"
+  },
+  "directAnswer": "Los piquetes y muescas de corte en patronaje deben medir entre 3 y 4 milímetros de profundidad como máximo —siempre menos de la mitad del margen de costura— para que nunca lleguen a la línea de puntada. En tejidos que se deshilachan mucho (como lino abierto, tweed o gasa), sustituye el corte hacia dentro por un piquete triangular hacia fuera o una marca de tiza para no abrir un agujero en la prenda.",
+  "recommendedProduct": {
+    "badge": "Precisión en punta",
+    "title": "Tijeras Cortahilos de Precisión Fiskars Micro-Tip",
+    "subtitle": "Tijeras con muelle de apertura suave y punta extrafina ideal para dar piquetes exactos de 3 mm",
+    "features": [
+      "Punta Micro-Tip muy afilada que permite controlar al milímetro la profundidad del corte",
+      "Muelle automático de retorno que reduce el cansancio al dar decenas de muescas y piquetes",
+      "Hojas de acero inoxidable con funda protectora incluida"
+    ],
+    "queryES": "Fiskars Micro-Tip tijeras precision costura",
+    "queryUS": "Fiskars Micro-Tip precision scissors",
+    "ctaLabel": "Ver tijeras Fiskars Micro-Tip en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Para qué sirven los piquetes y por qué ahorran horas de alfileres",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves pequeñas rayitas o triángulos en el borde de un patrón de costura, estás ante los piquetes (notches): marcas de alineación que indican exactamente qué punto de una pieza debe coincidir con otra al coser. Son el lenguaje silencioso que permite encajar una manga curva dentro de una sisa, repartir el embebido de un hombro o alinear la cintura de una falda con el cuerpo.",
+        "Hacer piquetes limpios en el momento de cortar la tela evita errores de montaje sin necesidad de llenar toda la prenda de marcas de tiza que se borran o de alfileres que deforman el tejido."
+      ]
+    },
+    {
+      "heading": "Profundidad segura según el margen de costura y tipo de tela",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso al hacer un piquete es cortar demasiado hondo con unas tijeras grandes de sastre. Si tu margen de costura es de 1 cm y haces un piquete de 8 mm, la costura quedará debilitada y acabará abriéndose un agujero tras los primeros lavados.",
+        "Aplica estas reglas exactas de taller:"
+      ],
+      "bullets": [
+        "En márgenes de 1,0 a 1,5 cm: el piquete hacia dentro nunca debe superar los 3 o 4 milímetros.",
+        "En márgenes estrechos de remalladora (6 a 7 mm): no cortes hacia dentro porque la cuchilla de la overlock se llevará la marca o dejará un hueco; haz un pequeño triángulo saliente hacia fuera o marca con tiza.",
+        "En tejidos muy abiertos o deshilachables (lino grueso, bouclé, seda fina): usa siempre piquetes hacia fuera (salientes) o hilván de sastre en lugar de cortar hacia el interior."
+      ]
+    },
+    {
+      "heading": "Tabla guía de piquetes estándar en confección de ropa",
+      "level": 2,
+      "paragraphs": [
+        "En patronaje profesional, el número de piquetes distingue al instante el delantero de la espalda, evitando coser una manga del revés.",
+        "Memoriza este código universal:"
+      ],
+      "table": {
+        "caption": "Código estándar de piquetes para identificar piezas en patronaje",
+        "headers": [
+          "Zona de la prenda",
+          "Marca habitual",
+          "Significado técnico",
+          "Precaución al cortar"
+        ],
+        "rows": [
+          [
+            "Sisa y copa de manga delantera",
+            "1 piquete simple",
+            "Identifica lado delantero de manga y cuerpo",
+            "Profundidad máx. 3-4 mm"
+          ],
+          [
+            "Sisa y copa de manga trasera",
+            "2 piquetes juntos (doble)",
+            "Identifica lado espalda (más embebido)",
+            "Separar ambos cortes 5 mm entre sí"
+          ],
+          [
+            "Centro de copa de manga",
+            "1 piquete superior",
+            "Casa con la costura del hombro",
+            "Alinear antes de embeber los lados"
+          ],
+          [
+            "Base de pinza de pecho/cintura",
+            "2 piquetes en los extremos",
+            "Marcan el ancho exacto de la pinza",
+            "Marcar vértice interior con alfiler o tiza"
+          ],
+          [
+            "Tope de cremallera / abertura",
+            "1 piquete transversal",
+            "Indica dónde termina la abertura",
+            "Nunca acercarse a la línea de costura"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencia entre piquetes de alineación y piquetes de descarga en curvas",
+      "level": 2,
+      "paragraphs": [
+        "No hay que confundir los piquetes de marcaje (que se hacen al cortar las piezas antes de coser) con los piquetes de descarga o alivio (clipping y notching), que se realizan después de coser una costura curva antes de darle la vuelta.",
+        "En una curva cóncava interior (como un cuello redondo o una sisa entallada), se hacen pequeños cortes rectos perpendiculares cada 1,5 cm llegando hasta 2 mm antes del pespunte para que el margen abra sin tirar. En una curva convexa exterior (como un cuello bebé redondeado), se recortan pequeños triángulos (muescas en V) para quitar exceso de tela y que no haga bultos al girar al derecho."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Si pasas de largo un piquete cortando demasiado profundo por accidente, fusiona inmediatamente un cuadrito pequeño de entretela ligera tejida sobre el revés de ese margen antes de coser la costura; así refuerzas la trama y evitas que se desgarre."
+      }
+    },
+    {
+      "heading": "Por qué usar tijeras de punta fina en lugar de tijeras grandes de sastre",
+      "level": 2,
+      "paragraphs": [
+        "Dar piquetes con la punta de unas tijeras pesadas de 24 cm es impreciso porque la hoja ancha tapa la visión exacta del milímetro donde estás cortando. Unas tijeras cortahilos de punta fina (como las Fiskars Micro-Tip o unas buenas tijeras de bordado cigüeña) te permiten apoyar únicamente los 3 mm de la punta en el borde y cerrar con control milimétrico.",
+        "Si trabajas con cúter rotativo sobre tapete, nunca intentes hacer piquetes hacia dentro con el disco de 45 mm porque se escapará hacia la pieza buena; corta las piezas con el cúter y da todos los piquetes al final con tu cortahilos de precisión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo marco el vértice interior de una pinza sin cortar la tela?",
+      "answer": "Los dos extremos abiertos de la base de la pinza se marcan con piquetes de 3 mm en el margen, pero el vértice interior nunca se corta: clava un alfiler perpendicular atravesando ambas capas justo en la punta del triángulo del patrón y marca ambos lados con tiza o bolígrafo borrable."
+    },
+    {
+      "question": "¿Qué hago si un patrón en PDF viene sin piquetes dibujados en la manga?",
+      "answer": "Mide con la cinta métrica de canto los centímetros de tu sisa delantera y trasera desde la costura del costado, y traslada manualmente un piquete simple delante y doble detrás en la copa de la manga antes de cortar."
+    },
+    {
+      "question": "¿Los piquetes se hacen antes o después de pasar la remalladora?",
+      "answer": "Se hacen al cortar la tela, antes de coser, para saber cómo unir las piezas. Como la remalladora recorta unos milímetros del borde al pasar, si vas a coser directamente con overlock haz los piquetes hacia fuera (pequeños picos salientes) o márcalos con alfileres transversales."
+    },
+    {
+      "question": "¿A qué distancia del pespunte hay que parar al dar piquetes de descarga en un cuello?",
+      "answer": "Detente siempre dejando unos 2 milímetros intactos antes de tocar el hilo de la costura. Si cortas un hilo del pespunte por error, la costura se abrirá al girar la vista."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}

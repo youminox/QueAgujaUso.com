@@ -1,0 +1,159 @@
+{
+  "id": 37,
+  "slug": "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Por Qué Mi Máquina de Coser Salta Puntadas: 8 Causas y Arreglos",
+  "metaDescription": "Guía práctica sobre por que mi maquina de coser salta puntadas: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "por que mi maquina de coser salta puntadas",
+  "secondaryKeywords": [
+    "por que mi maquina de coser salta puntadas guia",
+    "por que mi maquina de coser salta puntadas paso a paso",
+    "por que mi maquina de coser salta puntadas costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"por que mi maquina de coser salta puntadas\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Stretch 75/11",
+    "Schmetz Universal 130/705 H"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1108,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H / Stretch",
+    "needleSize": "75/11 a 100/16",
+    "pointType": "Stretch, Ballpoint, Jeans o Universal",
+    "fabricMatch": "Diagnóstico en punto, licra, mezclilla y algodón"
+  },
+  "directAnswer": "El 85 % de los saltos de puntada en una máquina de coser se deben a una aguja doblada, despuntada, mal colocada o inadecuada para el tejido (por ejemplo, coser licra con aguja Universal en lugar de Stretch). Otras causas frecuentes son el enhebrado fuera de las guías, pelusa en el garfio, tirar de la tela al coser o un desajuste de sincronización entre aguja y garfio.",
+  "recommendedProduct": {
+    "badge": "Solución rápida en punto",
+    "title": "Schmetz Stretch 130/705 H-S (75/11 y 90/14)",
+    "subtitle": "Agujas con rebaje especial y punta de bola media para eliminar saltos en licra y punto",
+    "features": [
+      "Ojo y garganta diseñados para evitar que el tejido elástico retenga el hilo",
+      "Punta de bola media que respeta el elastano sin cortar fibras",
+      "Estuche surtido 75/11 y 90/14 para camisetas, baño y sudadera"
+    ],
+    "queryES": "Schmetz Stretch 75 11 90 14 agujas maquina coser",
+    "queryUS": "Schmetz Stretch 75/11 90/14 sewing machine needles",
+    "ctaLabel": "Ver agujas Schmetz Stretch en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo se forma una puntada y por qué falla cuando se salta",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué tu máquina deja huecos largos sin enlazar el hilo superior con el inferior, conviene visualizar qué ocurre bajo la placa metálica. Cuando la aguja baja al fondo y empieza a subir, el hilo superior forma un pequeño lazo justo detrás del ojo de la aguja. En ese instante exacto, la punta del garfio giratorio u oscilante pasa a milímetros de la aguja, atrapa el lazo y lo rodea alrededor de la canilla.",
+        "Si la tela elástica se pega a la aguja y sube con ella (efecto bandera), si la aguja está ligeramente torcida o si el lazo no se forma en el punto preciso, la punta del garfio pasa de largo y no enlaza el hilo. El resultado es un salto de puntada."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico rápido: causa probable según el tipo de tela",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pensar en llevar la máquina al servicio técnico, identifica en qué material ocurre el fallo. Cada tejido suele delatar un origen distinto:",
+        "Revisa esta tabla de comprobación ordenada de lo más frecuente a lo menos habitual:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de saltos de puntada según el tejido y síntoma",
+        "headers": [
+          "Cuándo ocurre el salto",
+          "Causa más probable",
+          "Solución inmediata",
+          "Aguja recomendada"
+        ],
+        "rows": [
+          [
+            "En licra, camiseta o tela de baño",
+            "Aguja Universal sin rebaje Stretch",
+            "Cambiar a aguja Stretch y bajar presión del pie",
+            "Stretch 75/11 o 90/14"
+          ],
+          [
+            "Al cruzar costuras gruesas de vaquero",
+            "Aguja fina que se flexiona al entrar",
+            "Montar aguja gruesa Jeans y usar cuña niveladora",
+            "Jeans 100/16 o 110/18"
+          ],
+          [
+            "En algodón normal sin motivo aparente",
+            "Aguja despuntada, doblada o mal subida",
+            "Poner aguja nueva empujada hasta el tope superior",
+            "Universal 80/12 nueva"
+          ],
+          [
+            "En cualquier tela y de forma continua",
+            "Enhebrado incorrecto o garfio sucio / fuera de punto",
+            "Reenhebrar con pie arriba y limpiar zona de canilla",
+            "Verificar sistema 130/705 H"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Las 5 comprobaciones de aguja que resuelven la mayoría de los casos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una aguja que parece recta a simple vista puede tener una desviación de medio milímetro suficiente para impedir que el garfio atrape el hilo. Apoya la aguja sobre una superficie plana y bien iluminada (como la pantalla apagada de un móvil) por su cara plana trasera: si ves luz por debajo de la punta, está doblada y debes tirarla.",
+        "Comprueba también estos cuatro puntos antes de seguir cosiendo:"
+      ],
+      "bullets": [
+        "¿Está subida hasta el tope? Afloja el tornillo de sujeción, empuja la aguja hacia arriba todo lo que dé hasta tocar el pasador interno y vuelve a apretar.",
+        "¿Está orientada correctamente? En la inmensa mayoría de máquinas domésticas modernas, la cara plana del talón mira hacia atrás; si la pones de lado o al revés, saltará todas las puntadas.",
+        "¿Has usado aguja Stretch en telas con elastano? Las agujas Stretch tienen una hendidura especial que acerca la punta del garfio al lazo en tejidos elásticos.",
+        "¿Es el sistema correcto para tu máquina? Verifica que usas 130/705 H (talón plano) y no agujas industriales de talón redondo."
+      ]
+    },
+    {
+      "heading": "Errores de enhebrado, hilo y arrastre que provocan saltos",
+      "level": 2,
+      "paragraphs": [
+        "Si la aguja es nueva y adecuada pero los saltos continúan, revisa el recorrido del hilo superior. Un error clásico es olvidar pasar el hilo por la última guía metálica justo encima del tornillo de la aguja, o enhebrar con el prensatelas bajado (lo que impide que el hilo entre entre los discos de tensión).",
+        "También influye la técnica de costura: si tiras de la tela hacia atrás con las manos para ayudar a avanzar, estás doblando la aguja hacia ti mientras entra en la placa. Deja que los dientes de arrastre muevan la tela a su ritmo y limita tus manos a guiar la dirección sin tirar."
+      ],
+      "callout": {
+        "label": "Prueba rápida de pelusa en la canilla",
+        "text": "Desmonta la placa de aguja y saca el portacanillas. Si hay un tapón de pelusa compactada debajo de los dientes o alrededor del garfio, la tela rebota ligeramente hacia arriba en cada puntada y provoca saltos aleatorios. Limpia con un pincel seco (nunca soples con la boca por la humedad)."
+      }
+    },
+    {
+      "heading": "Cuándo es un problema mecánico de sincronización (fuera de punto)",
+      "level": 2,
+      "paragraphs": [
+        "Si después de montar una aguja nueva 80/12 bien colocada, limpiar el garfio, probar con hilo de poliéster de buena calidad y reenhebrar desde cero en un algodón medio la máquina sigue saltando puntadas en zigzag o en todas las costuras, es probable que se haya desincronizado el garfio respecto a la barra de aguja.",
+        "Esto suele ocurrir tras un golpe fuerte de la aguja contra un alfiler, una cremallera metálica o un cruce muy duro de vaquero. En ese escenario, la barra de aguja se desplaza un par de milímetros hacia arriba o el garfio pierde el tiempo exacto de cruce, y requiere ajuste en un servicio técnico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi máquina solo salta puntadas cuando hago zigzag y no en puntada recta?",
+      "answer": "Es un síntoma clásico de aguja ligeramente doblada, tejido elástico sin aguja Stretch o principio de desincronización del garfio. En el extremo izquierdo o derecho del zigzag la ventana de tiempo para atrapar el lazo es más crítica; empieza probando una aguja Stretch 75/11 o 90/14 nueva."
+    },
+    {
+      "question": "¿Puede el hilo viejo o barato causar saltos de puntada?",
+      "answer": "Sí. Los hilos muy viejos de algodón o los carretes baratos con grosor irregular se enganchan en las guías, pierden elasticidad y dejan demasiada pelusa en los discos de tensión, impidiendo que se forme un lazo limpio bajo la placa."
+    },
+    {
+      "question": "¿Qué hago si salta puntadas únicamente sobre las costuras gruesas de un vaquero?",
+      "answer": "Cambia a una aguja Jeans 100/16 o 110/18, alarga la puntada a 3,5 mm y usa una cuña niveladora detrás del prensatelas para que no quede inclinado. Así la aguja entra perpendicular y el garfio atrapa el hilo sin fallos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser",
+    "por-que-se-hacen-nudos-bolas-hilo-debajo-de-la-tela"
+  ]
+}

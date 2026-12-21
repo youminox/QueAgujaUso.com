@@ -1,0 +1,161 @@
+{
+  "id": 39,
+  "slug": "por-que-se-hacen-nudos-bolas-hilo-debajo-de-la-tela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Por Qué Se Hacen Nudos o Bolas de Hilo Debajo de la Tela",
+  "metaDescription": "Guía práctica sobre nudos de hilo debajo de la tela maquina coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "nudos de hilo debajo de la tela maquina coser",
+  "secondaryKeywords": [
+    "nudos de hilo debajo de la tela maquina coser guia",
+    "nudos de hilo debajo de la tela maquina coser paso a paso",
+    "nudos de hilo debajo de la tela maquina coser costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"nudos de hilo debajo de la tela maquina coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Coselotodo",
+    "Singer Bobinas Clase 15"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1225,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (Universal)",
+    "needleSize": "80/12 a 90/14",
+    "pointType": "Universal / Stretch según tela",
+    "fabricMatch": "Diagnóstico de enredos inferiores (nido de pájaro)"
+  },
+  "directAnswer": "Los nudos o bolas de hilo debajo de la tela casi nunca son culpa de la canilla inferior: ocurren porque el hilo superior tiene cero tensión y cae flojo hacia el garfio. La causa más habitual es enhebrar la máquina con el prensatelas bajado (los discos de tensión están cerrados), saltarse el ojal de la palanca tirahilos o empezar a coser sin sujetar ambos cabos de hilo durante las tres primeras puntadas.",
+  "recommendedProduct": {
+    "badge": "Repuesto esencial",
+    "title": "Hilo Gütermann Coselotodo + Bobinas Singer Clase 15",
+    "subtitle": "Hilo uniforme sin pelusa y canillas transparentes calibradas para eliminar atascos en la lanzadera",
+    "features": [
+      "Hilo de poliéster Micro Core que no suelta fibras dentro del portacanillas",
+      "Canillas Clase 15 sin rebabas plásticas que frenen el giro inferior",
+      "Combinación fiable para estabilizar la tensión superior e inferior"
+    ],
+    "queryES": "Gutermann Coselotodo canillas clase 15 maquina coser",
+    "queryUS": "Gutermann Sew-All thread class 15 bobbins",
+    "ctaLabel": "Ver hilos y canillas en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "La paradoja del nido de pájaro: el fallo está arriba, no abajo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando levantas la tela y descubres una maraña espesa de hilo enredada por debajo (lo que en taller se conoce como nido de pájaro), el instinto lleva a culpar inmediatamente a la canilla o bobina inferior. Sin embargo, en el 90 % de los casos ese enredo está formado por el hilo superior que ha bajado sin control.",
+        "Al formar una puntada, la aguja lleva el hilo superior por debajo de la placa metálica para rodear la canilla y luego la palanca tirahilos debe tirar de él hacia arriba para cerrar el nudo en el centro de la tela. Si el hilo superior no encuentra resistencia en los discos de tensión, el tirahilos no logra recuperarlo y en cada vuelta del garfio se acumulan bucles nuevos debajo del tejido hasta bloquear la máquina."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de tocar la canilla",
+        "text": "Nunca gires el tornillo pequeño del portacanillas como primera reacción. El 95 % de las bolas de hilo debajo de la tela se corrigen simplemente subiendo el prensatelas y volviendo a enhebrar el recorrido superior."
+      }
+    },
+    {
+      "heading": "Paso a paso para desenredar y reenhebrar sin forzar la mecánica",
+      "level": 2,
+      "paragraphs": [
+        "Si la tela ha quedado atrapada sobre la placa de aguja por un bloque de hilo enredado, no tires de ella con fuerza porque podrías doblar la aguja o rayar el garfio. Sigue esta secuencia ordenada para liberar la costura y dejar la máquina lista en dos minutos:"
+      ],
+      "bullets": [
+        "Apaga la máquina o retira el pie del pedal, gira el volante hacia ti para subir la aguja al punto más alto y levanta la palanca del prensatelas.",
+        "Desliza unas tijeras pequeñas entre la tela y la placa metálica para cortar los hilos atrapados debajo y retira la labor con suavidad.",
+        "Saca la canilla y limpia con un pincel cualquier resto de hebra o pelusa que haya quedado en el garfio o en los dientes de arrastre.",
+        "Con el prensatelas SIEMPRE ARRIBA (para abrir los discos de tensión), retira todo el hilo superior y vuelve a enhebrarlo desde el carrete pasando con firmeza por la ranura de tensión, el ojal del tirahilos y el ojo de la aguja."
+      ]
+    },
+    {
+      "heading": "Tabla de causas exactas según el tipo de nudo debajo de la tela",
+      "level": 2,
+      "paragraphs": [
+        "Observar en qué momento aparece el enredo te permite identificar al instante si el problema viene del enhebrado, del arranque inicial o de una canilla mal colocada. Consulta esta guía rápida de diagnóstico:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de nudos y bolas de hilo en la cara inferior de la tela",
+        "headers": [
+          "Dónde aparece el problema",
+          "Causa técnica real",
+          "Corrección inmediata"
+        ],
+        "rows": [
+          [
+            "Bola gigante solo al inicio de la costura",
+            "Empezar sin sujetar los dos cabos de hilo hacia atrás",
+            "Sujeta ambos hilos 3-4 puntadas al arrancar"
+          ],
+          [
+            "Bucles flojos continuos en toda la línea inferior",
+            "Hilo superior fuera de los discos de tensión (enhebrado con pie abajo)",
+            "Sube el prensatelas, reenhebra y revisa dial en 4"
+          ],
+          [
+            "Atasco brusco tras 5-10 puntadas con ruido seco",
+            "Hilo salido de la palanca tirahilos superior",
+            "Verifica que la hebra pasa por el ojal metálico móvil"
+          ],
+          [
+            "Nudos intermitentes con hilo superior bien puesto",
+            "Canilla devanada floja, dañada o colocada al revés",
+            "Rebobina con tensión y verifica giro en P (horizontal) o sentido horario"
+          ],
+          [
+            "Enredos al coser punto elástico o telas muy finas",
+            "La tela se hunde en el orificio de la placa de aguja",
+            "Usa aguja Stretch/Microtex nueva y papel de seda debajo al inicio"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo evitar los nudos al empezar cada costura",
+      "level": 2,
+      "paragraphs": [
+        "Muchos enredos ocurren únicamente en el primer centímetro de costura, aunque el resto de la línea salga perfecta. Cuando la aguja baja por primera vez, si el cabo libre del hilo superior es demasiado corto o queda suelto delante del prensatelas, el garfio lo arrastra hacia abajo y lo enreda con la hebra de la canilla.",
+        "Para evitarlo definitivamente, deja siempre entre 10 y 15 centímetros de cola tanto del hilo superior como del inferior, pásalos juntos por debajo de la suela del prensatelas hacia atrás y sujétalos suavemente con la mano izquierda durante las tres primeras puntadas (o mientras das el remate inicial). También ayuda clavar la aguja girando el volante a mano en la primera puntada antes de pisar el pedal."
+      ]
+    },
+    {
+      "heading": "Errores con la canilla y la aguja que provocan enredos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el fallo principal suele estar arriba, existen tres errores abajo que también desencadenan nudos: usar una canilla de altura equivocada (por ejemplo, meter una bobina Clase 66 más baja o metálica en una máquina moderna diseñada para Clase 15 transparente), colocar la canilla girando en sentido contrario al que indica la tapa de tu máquina, o saltar el muelle tensor lateral del portacanillas.",
+        "Por último, una aguja despuntada, ligeramente doblada o demasiado gruesa para una tela fina empuja las fibras hacia el hueco de la placa metálica en lugar de perforarlas con limpieza. Si la tela es arrastrada hacia abajo en cada puntada, el hilo no puede tensarse y forma bolas en el revés. Cambiar a una aguja nueva 70/10 u 80/12 adecuada al tejido suele devolver la puntada perfecta de inmediato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se hacen nudos abajo justo después de cambiar la canilla?",
+      "answer": "Porque al colocar la canilla nueva es fácil olvidarse de pasar el hilo por la ranura de tensión del portacanillas o colocar el carrete girando en sentido inverso. En máquinas de carga superior, el hilo suele salir formando una letra «P» (hacia la izquierda) al mirarlo desde arriba."
+    },
+    {
+      "question": "¿Qué número de tensión evita los bucles debajo de la tela?",
+      "answer": "En la gran mayoría de máquinas domésticas, el rango neutro para costura recta en algodón medio está entre el 3,5 y el 5 (habitualmente en el 4). Si con tensión 4 o 5 siguen saliendo lazos abajo, el hilo no está metido dentro de los discos de tensión superiores."
+    },
+    {
+      "question": "¿Puede la pelusa en el garfio causar bolas de hilo?",
+      "answer": "Sí. Cuando se acumula pelusa compacta de hilos económicos debajo de la placa de aguja o alrededor del portacanillas, frena el paso libre del hilo inferior y engancha la lazada del hilo superior, provocando atascos repetitivos cada pocos centímetros."
+    },
+    {
+      "question": "¿Sirve poner un trozo de papel debajo de la tela para que no se enrede al empezar?",
+      "answer": "Sí, especialmente en esquinas finas, gasa, seda o punto muy elástico. Colocar una tira pequeña de papel de seda o estabilizador hidrosoluble bajo el borde inicial evita que los dientes de arrastre empujen la tela dentro del orificio de la placa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

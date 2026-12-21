@@ -1,0 +1,159 @@
+{
+  "id": 101,
+  "slug": "como-usar-prensatelas-sobrehilado-falso-overlock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensatelas-y-accesorios-maquina",
+  "title": "Cómo Usar el Prensatelas de Falso Overlock sin Encoger el Borde",
+  "metaDescription": "Guía práctica sobre como usar prensatelas falso overlock: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como usar prensatelas falso overlock",
+  "secondaryKeywords": [
+    "como usar prensatelas falso overlock guia",
+    "como usar prensatelas falso overlock paso a paso",
+    "como usar prensatelas falso overlock costura",
+    "prensatelas y accesorios maquina consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como usar prensatelas falso overlock\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Prensatelas Sobrehilado"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-kits-prensatelas-universales-maquina-de-coser",
+    "mejores-prensatelas-doble-arrastre-walking-foot",
+    "como-saber-si-mi-maquina-es-cana-baja-alta-o-inclinada",
+    "como-instalar-y-usar-prensatelas-doble-arrastre-walking-foot"
+  ],
+  "needleBadge": {
+    "systemCode": "Prensatelas Overcast (C / G)",
+    "needleSize": "80/12 o 90/14",
+    "pointType": "Universal (plano) o Jersey/Stretch (punto)",
+    "fabricMatch": "Márgenes de costura en algodón, lino, sarga y punto sin remalladora"
+  },
+  "directAnswer": "El prensatelas de sobrehilado o falso overlock evita que el borde de la tela se enrolle o encoja gracias a una pequeña barra metálica central (dedo guía) sobre la que cae el hilo al hacer zigzag o puntada sobrehilada. Para usarlo bien, apoya el canto cortado de la tela contra la guía lateral negra o metálica, selecciona un ancho de zigzag de 4,5 a 5 mm y comprueba antes girando el volante a mano que la aguja no golpea la barra central.",
+  "recommendedProduct": {
+    "badge": "Accesorio clave",
+    "title": "Prensatelas de Sobrehilado / Falso Overlock Snap-On Universal",
+    "subtitle": "Pie metálico con guía lateral y barra central antienrollado compatible con máquinas domésticas de caña baja",
+    "features": [
+      "Mantiene el borde de la tela totalmente plano incluso con tensiones medias en zigzag tupido",
+      "Aleta guía lateral para alinear márgenes de costura rectos de principio a fin",
+      "Acople rápido snap-on compatible con Singer, Brother, Alfa, Janome y Juki domésticas"
+    ],
+    "queryES": "prensatelas sobrehilado falso overlock caña baja",
+    "queryUS": "Overcast Overlock Presser Foot Low Shank Snap On",
+    "ctaLabel": "Ver prensatelas de sobrehilado en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué se enrolla el borde cuando sobrehilas con un prensatelas normal",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has intentado rematar el margen de costura de una tela fina de lino o viscosa haciendo un zigzag con el prensatelas universal plano, habrás visto cómo el hilo tira de la orilla hacia dentro formando un cordón arrugado y rígido. Eso ocurre porque no hay nada que reserve hilo extra cuando la aguja cae fuera del borde derecho de la tela.",
+        "El prensatelas de falso overlock (llamado Overcast foot, pie G o pie C según la marca) soluciona ese problema mediante una fina varilla o pin metálico situado justo en el centro de la abertura de la aguja. Cuando la aguja oscila hacia la derecha fuera de la tela, la lazada pasa por encima de esa varilla metálica; al avanzar la tela, el hilo queda con la holgura exacta para abrazar el canto sin estrangularlo."
+      ]
+    },
+    {
+      "heading": "Instalación y comprobación manual obligatoria antes de pisar el pedal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque este prensatelas es muy fácil de acoplar en máquinas de caña baja mediante el sistema snap-on, tiene un punto crítico de seguridad mecánica: si el ancho de zigzag es demasiado estrecho (por ejemplo 2 o 3 mm), la aguja bajará justo encima de la barra metálica central y se partirá al instante.",
+        "Sigue siempre este orden antes de empezar a coser: coloca el pie en el soporte, apoya el borde derecho de la tela pegado a la guía lateral negra del pie, selecciona el programa de sobrehilado o zigzag amplio (entre 4,5 y 5,5 mm) y gira el volante lateral hacia ti dando dos vueltas completas. Observa con atención cómo la aguja cae alternativamente dentro de la tela (a la izquierda de la barra) y en el aire fuera del borde (a la derecha de la barra) sin rozar el metal."
+      ],
+      "callout": {
+        "title": "Precaución vital con el ancho de puntada",
+        "text": "Nunca uses puntada recta con el prensatelas de falso overlock puesto, ni un zigzag menor de 4 mm. En muchas máquinas la aguja golpearía directamente la lengüeta metálica central."
+      }
+    },
+    {
+      "heading": "Tabla de ajustes exactos según el tipo de tela",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de si tu máquina tiene puntadas específicas de sobrehilado cerrado o solo zigzag clásico, ajusta los parámetros de largo, ancho y tensión según la tabla siguiente:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada para sobrehilado con prensatelas falso overlock",
+        "headers": [
+          "Tipo de tejido",
+          "Puntada recomendada",
+          "Ancho / Largo",
+          "Tensión superior"
+        ],
+        "rows": [
+          [
+            "Popelín, algodón y sábanas",
+            "Zigzag estándar o sobrehilado abierto",
+            "Ancho 5 mm / Largo 2,5 mm",
+            "3,5 – 4 (estándar)"
+          ],
+          [
+            "Lino abierto o telas que deshilachan mucho",
+            "Sobrehilado cerrado (puntada en L / overlock)",
+            "Ancho 5 mm / Largo 2,0 mm",
+            "3 – 3,5 (algo floja)"
+          ],
+          [
+            "Viscosa, gasa o forros muy finos",
+            "Zigzag de 3 pasos (tricot)",
+            "Ancho 5 mm / Largo 2,0 mm",
+            "2,5 – 3 (baja)"
+          ],
+          [
+            "Punto jersey o camiseta",
+            "Sobrehilado elástico inclinado + aguja Jersey",
+            "Ancho 5 mm / Largo 2,5 mm",
+            "3 – 3,5"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo guiar la tela para no dejar huecos ni morder la costura",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de este prensatelas depende de mantener el canto cortado de la tela rozando suavemente la pared vertical de la guía lateral negra durante todo el recorrido. Si dejas que la tela se meta hacia la derecha por encima de la guía, el margen quedará doblado; si la alejas hacia la izquierda, las puntadas de la derecha caerán al aire dejando bucles flojos.",
+        "Tampoco intentes usar este pie para recortar tela como hace una remalladora real: el prensatelas de falso overlock no lleva cuchilla de corte. Por ello, iguala previamente el margen con tus tijeras o cúter rotativo antes de sobrehilar."
+      ],
+      "bullets": [
+        "Si sobrehilas antes de coser las piezas por separado, obtendrás un margen limpio y plano ideal para costuras abiertas con plancha.",
+        "Si prefieres coser primero y sobrehilar después las dos capas juntas, recorta el margen a 1 cm exacto antes de pasar el falso overlock."
+      ]
+    },
+    {
+      "heading": "Falso overlock frente a una remalladora real: cuándo basta cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Conviene tener claras las diferencias de acabado. El prensatelas de falso overlock en una máquina doméstica estándar ofrece un remate muy digno y limpio para costuras interiores de vestidos, pantalones de lino, cortinas y cojines sin necesidad de invertir en una segunda máquina ni en cuatro conos de hilo.",
+        "No obstante, en confección diaria de ropa deportiva o camisetas muy elásticas, la velocidad, el transporte diferencial antiondas y la costura simultánea de cuatro hilos de una remalladora real siguen siendo insuperables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me rompe la aguja al usar el prensatelas de falso overlock?",
+      "answer": "Ocurre porque el ancho de zigzag está demasiado estrecho o la posición de la aguja está desplazada a la izquierda, haciendo que la punta choque contra la varilla metálica central del pie. Usa un ancho de al menos 4,5–5 mm y comprueba siempre dos puntadas girando el volante a mano."
+    },
+    {
+      "question": "¿Puedo usar este prensatelas en máquinas Singer, Brother y Alfa?",
+      "answer": "Sí, prácticamente todos los prensatelas snap-on de caña baja encajan en Singer, Brother, Alfa, Janome, Elna y Lidl Silvercrest. Solo comprueba que el pasador transversal del pie coincida con tu soporte de caña baja."
+    },
+    {
+      "question": "¿Qué hago si el borde sigue encogiéndose un poco en telas muy finas como gasa?",
+      "answer": "Baja la tensión del hilo superior entre 2,5 y 3, utiliza una aguja fina 70/10 y cambia a la puntada de zigzag de tres pasos (que da tres puntaditas cortas por cada oscilación) para repartir la tensión sin arrugar."
+    },
+    {
+      "question": "¿El prensatelas de sobrehilado corta la tela sobrante?",
+      "answer": "No, el prensatelas estándar de sobrehilado solo guía y evita el enrollado. Existen adaptadores externos con cuchilla lateral ('side cutter'), aunque suelen ser lentos y fuerzan bastante la barra de aguja frente a una remalladora dedicada."
+    }
+  ]
+}

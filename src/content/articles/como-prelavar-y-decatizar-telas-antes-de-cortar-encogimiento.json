@@ -1,0 +1,163 @@
+{
+  "id": 201,
+  "slug": "como-prelavar-y-decatizar-telas-antes-de-cortar-encogimiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Cómo Prelavar y Decatizar Telas Antes de Cortar (Tabla de Encogimiento)",
+  "metaDescription": "Guía práctica sobre prelavar telas antes de coser cuanto encogen: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "prelavar telas antes de coser cuanto encogen",
+  "secondaryKeywords": [
+    "prelavar telas antes de coser cuanto encogen guia",
+    "prelavar telas antes de coser cuanto encogen paso a paso",
+    "prelavar telas antes de coser cuanto encogen costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"prelavar telas antes de coser cuanto encogen\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Rowenta DW5280 Steam Force"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 1024,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Preparación Textil",
+    "needleSize": "Encogimiento 2 % - 10 %",
+    "pointType": "Prelavado + Decatizado con vapor",
+    "fabricMatch": "Algodón, lino, viscosa, vaquero y lana"
+  },
+  "directAnswer": "Debes prelavar y secar cualquier tela lavable antes de cortar el patrón usando exactamente el mismo programa de lavado que tendrá la prenda terminada: el lino, el algodón y la viscosa pueden encoger entre un 3 % y un 10 % en el primer lavado. Las lanas y sedas delicadas que no irán a la lavadora se decatizan con vapor abundante y un paño protector sin empaparlas.",
+  "recommendedProduct": {
+    "badge": "Herramienta clave",
+    "title": "Rowenta DW5280 Focus Excel (Plancha de Vapor Taller)",
+    "subtitle": "Plancha de suela Microsteam 400 HD ideal para decatizar telas y asentar la trama antes de cortar",
+    "features": [
+      "Vapor abundante para decatizar lana y estabilizar el hilo recto",
+      "Suela de acero inoxidable con punta precisa para alisar orillos",
+      "Calor uniforme sin goteo para preparar metros de tela antes del patrón"
+    ],
+    "queryES": "Rowenta DW5280 Focus Excel plancha",
+    "queryUS": "Rowenta DW5280 Focus Excel steam iron",
+    "ctaLabel": "Ver Rowenta DW5280 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué prelavar evita que una prenda perfecta se arruine tras el primer lavado",
+      "level": 2,
+      "paragraphs": [
+        "Durante la fabricación industrial, los tejidos se someten a tensión mecánica en los telares y reciben baños de apresto o almidón para llegar lisos y vistosos a la tienda. En cuanto esa tela entra en contacto con el agua por primera vez, las fibras se relajan y recuperan su dimensión natural, encogiendo sobre todo a lo largo (en dirección de la urdimbre).",
+        "Si cortas y coses un vestido de lino o una camisa de algodón sin prelavar, el primer lavado en casa puede encoger el largo 4 o 5 centímetros o deformar las costuras si mezclaste dos telas con distinto porcentaje de encogimiento (por ejemplo, popelín exterior con forro sintético)."
+      ]
+    },
+    {
+      "heading": "Tabla de encogimiento real según la fibra y método recomendado",
+      "level": 2,
+      "paragraphs": [
+        "No todas las telas encogen igual ni toleran la misma temperatura de agua o secadora. La regla de oro es lavar la tela exactamente igual (o un poco más cálido) que como lavarás la prenda ya cosida.",
+        "Consulta esta tabla antes de meter los metros de tela al tambor:"
+      ],
+      "table": {
+        "caption": "Porcentaje de encogimiento habitual y método de preparación antes de cortar",
+        "headers": [
+          "Tipo de fibra / tejido",
+          "Encogimiento típico",
+          "Cómo prelavar o decatizar",
+          "Secado recomendado"
+        ],
+        "rows": [
+          [
+            "Algodón, popelín, franela y mezclilla",
+            "3 % - 6 %",
+            "Lavadora 30-40 °C (programa corto)",
+            "Tendido o secadora suave si se usará luego"
+          ],
+          [
+            "Lino 100 % y mezclas de lino",
+            "5 % - 10 %",
+            "Lavadora 30 °C (rematar bordes antes)",
+            "Al aire libre y planchar húmedo"
+          ],
+          [
+            "Viscosa, rayón y bambú",
+            "5 % - 9 %",
+            "Lavado delicado frío / a mano",
+            "Tendido plano o en percha sin retorcer"
+          ],
+          [
+            "Lana de sastrería y paño",
+            "2 % - 5 % (si se moja mal)",
+            "Decatizado con vapor (sin lavadora)",
+            "Secar extendida sobre mesa antes de cortar"
+          ],
+          [
+            "Poliéster, licra y nailon sintético",
+            "0 % - 2 %",
+            "Lavado frío suave para quitar tintes",
+            "Secado al aire lejos del sol directo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo evitar que la tela se deshilache o se haga un ovillo en la lavadora",
+      "level": 2,
+      "paragraphs": [
+        "Meter tres metros de lino suelto en la lavadora sin preparar los bordes cortados provoca un enredo enorme de flecos que cuesta media hora desenredar y te hace perder centímetros valiosos de tela.",
+        "Sigue estos cuatro pasos rápidos antes de lavar:"
+      ],
+      "bullets": [
+        "Pasa un zigzag ancho o una pasada rápida de remalladora por los dos extremos cortados de la pieza (o recorta con tijeras dentadas de zigzag).",
+        "También puedes doblar la tela por la mitad enfrentando los dos extremos cortados y coserlos juntos con una puntada larga de 5 mm para formar un tubo cerrado; al salir de la lavadora descoses esa línea.",
+        "Lava los colores intensos (vaquero índigo, rojo, negro) por separado o con toallitas atrapacolor para eliminar el exceso de tinte.",
+        "Saca la tela de la lavadora en cuanto termine el centrifugado suave y plánchala cuando aún esté ligeramente húmeda."
+      ],
+      "callout": {
+        "label": "Qué hacer con las telas de patchwork (Fat Quarters)",
+        "text": "Si haces patchwork con precortados pequeños (Fat Quarters o Jelly Rolls), no los metas en la lavadora porque se deshilachan y deforman demasiado. Puedes coser el quilt sin prelavar y lavarlo todo junto al terminar para lograr el clásico efecto ligeramente arrugado (crinkle), o bien rociar con agua y planchar en la tabla."
+      }
+    },
+    {
+      "heading": "Cómo decatizar la lana y tejidos de sastrería con plancha de vapor",
+      "level": 2,
+      "paragraphs": [
+        "Las telas de lana 100 %, tweed, crepé de lana y terciopelos delicados no deben meterse en la lavadora porque se enfieltran o pierden su caída original. En su lugar se aplica el decatizado (encogimiento controlado con vapor).",
+        "Extiende la tela doblada sobre la tabla, coloca encima un paño fino de algodón húmedo (o usa la plancha con mucho vapor sin apoyar todo el peso directamente sobre el pelo de la lana) y ve avanzando por secciones dejando que el vapor penetre. Deja enfriar y secar completamente la tela plana durante un par de horas antes de apoyar los patrones encima."
+      ]
+    },
+    {
+      "heading": "Cómo alinear el hilo recto tras el prelavado antes de cortar",
+      "level": 2,
+      "paragraphs": [
+        "Tras lavar y planchar la tela, comprueba que los dos orillos laterales coinciden perfectamente sin hacer bolsas diagonales al doblarla por la mitad. Si la tela quedó ligeramente torcida en el centrifugado, tira suavemente en diagonal opuesta y asienta con vapor antes de colocar el patrón; así evitarás que las perneras de tus pantalones o las costuras de tus camisetas se giren hacia adelante al usarlas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta tela extra debo comprar si voy a prelavar?",
+      "answer": "En tejidos de algodón, lino o viscosa conviene comprar entre un 10 % y un 15 % adicional (por ejemplo, 20 o 30 cm extra por cada 2 metros) para cubrir el encogimiento longitudinal y el recorte de los extremos deshilachados."
+    },
+    {
+      "question": "¿Se puede prelavar la entretela termoadhesiva?",
+      "answer": "Nunca metas la entretela termoadhesiva en la lavadora porque perdería el pegamento o se arrugaría. Si necesitas encoger una entretela de algodón antes de pegarla, sumérgela 10 minutos en agua templada sin frotar ni estrujar y déjala secar extendida sobre una toalla."
+    },
+    {
+      "question": "¿Hace falta prelavar las telas sintéticas de poliéster 100 %?",
+      "answer": "El poliéster apenas encoge (0-1 %), pero un lavado rápido en agua fría elimina los aprestos químicos de fábrica y posibles restos de tinte que podrían manchar tus manos o el prensatelas al coser."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}

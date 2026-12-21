@@ -1,0 +1,162 @@
+{
+  "id": 48,
+  "slug": "por-que-canillas-clase-15-y-15j-no-son-intercambiables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensatelas-y-accesorios-maquina",
+  "title": "Por Qué las Canillas Clase 15, 15J y 66 No Son Intercambiables",
+  "metaDescription": "Guía práctica sobre diferencia canillas clase 15 15j y 66: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "diferencia canillas clase 15 15j y 66",
+  "secondaryKeywords": [
+    "diferencia canillas clase 15 15j y 66 guia",
+    "diferencia canillas clase 15 15j y 66 paso a paso",
+    "diferencia canillas clase 15 15j y 66 costura",
+    "prensatelas y accesorios maquina consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"diferencia canillas clase 15 15j y 66\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Bobinas Clase 15",
+    "Brother SA156"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Canillas / Bobinas 15 · 15J · 66",
+    "needleSize": "Altura 10,5 - 11,7 mm · Ø 20,5 mm",
+    "pointType": "Caras planas vs caras ligeramente convexas",
+    "fabricMatch": "Garfios oscilantes y rotativos domésticos"
+  },
+  "directAnswer": "Las canillas (bobinas) Clase 15, 15J y 66 no son intercambiables porque varían en altura (entre 10,5 y 11,7 mm) y en la curvatura de sus tapas: la Clase 15 tiene caras totalmente planas, la Clase 66 presenta caras levemente abombadas y menor altura, y la Clase 15J es algo más estrecha y redondeada en los bordes para portacanillas electrónicos Singer. Mezclarlas provoca bucles abajo, tensión errática y golpes de aguja.",
+  "recommendedProduct": {
+    "badge": "Recambio original",
+    "title": "Pack de Bobinas Originales Brother SA156 / Clase 15 Transparentes",
+    "subtitle": "Canillas de plástico de caras planas (11,5 mm) libres de rebabas para máquinas Brother, Janome y Singer Clase 15",
+    "features": [
+      "Medidas exactas de fábrica (20,5 x 11,5 mm) para carga horizontal superior",
+      "Policarbonato transparente sin deformaciones que mantiene constante la tensión inferior",
+      "Compatibles con la mayoría de máquinas domésticas modernas de Clase 15"
+    ],
+    "queryES": "Brother SA156 canillas clase 15 originales",
+    "queryUS": "Brother SA156 Class 15 bobbins genuine",
+    "ctaLabel": "Ver canillas Clase 15 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Un milímetro de diferencia que arruina la tensión inferior",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, casi todas las canillas de máquina doméstica parecen ruedas idénticas de unos dos centímetros de diámetro. Sin embargo, el portacanillas (la cápsula donde gira la bobina) está mecanizado con tolerancias de décimas de milímetro. Cuando colocas una canilla más baja de lo debido, baila verticalmente en cada puntada y el hilo inferior sale a tirones irregulares.",
+        "Al revés, si introduces una canilla medio milímetro más alta o con tapas planas donde corresponde una convexa, la tapa transparente de la máquina o el muelle de tensión presionan demasiado el plástico. El resultado inmediato son nidos de hilo bajo la tela, roturas repetidas o incluso la aguja chocando contra el plástico de la bobina."
+      ]
+    },
+    {
+      "heading": "Tabla técnica: medidas reales de canillas Clase 15, 15J y 66",
+      "level": 2,
+      "paragraphs": [
+        "Para identificar qué bobina utiliza exactamente tu máquina sin depender solo del color del envase, conviene comparar tanto la altura como el perfil lateral de las caras.",
+        "Consulta esta tabla de especificaciones reales:"
+      ],
+      "table": {
+        "caption": "Diferencias dimensionales y compatibilidad de bobinas domésticas",
+        "headers": [
+          "Tipo de canilla",
+          "Altura aproximada",
+          "Perfil de caras",
+          "Máquinas habituales"
+        ],
+        "rows": [
+          [
+            "Clase 15 (15A / SA156)",
+            "11,5 - 11,7 mm",
+            "Totalmente planas",
+            "Brother (SA156), Janome, Singer Heavy Duty/Tradition, Alfa modernas"
+          ],
+          [
+            "Clase 15J (Singer)",
+            "10,7 - 11,2 mm (bordes redondeados)",
+            "Ligeramente abombadas / cónicas",
+            "Singer Futura, Quantum Stylist, Confidence, Curvy, One"
+          ],
+          [
+            "Clase 66 (Singer)",
+            "10,7 mm",
+            "Levemente curvas (lenteja)",
+            "Singer Promise 1408/1409, Simple, Brilliance y clásicas 66/99/201"
+          ],
+          [
+            "Clase L (Industrial / Bordado)",
+            "8,9 mm",
+            "Planas (perfil muy bajo)",
+            "Máquinas industriales recta, Juki TL y bordadoras Brother/Babylock"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Clase 15 frente a 15J: la trampa habitual en máquinas Singer",
+      "level": 2,
+      "paragraphs": [
+        "La confusión entre Clase 15 y Clase 15J es una de las averías más frecuentes en talleres domésticos. Aunque ambas comparten un diámetro cercano a los 20,5 mm, la canilla 15J fue diseñada por Singer para sus portacanillas horizontales computarizados (como las series Futura, Confidence o Quantum Stylist). Sus bordes son ligeramente más estrechos y redondeados.",
+        "Si metes una bobina Clase 15 plana estándar dentro de una Singer que pide 15J, la bobina entra un poco justa, roza contra la placa metálica superior y frena el giro; en cambio, si metes una 15J dentro de una máquina de Clase 15 (como una Brother o una Singer Heavy Duty), queda holgada y genera bucles irregulares en la parte inferior de la costura."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Si tienes dudas con una canilla suelta del costurero, apóyala de canto sobre una mesa lisa y mira la parte superior contra la luz: la Clase 15 es un cilindro completamente plano arriba y abajo, mientras que la Clase 66 y la 15J muestran una ligera curva convexa en el perfil."
+      }
+    },
+    {
+      "heading": "Plástico frente a metal: cuándo no debes cambiar de material",
+      "level": 2,
+      "paragraphs": [
+        "Otro error frecuente es comprar bobinas metálicas Clase 15 para una máquina moderna de carga horizontal superior (drop-in) que venía de fábrica con canillas de plástico transparente. Muchos portacanillas horizontales actuales incorporan un pequeño imán en el fondo o sensores ópticos que detectan el nivel de hilo a través del plástico.",
+        "Si colocas una bobina metálica pesada sobre un garfio horizontal magnetizado, el imán atrae la canilla hacia abajo y bloquea la tensión inferior, además de desgastar el portacanillas plástico por fricción. Respeta siempre el material original de fábrica: plástico transparente para carga horizontal moderna, y metal (o plástico original indicado) en canillero vertical metálico clásico."
+      ]
+    },
+    {
+      "heading": "Cómo evitar bobinas genéricas defectuosas en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Los paquetes muy baratos de 50 canillas predevanadas o vacías sin marca suelen presentar rebabas de inyección en el orificio central y en los bordes interiores. Cuando el devanador intenta girar una bobina con rebabas, el hilo se acumula de forma cónica en un extremo y la canilla vibra dentro del canillero.",
+        "Invierte en packs originales (Brother SA156, Janome o Singer Clase 15/15J/66 según tu modelo) y desecha inmediatamente cualquier canilla que tenga una muesca golpeada por la aguja o cuyo plástico esté deformado por el calor."
+      ],
+      "bullets": [
+        "Guarda las canillas de diferentes máquinas en cajas separadas y etiquetadas para no mezclarlas nunca.",
+        "No reutilices bobinas agrietadas: un borde astillado engancha el hilo inferior en cada vuelta.",
+        "Devana siempre a velocidad media-alta constante para que el hilo quede firme y uniforme."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las canillas Brother SA156 sirven para máquinas Singer Heavy Duty?",
+      "answer": "Sí. Las máquinas Singer Heavy Duty (4411, 4423, 4432) utilizan bobinas de plástico transparente Clase 15 de caras planas (11,5 mm), que tienen exactamente las mismas dimensiones que las Brother SA156 originales."
+    },
+    {
+      "question": "¿Qué canilla usa la Singer Promise 1408 o 1409?",
+      "answer": "La serie Singer Promise 1408/1409 y muchos modelos Tradition con canillero vertical oscilante utilizan bobinas Clase 66 (o en algunas revisiones recientes Clase 15 según manual), nunca 15J. Comprueba siempre la referencia exacta en la última página del manual de tu máquina."
+    },
+    {
+      "question": "¿Qué pasa si uso una canilla metálica en lugar de una de plástico transparente?",
+      "answer": "En máquinas con carga horizontal superior (drop-in) diseñadas para plástico, una bobina metálica pesa más, puede quedar frenada por los imanes del garfio y provoca roturas o atascos. Solo usa canillas metálicas si tu máquina trae portacanillas vertical metálico y así lo indica el fabricante."
+    },
+    {
+      "question": "¿Cómo sé qué clase de canilla usa mi máquina si perdí el manual?",
+      "answer": "Busca el número de modelo exacto de tu máquina (en la placa trasera) junto a la palabra \"bobbin class\" o \"tipo de canilla\" en la web oficial de soporte de la marca, y mide la altura de una bobina original que traía la máquina en la caja de accesorios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-prensatelas-universales-maquina-de-coser",
+    "mejores-prensatelas-doble-arrastre-walking-foot",
+    "como-saber-si-mi-maquina-es-cana-baja-alta-o-inclinada",
+    "como-instalar-y-usar-prensatelas-doble-arrastre-walking-foot"
+  ]
+}

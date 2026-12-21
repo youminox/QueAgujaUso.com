@@ -1,0 +1,160 @@
+{
+  "id": 209,
+  "slug": "como-coser-curvas-esquinas-90-grados-y-cuellos-con-precision",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Coser Curvas Cerradas, Esquinas de 90° y Cuellos Precisos",
+  "metaDescription": "Guía práctica sobre como coser curvas y esquinas perfectas: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como coser curvas y esquinas perfectas",
+  "secondaryKeywords": [
+    "como coser curvas y esquinas perfectas guia",
+    "como coser curvas y esquinas perfectas paso a paso",
+    "como coser curvas y esquinas perfectas costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como coser curvas y esquinas perfectas\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Clover Wonder Clips"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1162,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ],
+  "needleBadge": {
+    "systemCode": "130/705 H / H-M",
+    "needleSize": "80/12",
+    "pointType": "Universal o Microtex (pespuntes)",
+    "fabricMatch": "Cuellos de camisa, solapas, sisas, neceseres curvos y bolsillos"
+  },
+  "directAnswer": "Para coser curvas cerradas y esquinas de 90° con precisión de sastrería debes acortar la longitud de puntada a 1,5–1,8 mm en los giros, dejar siempre la aguja clavada dentro de la tela al levantar el prensatelas para pivotar en las esquinas y recortar o hacer piquetes en los márgenes antes de girar la pieza del derecho. Sujetar las capas con pinzas Clover Wonder Clips evita deformar la curva al guiar.",
+  "recommendedProduct": {
+    "badge": "Sujeción sin ondas",
+    "title": "Clover Wonder Clips (Pinzas de Costura Originales)",
+    "subtitle": "Pinzas planas con marcas de margen de costura para sujetar curvas cerradas, bies y esquinas sin clavar alfileres que deforman la tela",
+    "features": [
+      "Base plana con líneas guía de 5, 7 y 10 mm para alinear márgenes en curvas y bies",
+      "No perforan ni dejan marcas permanentes en polipiel, tela impermeable o algodón fino",
+      "Muelle firme fácil de retirar un centímetro antes de llegar al prensatelas"
+    ],
+    "queryES": "Clover Wonder Clips pinzas costura",
+    "queryUS": "Clover Wonder Clips Sewing Clips",
+    "ctaLabel": "Ver Clover Wonder Clips en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "La regla del pivote con aguja abajo para esquinas de 90° limpias",
+      "level": 2,
+      "paragraphs": [
+        "El error habitual al coser una esquina cuadrada —como la solapa de un cuello, un bolsillo de parche o el fondo de un bolso— es levantar el prensatelas con la aguja subida o intentar doblar la tela mientras la máquina avanza. Al levantar la aguja, la tela se desliza un milímetro hacia atrás y la esquina sale redondeada o con un salto feo.",
+        "La técnica correcta es muy mecánica: marca con tiza el punto exacto donde giran las dos líneas de costura (a 1 cm de ambos bordes). Cose recto hacia la esquina; cuando falten dos puntadas, gira el volante a mano hasta que la punta de la aguja caiga exactamente en el punto marcado y se quede clavada dentro de la tela. Levanta el prensatelas, rota la tela 90 grados alrededor de la aguja, vuelve a bajar el prensatelas y continúa recto."
+      ]
+    },
+    {
+      "heading": "El truco de la puntada diagonal en las puntas de cuellos de camisa",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has cosido un cuello de camisa o una solapa puntiaguda en ángulo agudo y al darle la vuelta te ha quedado una punta abultada y roma, el secreto de sastrería es hacer una o dos puntadas en diagonal justo en el vértice.",
+        "En lugar de girar de golpe 90 o 120 grados en un único punto, detente un milímetro antes de la esquina, da una sola puntada corta (1,5 mm) atravesando en diagonal la punta del ángulo y vuelve a girar para bajar por el otro lado. Ese minúsculo puente diagonal deja espacio interior para que la tela doblada se aloje sin formar bultos al voltear el cuello."
+      ],
+      "bullets": [
+        "Acorta la longitud de puntada a 1,5 mm tres puntadas antes y tres después de cada esquina o vértice.",
+        "Al terminar la costura, recorta el margen de la esquina en diagonal sin llegar a cortar el hilo (deja 2 mm de margen)."
+      ]
+    },
+    {
+      "heading": "Tabla de recortes y piquetes antes de voltear la pieza del derecho",
+      "level": 2,
+      "paragraphs": [
+        "La costura a máquina es solo la mitad del trabajo; la otra mitad consiste en aliviar la tensión de los márgenes interiores antes de girar la prenda del derecho y planchar.",
+        "Aplica el corte exacto según la forma de tu costura siguiendo esta tabla:"
+      ],
+      "table": {
+        "caption": "Guía de recortes, piquetes y puntada para curvas y ángulos",
+        "headers": [
+          "Forma de la costura",
+          "Largo de puntada",
+          "Recorte necesario en el margen",
+          "Resultado al voltear"
+        ],
+        "rows": [
+          [
+            "Esquina exterior (90° o aguda)",
+            "1,5 – 1,8 mm en el vértice",
+            "Corte diagonal en la punta + escalonado",
+            "Punta afilada sin bulto interior"
+          ],
+          [
+            "Esquina interior (escote en V)",
+            "1,5 mm en el vértice",
+            "Corte recto hasta 1–2 mm del hilo",
+            "Ángulo limpio sin pliegues tirantes"
+          ],
+          [
+            "Curva exterior (solapa redonda)",
+            "1,8 – 2,0 mm",
+            "Muescas en V (sacar triángulos de tela)",
+            "Curva suave sin exceso de tela dentro"
+          ],
+          [
+            "Curva interior (sisa o cuello)",
+            "1,8 – 2,0 mm",
+            "Piquetes rectos cada 1–1,5 cm hasta 2 mm del hilo",
+            "Curva abierta sin tirones ni arrugas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo coser curvas cerradas sin que la tela forme pliegues",
+      "level": 2,
+      "paragraphs": [
+        "En curvas pronunciadas —como unir una manga a una sisa o coser un neceser redondo—, pretender pisar el pedal a fondo es garantía de salirse del margen. Acorta la puntada a 1,8 o 2,0 mm: las puntadas cortas siguen mucho mejor el radio de una circunferencia sin formar tramos rectos poligonales.",
+        "Además, coloca tus manos como un reloj: la mano izquierda guía suavemente la parte que ya salió detrás del pie y la mano derecha va rotando el tramo que entra justo delante del prensatelas, manteniendo el borde derecho de la tela pegado a la línea de 1 cm de la placa metálica. Si la curva es muy cerrada, detente cada 4 o 5 puntadas con la aguja clavada abajo para reacomodar el tejido."
+      ],
+      "callout": {
+        "title": "Usa tijeras de zigzag (pinking shears) en curvas suaves",
+        "text": "En curvas exteriores amplias de algodón o lino (como cuellos bebés o bolsos redondeados), recortar todo el margen con tijeras dentadas de zigzag elimina de una sola pasada el exceso de tela que arrugaría la curva al voltearla."
+      }
+    },
+    {
+      "heading": "Cómo sacar esquinas y plancharlas con precisión",
+      "level": 2,
+      "paragraphs": [
+        "Al dar la vuelta a un cuello o solapa, nunca empujes la esquina desde dentro con la punta afilada de unas tijeras o un destornillador: acabarás perforando la costura o rasgando la tela. Utiliza un palito giravueltas de bambú, un hueso de plegado o el extremo redondeado de un pincel.",
+        "Antes de sacar la esquina, presiona las costuras abiertas con la punta de la mini plancha sobre una almohadilla o clapper de madera. Al voltear, haz rodar suavemente la costura entre el pulgar y el índice hasta que asome el filo exacto y fija con un golpe de plancha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me deshilacha la tela al hacer piquetes en una curva?",
+      "answer": "Ocurre en tejidos de trama suelta (como lino abierto) si cortas demasiado cerca del hilo de costura. Para evitarlo, acorta la puntada a 1,5 mm en la curva, deja al menos 2 mm intactos hasta el hilo y haz los piquetes ligeramente escalonados."
+    },
+    {
+      "question": "¿Qué hago si mi máquina electrónica siempre sube la aguja cuando suelto el pedal?",
+      "answer": "La mayoría de máquinas electrónicas tienen un botón específico de 'Aguja arriba / abajo' en el frontal. Actívalo para que la aguja quede clavada abajo cada vez que levantes el pie del pedal, facilitando muchísimo girar en las esquinas."
+    },
+    {
+      "question": "¿Por qué me queda una esquina abultada aunque la recorté en diagonal?",
+      "answer": "Porque además de recortar la punta en diagonal, en tejidos gruesos o entretelados conviene recortar de forma escalonada (dejar una capa de margen a 6 mm y la otra a 3 mm) y dar una puntada diagonal corta justo en el vértice."
+    },
+    {
+      "question": "¿Cómo evito que dos curvas opuestas (como una manga y una sisa) no encajen?",
+      "answer": "Marca los piquetes centrales y de hombros antes de coser, sujeta primero los extremos y el centro con Clover Wonder Clips y cose siempre con la pieza más fruncida o más larga mirando hacia abajo (tocando los dientes de arrastre, que recogen ligeramente la tela)."
+    }
+  ]
+}

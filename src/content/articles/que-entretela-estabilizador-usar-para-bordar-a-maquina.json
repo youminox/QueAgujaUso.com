@@ -1,0 +1,167 @@
+{
+  "id": 44,
+  "slug": "que-entretela-estabilizador-usar-para-bordar-a-maquina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Qué Estabilizador Usar para Bordar a Máquina (Cut-Away vs Tear-Away)",
+  "metaDescription": "Guía práctica sobre que estabilizador usar para bordar a maquina: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "que estabilizador usar para bordar a maquina",
+  "secondaryKeywords": [
+    "que estabilizador usar para bordar a maquina guia",
+    "que estabilizador usar para bordar a maquina paso a paso",
+    "que estabilizador usar para bordar a maquina costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"que estabilizador usar para bordar a maquina\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "New brothread Cut-Away Estabilizador"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-E (Bordado)",
+    "needleSize": "75/11 o 90/14",
+    "pointType": "Punta redondeada + ojo amplio",
+    "fabricMatch": "Cut-Away (punto), Tear-Away (tejido plano), Topping (toalla)"
+  },
+  "directAnswer": "Para bordar a máquina sin frunces ni huecos en el contorno, usa estabilizador Cut-Away (recortable) en todo tejido elástico como camisetas, sudaderas y punto; reserva el Tear-Away (arrancable) para telas planas estables como algodón, lino o mezclilla. Si bordas toallas, terciopelo o forro polar, añade siempre un film hidrosoluble (topping) encima para que las puntadas no se hundan en el pelo.",
+  "recommendedProduct": {
+    "badge": "Básico de bordadora",
+    "title": "Rollo Estabilizador Cut-Away New brothread (Peso Medio 70 g)",
+    "subtitle": "Entretela recortable de poliéster suave al tacto para camisetas, polos y sudaderas en bastidor",
+    "features": [
+      "Soporta diseños densos sin deformar tejidos elásticos ni abrir el contorno",
+      "Textura suave que no pica al contacto directo con la piel",
+      "Formato en rollo ancho recortable a la medida exacta de cualquier bastidor"
+    ],
+    "queryES": "New brothread estabilizador bordado cut away",
+    "queryUS": "New brothread medium weight cut away embroidery stabilizer",
+    "ctaLabel": "Ver estabilizador Cut-Away en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "La regla de oro del bordado a máquina: si estira, se recorta",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar con una bordadora doméstica es utilizar estabilizador arrancable (Tear-Away) para todo por pura comodidad. Cuando arrancas el papel alrededor de un bordado sobre una camiseta de punto o una sudadera, las miles de perforaciones de la aguja ya han debilitado la malla del tejido; sin un soporte permanente detrás, el diseño se arruga tras el primer lavado.",
+        "La norma técnica en taller es sencilla: si la tela estira (jersey, piqué de polo, licra, felpa), utiliza estabilizador Cut-Away que permanece fijado bajo las puntadas de por vida. Si la tela es estable y no cede en ninguna dirección (popelín, loneta, lino, toalla de algodón), puedes usar Tear-Away."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa de estabilizadores según tejido y diseño",
+      "level": 2,
+      "paragraphs": [
+        "Además de elegir entre recortable o arrancable, el gramaje del estabilizador y el uso de láminas superiores (topping) determinan que las letras pequeñas queden nítidas y los rellenos no tiren del bastidor.",
+        "Consulta esta tabla rápida antes de montar tu próximo bastidor:"
+      ],
+      "table": {
+        "caption": "Guía de selección de estabilizadores para bordado a máquina",
+        "headers": [
+          "Tipo de estabilizador",
+          "Cómo se retira",
+          "Tejidos recomendados",
+          "Densidad de bordado"
+        ],
+        "rows": [
+          [
+            "Cut-Away (Peso medio 60-80 g)",
+            "Se recorta con tijera dejando 5 mm de margen",
+            "Camisetas, sudaderas, piqué, licra y punto",
+            "Media y alta (rellenos tatami)"
+          ],
+          [
+            "No-Show Mesh (PolyMesh)",
+            "Se recorta (transparencia mínima)",
+            "Camisetas finas claras y ropa de bebé",
+            "Baja y media (letras, contornos)"
+          ],
+          [
+            "Tear-Away (Arrancable)",
+            "Se rasga con la mano sujetando el bordado",
+            "Algodón plano, lona, vaquero y fieltro",
+            "Baja y media (bordados abiertos)"
+          ],
+          [
+            "Hidrosoluble Film (Topping)",
+            "Se arranca el exceso y se disuelve con agua",
+            "Toallas de rizo, terciopelo, micropolar y pana",
+            "Cualquiera (va encima de la tela)"
+          ],
+          [
+            "Hidrosoluble Fibroso (Wash-Away)",
+            "Se sumerge en agua tibia tras bordar",
+            "Encaje independiente (FSL), tul y organza",
+            "Especial para bordado al aire"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Estabilizadores termoadhesivos y adhesivos: cuándo evitan el bastidor",
+      "level": 2,
+      "paragraphs": [
+        "En prendas pequeñas como cuellos de camisa, puños, gorras o calcetines resulta imposible encerrar la pieza dentro de los aros del bastidor. En esos casos se utiliza la técnica de flotado: colocas únicamente un estabilizador autoadhesivo (Sticky Tear-Away) o un Tear-Away normal rociado con adhesivo temporal textil en el bastidor, y pegas encima la prenda bien estirada.",
+        "También existen versiones termoadhesivas de Cut-Away y PolyMesh (fusibles con plancha a temperatura media). Planchar el estabilizador al revés de una camiseta elástica antes de embastidorar impide que la tela se estire mientras cierras el tornillo del aro, eliminando las temidas ondas alrededor del bordado."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Nunca estires la tela como un tambor después de haber cerrado el bastidor: si tensas una camiseta elástica dentro del aro, al sacarla volverá a su tamaño original y el bordado quedará fruncido. El estabilizador debe quedar firme, la tela simplemente lisa."
+      }
+    },
+    {
+      "heading": "Por qué necesitas film hidrosoluble en toallas y tejidos con pelo",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has bordado un nombre sobre una toalla de baño y las letras han desaparecido entre los bucles de rizo, el problema no fue la densidad del archivo sino la falta de un topping hidrosoluble encima. Esta lámina transparente de PVA actúa como un puente temporal que aplasta el pelo mientras la aguja forma las puntadas.",
+        "Al terminar el bordado, basta con rasgar suavemente el plástico sobrante y pasar un bastoncillo húmedo o pulverizar agua para disolver los restos atrapados en los huecos de las letras. Para el reverso de la toalla, combina ese film superior con un Tear-Away medio o un Cut-Away fino si se va a lavar con mucha frecuencia."
+      ]
+    },
+    {
+      "heading": "Aguja, tensión y trucos para bordados muy densos",
+      "level": 2,
+      "paragraphs": [
+        "Un buen estabilizador no compensa una aguja gastada o incorrecta. Para bordar a máquina conviene montar agujas específicas de bordado (130/705 H-E) en calibre 75/11 para hilos estándar de poliéster o rayón de grosor 40, o bien punta de bola (Jersey/Stretch) si el tejido base es muy fino y tiende a picarse.",
+        "Cuando el diseño supera las 15.000 puntadas en un área pequeña o lleva rellenos muy tupidos, es preferible cruzar dos capas ligeras de estabilizador colocadas en ángulo de 45 grados entre sí en lugar de usar una sola capa excesivamente rígida. Esto reparte la tracción del hilo en todas las direcciones y mantiene el contorno perfectamente alineado."
+      ],
+      "bullets": [
+        "Usa aguja 75/11 de bordado para detalles finos y letras pequeñas de menos de 6 mm.",
+        "Recorta el Cut-Away con tijeras curvas de aplique (pico de pato) para no cortar por error la prenda.",
+        "Guarda los rollos de estabilizador hidrosoluble en bolsa hermética para que la humedad ambiente no los reblandezca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar entretela normal de costura para bordar a máquina?",
+      "answer": "No es recomendable. Las entretelas de confección (como Vlieseline H250 o G700) están diseñadas para dar cuerpo a cuellos o vistas, no para soportar miles de perforaciones concentradas de aguja. Suelen rasgarse durante el bordado o dejar restos duros incómodos."
+    },
+    {
+      "question": "¿Cuánta distancia hay que dejar al recortar el estabilizador Cut-Away?",
+      "answer": "Lo ideal es recortar el exceso con tijeras curvas siguiendo la silueta del diseño y dejando un margen uniforme de entre 5 y 8 milímetros alrededor de las puntadas. Nunca cortes al ras de los nudos finales o podrías deshacer el bordado."
+    },
+    {
+      "question": "¿Qué estabilizador uso para bordar en polipiel o vinilo?",
+      "answer": "En polipiel conviene usar un estabilizador Tear-Away medio flotado con adhesivo temporal textil para no marcar el material con los aros del bastidor, y utilizar aguja 75/11 o 80/12 estándar evitando diseños demasiado densos que perforen la polipiel como un sello postal."
+    },
+    {
+      "question": "¿Por qué se ven pequeños huecos blancos entre el relleno y el borde negro del bordado?",
+      "answer": "Ese desajuste (problema de registro) ocurre casi siempre porque la tela se movió dentro del bastidor o el estabilizador era demasiado ligero para la densidad del diseño. Cambia a Cut-Away de peso medio o refuerza con dos capas cruzadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

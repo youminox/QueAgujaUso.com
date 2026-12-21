@@ -1,0 +1,178 @@
+{
+  "id": 173,
+  "slug": "como-calcular-cuanta-tela-comprar-segun-ancho-y-prenda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patronaje-entretelas-y-kits",
+  "title": "Cómo Calcular Cuánta Tela Comprar Según el Ancho del Rollo (110/150 cm)",
+  "metaDescription": "Guía práctica sobre como calcular cuanta tela comprar tabla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como calcular cuanta tela comprar tabla",
+  "secondaryKeywords": [
+    "como calcular cuanta tela comprar tabla guia",
+    "como calcular cuanta tela comprar tabla paso a paso",
+    "como calcular cuanta tela comprar tabla costura",
+    "patronaje entretelas y kits consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como calcular cuanta tela comprar tabla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Hoechstmass Cinta Métrica"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1328,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Cálculo de Metraje Textil",
+    "needleSize": "Rollos de 110 cm (44\") y 140-150 cm (58-60\")",
+    "pointType": "Regla de largos + margen de encogimiento",
+    "fabricMatch": "Camisas, vestidos, faldas, pantalones, chaquetas y patchwork"
+  },
+  "directAnswer": "Para calcular cuánta tela comprar sin quedarte corto ni desperdiciar metros, suma la longitud de las piezas principales (por ejemplo, 1 largo de cuerpo + 1 largo de manga) cuando el ancho del rollo es de 140-150 cm (donde delantero y espalda caben juntos a lo ancho), y duplica los largos principales si el rollo mide 110 cm. Añade siempre un 10 % extra para encogimiento al prelavar y 30-50 cm si hay que casar cuadros o rayas.",
+  "recommendedProduct": {
+    "badge": "Medición precisa en taller y tienda",
+    "title": "Hoechstmass Cinta Métrica de Sastre (150 cm)",
+    "subtitle": "Cinta flexible alemana de fibra de vidrio no extensible, imprescindible para medir largos de prenda y comprobar el ancho útil del rollo",
+    "features": [
+      "Fabricada en polifibra indeformable que no se estira con los años ni la humedad",
+      "Doble escala en centímetros y milímetros de lectura rápida con punteras metálicas",
+      "Enrollado suave en caja compacta o suelta para llevar siempre en el bolso a la tienda de telas"
+    ],
+    "queryES": "Hoechstmass cinta metrica costura",
+    "queryUS": "Hoechstmass sewing measuring tape",
+    "ctaLabel": "Ver cinta métrica Hoechstmass en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "La diferencia clave entre telas de 110 cm y telas de 140-150 cm",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar tela es pensar únicamente en el largo de la prenda sin preguntar primero por el ancho útil de la pieza. En el mercado textil conviven dos anchos estándar: las telas de patchwork, algodones americanos y algunas sedas o linos estrechos suelen venir en rollos de 110 cm (44 pulgadas), mientras que la mayoría de telas de confección europea (popelín, viscosa, punto, denim, paño) miden entre 140 y 150 cm (55 a 60 pulgadas).",
+        "En una tela de 150 cm doblada por la mitad (75 cm útiles por capa), casi cualquier delantero y espalda de camisa o vestido de talla media caben uno al lado del otro. En cambio, en una tela de 110 cm doblada (55 cm útiles), las piezas anchas o con vuelo no caben juntas y tendrás que colocarlas una detrás de otra a lo largo, lo que aumenta el metraje necesario entre un 30 % y un 50 %."
+      ]
+    },
+    {
+      "heading": "Tabla rápida de metraje por prenda según el ancho del rollo",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla orientativa cubre tallas de adulto estándar (S a XL) con margen de costura incluido, asumiendo telas lisas o estampados sin dirección:"
+      ],
+      "table": {
+        "caption": "Metraje orientativo de tela necesario según prenda y ancho del rollo",
+        "headers": [
+          "Prenda (talla adulto media)",
+          "Ancho 140 - 150 cm",
+          "Ancho 110 cm",
+          "Extra si tiene sentido o cuadros"
+        ],
+        "rows": [
+          [
+            "Camisa / Blusa manga larga",
+            "1,50 - 1,80 m",
+            "2,20 - 2,50 m",
+            "+ 0,40 m"
+          ],
+          [
+            "Camiseta de punto manga corta",
+            "1,00 - 1,20 m",
+            "1,40 - 1,60 m",
+            "+ 0,25 m"
+          ],
+          [
+            "Falda recta o tubo por la rodilla",
+            "0,90 - 1,10 m",
+            "1,30 - 1,50 m",
+            "+ 0,30 m"
+          ],
+          [
+            "Falda de capa entera (midi)",
+            "2,50 - 3,00 m",
+            "3,50 - 4,00 m (con costuras)",
+            "No recomendado en cuadros"
+          ],
+          [
+            "Pantalón recto / Vaquero",
+            "1,40 - 1,60 m (tallas S-M) · 2,20 m (L-XL)",
+            "2,30 - 2,60 m",
+            "+ 0,40 m"
+          ],
+          [
+            "Vestido camisero o midi manga larga",
+            "2,20 - 2,60 m",
+            "3,00 - 3,50 m",
+            "+ 0,50 m"
+          ],
+          [
+            "Abrigo o chaqueta sastre",
+            "2,30 - 2,80 m (+ forro aparte)",
+            "3,20 - 3,60 m",
+            "+ 0,50 m"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El método exacto de los 'largos' para calcular cualquier patrón propio",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes la tabla del patrón delante o estás en la tienda improvisando un diseño, usa la fórmula clásica de sastrería basada en los largos de tus piezas. Mide sobre tu cuerpo (o sobre una prenda que te quede bien) el largo total desde el hombro o la cintura hasta el bajo y suma los márgenes de costura y dobladillo (unos 10 cm por pieza).",
+        "Con tela de 150 cm de ancho: si el contorno total de cadera o pecho + holgura es menor de 135 cm, te cabe el ancho completo en un solo largo (1 largo de cuerpo + 1 largo de manga + 25 cm para vistas, cuellos o bolsillos). Si el contorno supera los 135 cm (tallas grandes o prendas con mucho vuelo), necesitarás dos largos de cuerpo más un largo de manga."
+      ],
+      "bullets": [
+        "Descuenta siempre unos 3 o 4 cm del ancho total anunciado por los orillos laterales de fábrica (que a veces traen agujeros o texto impreso).",
+        "Si el patrón lleva cinturilla, puños, cuello camisero o bolsillos grandes, añade siempre 30 cm adicionales aunque creas que caben en los huecos.",
+        "Para prendas cortadas al bies (a 45 grados), calcula aproximadamente un 40 % más de tela que en corte al hilo recto."
+      ]
+    },
+    {
+      "heading": "Factores ocultos que te hacen quedarte corto: encogimiento, pelo y estampado",
+      "level": 2,
+      "paragraphs": [
+        "Hay cuatro trampas clásicas en la tienda de telas que convierten un cálculo aparentemente perfecto en un drama sobre la mesa de corte. La primera es el encogimiento natural: el lino, el algodón sin sanforizar y muchas viscosas encogen entre un 5 % y un 10 % en el primer lavado. Compra siempre un 10 % extra para poder prelavar la tela antes de cortar.",
+        "La segunda trampa es la dirección de la tela. En tejidos con pelo o brillo direccional (terciopelo, pana, antelina) y en estampados con sentido único (flores, animales o rayas horizontales), todas las piezas del patrón deben mirar hacia la misma dirección. No podrás invertir la espalda o las mangas para encajarlas como un puzle, lo que consume entre un 15 % y un 25 % más de metraje."
+      ],
+      "callout": {
+        "label": "Truco del plano en miniatura antes de ir a la tienda",
+        "text": "Si ya tienes el patrón recortado en papel, dibuja con tiza o cinta de carrocero un rectángulo de 150 cm de ancho en el suelo o sobre una mesa grande, coloca encima las piezas del patrón al hilo recto y mide exactamente cuántos centímetros ocupan de largo."
+      }
+    },
+    {
+      "heading": "Cómo calcular el forro y la entretela sin comprar de más",
+      "level": 2,
+      "paragraphs": [
+        "Una vez calculada la tela principal, recuerda que el forro casi siempre viene en anchos de 140 a 150 cm y necesita menos metraje porque no lleva vistas anchas, cuellos exteriores ni cinturillas. Por regla general, resta entre 30 y 40 cm respecto al metraje de la tela exterior en faldas y vestidos, o compra exactamente un largo de cuerpo más un largo de manga en chaquetas.",
+        "En cuanto a la entretela termoadhesiva (que suele venderse en rollos de 90 cm de ancho), mide únicamente las piezas que vas a reforzar: vistas del delantero, cuello, pie de cuello, tapeta de botones y bajos de manga. Para una camisa o chaqueta estándar suele bastar con 0,80 a 1,20 metros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto encoge el algodón o el lino al prelavarlo antes de coser?",
+      "answer": "El algodón estándar suele encoger entre un 3 % y un 5 % a lo largo, mientras que el lino puro, la franela de algodón y algunas viscosas pueden encoger hasta un 8-10 %. Por seguridad, suma siempre 10 cm por cada metro de tela si vas a prelavar antes de cortar."
+    },
+    {
+      "question": "¿Qué hago si en la tienda solo queda un retal justo para mi patrón?",
+      "answer": "Antes de comprarlo, pregunta el ancho exacto del rollo y extiende el retal para ver si tiene defectos o cortes torcidos en los extremos. Si te falta muy poco, a veces puedes cortar las vistas interiores, los fondos de bolsillo o la parte interior de la cinturilla en una tela de algodón coordinada más fina."
+    },
+    {
+      "question": "¿Cuánta tela extra necesito para casar cuadros grandes o tartán?",
+      "answer": "Para cuadros medianos o grandes (repetición de 5 a 10 cm), añade entre 40 y 60 cm extra al metraje estándar del patrón. Esto te permite desplazar cada pieza para alinear las líneas horizontales en costados y sisas y las verticales en los centros."
+    },
+    {
+      "question": "¿El ancho útil de una tela de 150 cm son realmente 150 cm?",
+      "answer": "No del todo. Los orillos laterales de fábrica ocupan entre 1,5 y 2,5 cm a cada lado, por lo que el ancho limpio aprovechable para colocar patrones suele ser de unos 145 cm (o 72,5 cm cuando doblas la tela por la mitad)."
+    }
+  ],
+  "relatedSlugs": [
+    "prym-vario-creative-tool-alicates-snaps-ojales-analisis",
+    "mejores-kits-de-costura-completos-casa-y-principiantes",
+    "como-pegar-fusionar-entretela-termoadhesiva-sin-burbujas",
+    "que-entretela-elegir-para-cuellos-blusas-y-bolsos"
+  ]
+}

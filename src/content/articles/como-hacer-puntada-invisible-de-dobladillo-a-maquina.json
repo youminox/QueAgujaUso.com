@@ -1,0 +1,161 @@
+{
+  "id": 257,
+  "slug": "como-hacer-puntada-invisible-de-dobladillo-a-maquina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Hacer Dobladillo Invisible a Máquina en Pantalones de Vestir",
+  "metaDescription": "Guía práctica sobre como hacer dobladillo invisible a maquina: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como hacer dobladillo invisible a maquina",
+  "secondaryKeywords": [
+    "como hacer dobladillo invisible a maquina guia",
+    "como hacer dobladillo invisible a maquina paso a paso",
+    "como hacer dobladillo invisible a maquina costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como hacer dobladillo invisible a maquina\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Prensatelas Dobladillo Invisible"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H Universal / Microtex",
+    "needleSize": "70/10 u 80/12",
+    "pointType": "Puntada dobladillo invisible",
+    "fabricMatch": "Pantalón de vestir, lana fría, sarga y faldas"
+  },
+  "directAnswer": "Para hacer un dobladillo invisible a máquina en pantalones de vestir, plancha primero la subida del bajo, dobla toda la pernera hacia atrás dejando sobresalir unos 5 mm del margen interior sobrehilado y selecciona la puntada de dobladillo invisible (tres o cuatro puntadas rectas y un pico a la izquierda). Coloca un prensatelas específico de dobladillo invisible con guía regulable para que la aguja solo pellizque un único hilo del pliegue en cada pico lateral.",
+  "recommendedProduct": {
+    "badge": "Precisión milimétrica",
+    "title": "Prensatelas de Dobladillo Invisible Universal Snap-On (con Guía Ajustable)",
+    "subtitle": "Guía metálica lateral regulable mediante tornillo que mantiene el pliegue exacto para que la puntada no se note por el derecho",
+    "features": [
+      "Tornillo micrométrico lateral para ajustar cuánto pellizca la aguja según el grosor de la tela",
+      "Acanalado inferior que permite deslizar el margen sobrehilado sin desviarse",
+      "Compatible con máquinas de caña baja con acople rápido (Brother, Singer, Alfa, Janome)"
+    ],
+    "queryES": "prensatelas dobladillo invisible maquina de coser",
+    "queryUS": "blind hem presser foot sewing machine",
+    "ctaLabel": "Ver prensatelas de dobladillo invisible en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué el dobladillo invisible falla casi siempre en el doblado previo",
+      "level": 2,
+      "paragraphs": [
+        "El noventa por ciento de las personas que prueban la puntada de dobladillo invisible por primera vez terminan con una línea de zigzag visible por el exterior del pantalón o con un borde suelto que se descose al primer paso. El fallo rara vez está en la máquina: casi siempre ocurre porque la tela no se dobló en forma de S antes de pasarla bajo el prensatelas.",
+        "La puntada de dobladillo invisible (representada en el selector con varias rayas rectas y un pico triangular hacia la izquierda) cose principalmente sobre el margen interior del bajo y solo da una mordida lateral cada cinco milímetros para sujetar el cuerpo del pantalón. Si no expones exclusivamente el doblez correcto, la máquina morderá demasiado tejido."
+      ]
+    },
+    {
+      "heading": "Preparación del bajo: sobrehilado, planchado y el pliegue en S",
+      "level": 2,
+      "paragraphs": [
+        "Empieza midiendo la altura final del pantalón y corta el exceso dejando entre 3,5 y 4 cm de margen de dobladillo. Remalla o pasa un zigzag limpio por el canto crudo para evitar que la lana o el poliéster se deshilachen con los lavados.",
+        "Dobla el dobladillo hacia el revés a la altura definitiva y plánchalo bien plano con vapor. Sujétalo con alfileres colocados a unos 2 cm por debajo del canto superior. Ahora da la vuelta a la pernera dejando el revés a la vista y dobla el cuerpo principal del pantalón hacia atrás, de forma que el canto sobrehilado sobresalga unos 5 a 6 mm hacia la derecha respecto al pliegue vertical que acabas de formar."
+      ],
+      "bullets": [
+        "Visto de perfil desde el extremo de la pernera, el tejido debe dibujar una letra Z o S suave.",
+        "El canto sobrehilado queda arriba a la derecha; el pliegue del cuerpo del pantalón queda pegado a la izquierda.",
+        "Utiliza exactamente el mismo color de hilo que el pantalón (si dudas entre dos tonos, elige siempre el ligeramente más oscuro)."
+      ]
+    },
+    {
+      "heading": "Ajustes exactos de aguja, tensión y anchura de puntada",
+      "level": 2,
+      "paragraphs": [
+        "Una puntada invisible perfecta exige que el hilo casi desaparezca dentro de las fibras del tejido exterior. Por eso conviene montar una aguja fina (70/10 u 80/12 Microtex o Universal nueva) y aflojar ligeramente la tensión del hilo superior para evitar fruncidos en el derecho de la prenda.",
+        "En telas elásticas o punto jersey, selecciona la variante elástica de dobladillo invisible (que sustituye los tramos rectos por un pequeño zigzag continuo) para que las puntadas no estallen al caminar."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de máquina para dobladillo invisible según el tejido",
+        "headers": [
+          "Tejido del pantalón o falda",
+          "Aguja recomendada",
+          "Ancho / Largo puntada",
+          "Ajuste de tensión superior"
+        ],
+        "rows": [
+          [
+            "Lana fría / Traje fino",
+            "Microtex o Universal 70/10",
+            "Ancho 2,0 - 2,5 / Largo 2,5",
+            "Bajar 0,5 puntos (ej. de 4 a 3,5)"
+          ],
+          [
+            "Sarga de algodón / Chino",
+            "Universal 80/12",
+            "Ancho 2,5 - 3,0 / Largo 2,5 - 3,0",
+            "Estándar (4) o bajar a 3,5"
+          ],
+          [
+            "Franela gruesa / Paño",
+            "Universal 90/14",
+            "Ancho 3,0 - 3,5 / Largo 3,0",
+            "Estándar (4)"
+          ],
+          [
+            "Punto roma / Tejido elástico",
+            "Stretch o Bola 75/11",
+            "Puntada invisible elástica / Largo 2,5",
+            "Bajar 0,5 puntos (3,5)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo regular el tornillo del prensatelas de dobladillo invisible",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el prensatelas de dobladillo invisible y sitúa el pliegue vertical apoyado firmemente contra la guía central metálica. Gira el volante a mano para ver dónde cae exactamente el pico izquierdo de la aguja.",
+        "El objetivo es que el pico izquierdo entre en el pliegue justo a medio milímetro del borde, atrapando uno o dos hilos del tejido sin atravesar medio centímetro. Si la aguja ni siquiera toca el pliegue, gira el tornillo lateral del prensatelas para desplazar la guía hacia la derecha; si muerde demasiada tela, mueve la guía hacia la izquierda."
+      ],
+      "callout": {
+        "label": "Prueba obligatoria en un retal antes del pantalón",
+        "text": "Haz siempre una prueba de 15 centímetros en un recorte de la misma tela doblado igual que el bajo. Al abrir el pliegue y plancharlo, por el derecho solo deben intuirse unos puntitos diminutos casi imperceptibles a treinta centímetros de distancia."
+      }
+    },
+    {
+      "heading": "Planchado final para asentar las puntadas y eliminar marcas",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar de coser todo el contorno de la pernera, retira los alfileres, despliega el bajo hacia su posición definitiva y observa el derecho: al principio verás un pequeño surco donde entró la aguja. No tires del hilo ni intentes tensarlo.",
+        "Presiona el bajo con vapor y un paño protector (o sobre un rulo de sastre para no marcar el canto del sobrehilado por el exterior) y fija con un clapper de madera. El vapor relaja las fibras alrededor de cada micro-puntada y hace que el hilo se hunda visualmente en la trama."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer el dobladillo invisible sin el prensatelas especial?",
+      "answer": "Sí se puede con el prensatelas estándar guiando el pliegue a ojo junto al borde interior de la ranura, pero mantener una mordida constante de medio milímetro durante toda una pernera resulta mucho más difícil. El prensatelas con guía atornillada cuesta pocos euros y garantiza regularidad."
+    },
+    {
+      "question": "¿Por qué se ven mucho los puntos por el derecho del pantalón?",
+      "answer": "Hay tres razones habituales: el pico izquierdo está mordiendo demasiada tela (ajusta la guía del prensatelas o reduce el ancho de puntada), la tensión superior está demasiado alta tirando del tejido, o el hilo elegido contrasta demasiado con el color de la tela."
+    },
+    {
+      "question": "¿Sirve el dobladillo invisible a máquina para tejidos muy finos como gasa o seda?",
+      "answer": "No es el acabado más recomendable en telas transparentes o muy finas, ya que cualquier puntada atravesada se notará por el derecho. En seda o gasa es mejor un dobladillo enrollado (repulgo) o una puntada invisible cosida a mano."
+    },
+    {
+      "question": "¿Dónde empiezo a coser en un pantalón ya cerrado en tubo?",
+      "answer": "Comienza siempre en la costura interior de la pierna (la entrepierna), dejando unos milímetros de solapamiento al terminar el círculo. Así cualquier pequeño remate queda oculto en la cara interna del tobillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": 239,
+  "slug": "como-evitar-tunel-y-puntadas-flojas-con-aguja-doble",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Cómo Evitar el Efecto Túnel al Coser Dobladillos con Aguja Doble",
+  "metaDescription": "Guía práctica sobre evitar tunel aguja doble maquina coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "evitar tunel aguja doble maquina coser",
+  "secondaryKeywords": [
+    "evitar tunel aguja doble maquina coser guia",
+    "evitar tunel aguja doble maquina coser paso a paso",
+    "evitar tunel aguja doble maquina coser costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"evitar tunel aguja doble maquina coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Aguja Doble Stretch 4.0/75"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-S ZWI (Twin Stretch)",
+    "needleSize": "4,0/75 o 4,0/80 (separación 4 mm)",
+    "pointType": "Punta de bola media Stretch en dos cañas paralelas",
+    "fabricMatch": "Bajos de camisetas, punto de algodón, licra y escotes elásticos"
+  },
+  "directAnswer": "El efecto túnel (un cordón abultado entre las dos líneas paralelas de la aguja doble) ocurre porque el hilo inferior de la canilla tira demasiado hacia el centro juntando las dos costuras. Para evitarlo en camisetas y punto, usa aguja doble Stretch (4,0/75), baja la tensión superior entre 2 y 3, alarga la puntada a 3,2-3,5 mm y, si es necesario, estabiliza el dobladillo con fliselina fina o entretela soluble.",
+  "recommendedProduct": {
+    "badge": "Aguja imprescindible para bajos de camiseta",
+    "title": "Schmetz Aguja Doble Stretch 4,0/75 (Sistema 130/705 H-S ZWI)",
+    "subtitle": "Separación ancha de 4 mm con punta Stretch que elimina saltos de puntada y reduce el fruncido central en punto fino y licra",
+    "features": [
+      "Dos agujas Stretch montadas en un solo talón plano compatible con máquinas de zigzag",
+      "Ancho de 4,0 mm ideal para simular una costura de recubridora en dobladillos",
+      "Evita cortar fibras de elastano al coser camisetas, mallas y ropa infantil"
+    ],
+    "queryES": "Schmetz aguja doble stretch 4.0 75",
+    "queryUS": "Schmetz twin stretch needle 4.0/75",
+    "ctaLabel": "Ver Schmetz Aguja Doble Stretch en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué se forma el efecto túnel entre las dos líneas de costura",
+      "level": 2,
+      "paragraphs": [
+        "Al coser con una aguja doble, dos hilos superiores entran en la tela pero comparten un único hilo inferior de la canilla/bobina. En el revés del dobladillo, ese único hilo inferior hace un zigzag continuo atrapando alternativamente el bucle de la aguja izquierda y el de la aguja derecha.",
+        "Si la tensión de la canilla es más fuerte que la del hilo superior (o si la tela es muy fina y blanda como el punto de viscosa), el zigzag inferior tira de ambas filas hacia el centro, levantando un relieve abultado en forma de lomo o túnel por el derecho de la prenda."
+      ],
+      "callout": {
+        "label": "No toques el tornillo de la canilla primero",
+        "text": "Antes de descalibrar el portabobinas inferior, prueba siempre a BAJAR la tensión del hilo superior (al 2 o al 3) y a usar un hilo de espuma texturizado (Woolly Nylon) en la canilla o estabilizador debajo de la tela. En el 80 % de los casos el túnel desaparece al instante."
+      }
+    },
+    {
+      "heading": "Configuración exacta paso a paso para un dobladillo plano y elástico",
+      "level": 2,
+      "paragraphs": [
+        "Lograr un bajo de camiseta profesional con máquina doméstica requiere ajustar cuatro parámetros a la vez antes de coser sobre la prenda definitiva. Haz siempre una prueba de 10 cm en un retal doble del mismo tejido y estíralo con las manos para verificar que las puntadas no estallan.",
+        "Sigue esta secuencia de ajuste en tu máquina:"
+      ],
+      "bullets": [
+        "Elige separación de 4,0 mm (4,0/75 Stretch): las agujas estrechas de 2,0 mm juntan demasiado las costuras en punto blando y facilitan el túnel.",
+        "Coloca el segundo carrete en el pasador vertical con una arandela de fieltro y enhebra cada aguja por separado (solo el último guía-hilos antes de la aguja suele dividirse o llevar uno por dentro y otro por fuera para que no se enreden).",
+        "Selecciona puntada RECTA centrada (nunca zigzag, o romperás las agujas contra la placa/pie) y sube el largo de puntada entre 3,2 y 3,5 mm.",
+        "Reduce la tensión del hilo superior a 2,5 - 3,0 (si sigue haciendo túnel, baja a 2,0; si ves bucles flojos arriba, sube medio punto)."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico: túnel, puntadas saltadas y rotura de hilo",
+      "level": 2,
+      "paragraphs": [
+        "Según el tipo de punto (algodón grueso, jersey fino de viscosa o licra deportiva), los problemas con la aguja gemela varían. Esta tabla resume cómo corregir cada fallo en cuestión de minutos:"
+      ],
+      "table": {
+        "caption": "Soluciones técnicas para los fallos más frecuentes con aguja doble",
+        "headers": [
+          "Fallo en el dobladillo",
+          "Causa principal",
+          "Ajuste exacto para solucionarlo"
+        ],
+        "rows": [
+          [
+            "Efecto túnel (relieve abultado en el centro)",
+            "Tensión inferior tira demasiado o tela muy blanda",
+            "Baja tensión superior a 2-3, alarga puntada a 3,5 mm y pon tira de fliselina hidrosoluble debajo"
+          ],
+          [
+            "Una de las dos líneas salta puntadas",
+            "Usas aguja doble Universal en tela elástica o mal colocada",
+            "Cambia a aguja doble Stretch (H-S ZWI) y verifica que la parte plana del talón mira atrás"
+          ],
+          [
+            "La costura revienta al estirar la camiseta",
+            "Puntada demasiado corta o hilo sin elasticidad",
+            "Alarga puntada a 3,5 mm y usa poliéster 100 % o Woolly Nylon en la canilla"
+          ],
+          [
+            "Se enredan los dos hilos superiores arriba",
+            "Ambos carretes giran en el mismo sentido o pasan por la misma guía final",
+            "Haz que un carrete salga en sentido horario y otro antihorario; deja un hilo fuera de la guía de la barra"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Trucos de taller: estabilizador hidrosoluble y prensatelas de doble arrastre",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con punto de modal, viscosa o camiseta muy fina con caída, bajar la tensión al mínimo a veces no basta porque la propia elasticidad lateral de la tela cede bajo el zigzag de la canilla. En esos tejidos rebeldes, coloca una tira fina de estabilizador hidrosoluble (Solvy) o cinta de hilvanado soluble debajo del dobladillo antes de coser.",
+        "El estabilizador mantiene el tejido plano mientras se forman las puntadas y desaparece por completo en el primer lavado o pasando un paño húmedo. Además, si tu máquina tiende a estirar el borde haciendo ondas (efecto lechuga), monta un prensatelas de doble arrastre (walking foot) o reduce la presión del prensatelas."
+      ]
+    },
+    {
+      "heading": "Cómo rematar el inicio y final del dobladillo circular sin que se deshaga",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle importante al coser con aguja doble es que nunca debes usar la palanca de retroceso para rematar en tejidos elásticos, porque amontona hilo abajo y corta las fibras del punto. En un bajo circular de camiseta o manga, empieza cosiendo sobre una costura lateral, da toda la vuelta y solapa unos 2 cm sobre las primeras puntadas.",
+        "Al terminar, sube la aguja, levanta el prensatelas, saca la prenda dejando 10 cm de hilos largos, pasa los dos hilos superiores hacia el revés tirando suavemente del hilo inferior con un alfiler y haz un nudo doble plano a mano. Quedará limpio por fuera e indestructible por dentro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aguja doble en una máquina que solo hace costura recta?",
+      "answer": "No. Las máquinas antiguas exclusivas de puntada recta tienen un orificio redondo diminuto en la placa de aguja y en el prensatelas: si montas una aguja doble, ambas puntas chocarán contra el metal y se partirán. Necesitas una máquina con ranura ancha de zigzag."
+    },
+    {
+      "question": "¿Qué separación de aguja doble es mejor para dobladillos: 2,5 mm o 4,0 mm?",
+      "answer": "Para bajos de camisetas, mangas y sudaderas es mucho mejor la separación de 4,0 mm (4,0/75 o 4,0/80 Stretch), ya que deja más espacio para el zigzag inferior y reduce drásticamente el efecto túnel frente a las de 2,0 o 2,5 mm."
+    },
+    {
+      "question": "¿Es obligatorio usar hilo especial (Woolly Nylon) en la canilla?",
+      "answer": "No es obligatorio, pero el hilo de espuma texturizado (Woolly Nylon) devanado a mano sin estirar en la canilla aporta mucha más elasticidad en prendas deportivas y suaviza la tensión inferior ayudando a eliminar el túnel."
+    },
+    {
+      "question": "¿Por qué se me rompe uno de los dos hilos superiores con aguja doble?",
+      "answer": "Suele ocurrir porque ambos hilos superiores pasan juntos por el último gancho metálico justo encima de la aguja y se rozan entre sí. Deja el hilo derecho dentro de ese último gancho y el izquierdo por fuera (directo al ojo izquierdo) para que bajen paralelos sin fricción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

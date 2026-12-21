@@ -1,0 +1,174 @@
+{
+  "id": 49,
+  "slug": "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Cómo Entender el Grosor de los Hilos: Tex, Wt, No. y Denier",
+  "metaDescription": "Guía práctica sobre grosor hilos coser tex wt nm denier tabla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "grosor hilos coser tex wt nm denier tabla",
+  "secondaryKeywords": [
+    "grosor hilos coser tex wt nm denier tabla guia",
+    "grosor hilos coser tex wt nm denier tabla paso a paso",
+    "grosor hilos coser tex wt nm denier tabla costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"grosor hilos coser tex wt nm denier tabla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Coselotodo",
+    "Gütermann Mara 30"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "70/10 a 100/16",
+    "pointType": "Universal / Topstitch según Tex",
+    "fabricMatch": "Equivalencia directa entre grosor de hilo y aguja"
+  },
+  "directAnswer": "El grosor de un hilo de coser se mide en sistemas directos (Tex y Denier, donde un número mayor indica hilo más grueso) o inversos (Wt y No./Nm, donde un número mayor indica hilo más fino). Para uso doméstico general, el estándar equivale a Tex 27-30, Wt 40-50 o etiqueta No. 100 (como Gütermann Coselotodo), compatible con agujas 80/12.",
+  "recommendedProduct": {
+    "badge": "Referencia estándar",
+    "title": "Gütermann Coselotodo (No. 100 / Tex 30)",
+    "subtitle": "Surtido de bobinas de poliéster de calibre medio estándar para confección y arreglos",
+    "features": [
+      "Calibre universal No. 100 (aprox. Tex 30) válido para el 85% de proyectos",
+      "Filamento continuo sin pelusa que evita atascos en discos de tensión",
+      "Trabaja con soltura en agujas 70/10, 80/12 y 90/14"
+    ],
+    "queryES": "Gutermann Coselotodo surtido hilos 100m",
+    "queryUS": "Gutermann Sew All thread set 100m",
+    "ctaLabel": "Ver Gütermann Coselotodo en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué existen tantos números distintos en las etiquetas de los hilos",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar bobinas en una mercería o en Amazon es habitual encontrarse con etiquetas aparentemente contradictorias: un hilo fino de remalladora marca No. 120 o 40/2, el carrete doméstico habitual indica No. 100 o 50 Wt, y un cono de tapicería aparece rotulado como Tex 70 o 210D. Cada fabricante adopta la escala histórica de su sector (confección industrial, acolchado americano o bordado), lo que genera confusión si no conoces la dirección de cada sistema.",
+        "La regla fundamental para no equivocarse consiste en dividir estas unidades en dos grupos: las que crecen cuando el hilo engorda (sistemas directos por peso) y las que disminuyen cuando el hilo engorda (sistemas inversos por longitud)."
+      ]
+    },
+    {
+      "heading": "Sistemas directos (Tex y Denier): más número significa hilo más grueso",
+      "level": 2,
+      "paragraphs": [
+        "El sistema Tex es el estándar internacional más claro y lógico de la industria textil. Indica cuántos gramos pesa un kilómetro (1.000 metros) de ese hilo. Por ejemplo, un hilo Tex 30 pesa 30 gramos por cada 1.000 metros, mientras que un hilo torzal Tex 90 pesa 90 gramos en la misma longitud y es tres veces más grueso y pesado.",
+        "El Denier (abreviado D) funciona con el mismo principio, pero mide el peso en gramos de 9.000 metros de filamento. Se utiliza sobre todo en hilos sintéticos continuos de nailon o poliéster para tapicería, marroquinería, mochilas y calzado. Para convertir Denier a Tex de forma rápida basta con dividir entre 9 (por ejemplo, 210D equivale aproximadamente a Tex 23-24 en monofilamento o multifilamento)."
+      ]
+    },
+    {
+      "heading": "Sistemas inversos (Wt, Nm y etiqueta No.): más número significa hilo más fino",
+      "level": 2,
+      "paragraphs": [
+        "En costura doméstica, bordado y quilting estadounidense se emplea con frecuencia la unidad Wt (Weight). Proviene de medir cuántos kilómetros de hilo caben en un kilogramo (o una relación proporcional según el número de cabos). Aquí la lógica se invierte: un hilo 60 Wt o 80 Wt es finísimo —ideal para canilla de bordado o aplicaciones invisibles—, mientras que un hilo 12 Wt o 28 Wt es grueso y decorativo.",
+        "En Europa, marcas como Gütermann o Amann utilizan la numeración de etiqueta No. (como No. 100 para el Coselotodo o No. 30 para el Mara 30 torzal). De nuevo, cuanto menor es el número de etiqueta, más grueso es el hilo. El No. 120 es fino de overlock/remalladora, el No. 100 es el estándar doméstico de costura general y el No. 30 es hilo grueso de pespunte para vaqueros."
+      ],
+      "callout": {
+        "label": "Atajo mental de taller",
+        "text": "Si ves Tex o Denier, número alto = hilo grueso. Si ves Wt, No. o Nm, número alto = hilo fino. Nunca compres un hilo de bordado 40 Wt pensando que es igual que un torzal No. 40: son grosores muy distintos."
+      }
+    },
+    {
+      "heading": "Tabla comparativa de equivalencias entre Tex, Wt, No., Denier y aguja",
+      "level": 2,
+      "paragraphs": [
+        "Para elegir sin dudas al comprar bobinas por internet, conviene tener a mano una tabla de equivalencias reales junto con el calibre de aguja doméstica 130/705 H que necesita cada grosor para deslizarse sin rozamiento.",
+        "Las cifras siguientes son aproximaciones prácticas de taller válidas para hilos de poliéster hilado o multifilamento estándar:"
+      ],
+      "table": {
+        "caption": "Equivalencia práctica entre sistemas de grosor de hilo y calibre de aguja",
+        "headers": [
+          "Categoría de hilo",
+          "Tex aprox.",
+          "Wt / Etiqueta No.",
+          "Aguja 130/705 H"
+        ],
+        "rows": [
+          [
+            "Muy fino (lencería, seda, canilla bordado)",
+            "Tex 16 - 20",
+            "60 Wt - 80 Wt / No. 150",
+            "60/8 o 70/10"
+          ],
+          [
+            "Fino (remalladora / overlock estándar)",
+            "Tex 24 - 27",
+            "50 Wt / No. 120",
+            "70/10 u 80/12"
+          ],
+          [
+            "Medio estándar (Coselotodo confección)",
+            "Tex 30 - 35",
+            "40 Wt - 50 Wt / No. 100",
+            "80/12 o 90/14"
+          ],
+          [
+            "Semigrueso (costuras reforzadas, sarga)",
+            "Tex 40 - 60",
+            "28 Wt - 30 Wt / No. 50 - 70",
+            "90/14 o 100/16"
+          ],
+          [
+            "Grueso torzal (pespuntes vaquero, ojales)",
+            "Tex 80 - 105",
+            "12 Wt - 20 Wt / No. 30",
+            "100/16 o 110/18 Topstitch"
+          ],
+          [
+            "Extra grueso (tapicería, cuero pesado)",
+            "Tex 135 - 210",
+            "210D - 420D (2-3 cabos) / No. 15-20",
+            "Máquina industrial / triple arrastre"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué significan las fracciones como 40/2 o 50/3 en los conos",
+      "level": 2,
+      "paragraphs": [
+        "En muchos conos de poliéster para remalladora o costura industrial verás una fracción del tipo 40/2, 50/2 o 20/3. El primer número indica el grosor de cada cabo individual (título métrico o inglés) y el segundo número indica cuántos cabos van retorcidos juntos para formar el hilo final.",
+        "Así, un hilo 40/2 tiene dos cabos de título 40 (equivale a un Tex 27 muy habitual en overlock), mientras que un 20/3 combina tres cabos mucho más gruesos de título 20 (alrededor de Tex 90), utilizado en costuras visibles de pantalón vaquero o lonas. Esta notación explica por qué dos hilos con el primer número parecido pueden tener un grosor final diferente si uno lleva dos cabos y el otro tres."
+      ],
+      "bullets": [
+        "40/2: grosor estándar de remalladora/overlock y confección ligera en algodón.",
+        "40/3: grosor medio-alto equivalente al clásico hilo resistente de sastrería.",
+        "20/3 o 30/3: hilo torzal grueso para pespuntes decorativos en mezclilla y lona."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el grosor de hilo más recomendable para empezar a coser?",
+      "answer": "El grosor universal más práctico es el No. 100 (alrededor de Tex 30 o 40-50 Wt), como el clásico Gütermann Coselotodo. Sirve para algodón, lino, popelín, viscosa y arreglos cotidianos con aguja 80/12 o 90/14."
+    },
+    {
+      "question": "¿Puedo usar hilo de remalladora (No. 120 / 40/2) en la máquina de coser plana?",
+      "answer": "Sí, especialmente en telas finas o en costuras que no soportan mucha tracción, usando aguja 70/10 u 80/12. Sin embargo, tiene algo menos de resistencia que un No. 100 para entrepiernas de pantalón o costuras sometidas a tensión."
+    },
+    {
+      "question": "¿Por qué no debo poner un hilo Tex 90 o No. 30 en la canilla de una máquina doméstica?",
+      "answer": "El muelle del portacanillas doméstico está calibrado para hilos medios (Tex 25-35). Un hilo torzal grueso apenas pasa por debajo de la chapa de tensión de la bobina, generando enredos inferiores y tensión desequilibrada."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el hilo Gütermann Mara 100 y el Mara 30?",
+      "answer": "El Mara 100 es el equivalente profesional en cono del Coselotodo doméstico (Tex 30, fino-medio para costuras de unión). El Mara 30 es un hilo torzal mucho más grueso (Tex 100) pensado exclusivamente para pespuntes visibles, ojales y vaqueros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "tabla-maestra-compatibilidad-hilo-aguja-y-tela",
+    "como-coser-con-hilo-grueso-torzal-pespuntes-vaquero"
+  ]
+}

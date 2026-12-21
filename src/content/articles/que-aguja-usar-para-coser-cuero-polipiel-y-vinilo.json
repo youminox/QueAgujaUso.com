@@ -1,0 +1,159 @@
+{
+  "id": 35,
+  "slug": "que-aguja-usar-para-coser-cuero-polipiel-y-vinilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Qué Aguja Usar para Coser Cuero Natural, Polipiel y Vinilo",
+  "metaDescription": "Guía práctica sobre que aguja usar para coser cuero polipiel: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "que aguja usar para coser cuero polipiel",
+  "secondaryKeywords": [
+    "que aguja usar para coser cuero polipiel guia",
+    "que aguja usar para coser cuero polipiel paso a paso",
+    "que aguja usar para coser cuero polipiel costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"que aguja usar para coser cuero polipiel\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Cuero 130/705 H-LL",
+    "Schmetz Microtex 90/14"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1017,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-LL / H-M",
+    "needleSize": "80/12, 90/14 o 100/16",
+    "pointType": "Punta de lanza (cuero) / Microtex (polipiel)",
+    "fabricMatch": "Cuero natural fino, ante, polipiel, cuerina y vinilo"
+  },
+  "directAnswer": "Para cuero natural y ante usa una aguja de Cuero (Leather 130/705 H-LL) con punta cortante en forma de lanza (calibres 90/14 o 100/16), que corta la piel limpia sin desgarrarla. En cambio, para polipiel (cuerina), escay o vinilo es mejor usar una aguja Microtex 90/14 o Jeans 90/14 de punta cónica, ya que la punta cortante de cuero puede rasgar la base textil sintética.",
+  "recommendedProduct": {
+    "badge": "Kit recomendado",
+    "title": "Schmetz Cuero 130/705 H-LL (Surtido 90/14 - 100/16)",
+    "subtitle": "Agujas domésticas con punta de lanza cortante para piel natural, napa y serraje",
+    "features": [
+      "Punta de cuña que realiza microcortes limpios a 45 grados",
+      "Evita saltos de puntada y calentamiento excesivo en piel",
+      "Sistema estándar 130/705 H válido para máquinas domésticas"
+    ],
+    "queryES": "Schmetz Leather cuero 130 705 H-LL agujas",
+    "queryUS": "Schmetz Leather 130 705 H-LL needles",
+    "ctaLabel": "Ver agujas Schmetz Cuero en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "La diferencia crítica entre coser cuero natural y polipiel (cuerina)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes en el taller doméstico es usar la misma aguja para piel auténtica que para polipiel o vinilo. Aunque por fuera parezcan similares, su estructura interna es completamente opuesta: el cuero natural es una red densa de fibras de colágeno sin trama tejida, mientras que la polipiel y el vinilo son láminas de poliuretano o PVC pegadas sobre un soporte textil de punto o tejido.",
+        "La aguja de cuero (130/705 H-LL) tiene una punta afilada en forma de pala o lanza que corta literalmente la piel al entrar. En cuero auténtico eso produce una puntada inclinada preciosa y sin esfuerzo; en polipiel, sin embargo, esos pequeños cortes afilados pueden perforar demasiado cerca unos de otros y hacer que la costura se rasgue como un sello postal al someterse a tensión."
+      ]
+    },
+    {
+      "heading": "Tabla técnica de agujas, prensatelas y largo de puntada",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en cuero fino de confección como en cuerina para bolsos, el largo de puntada nunca debe ser corto (1,5 o 2 mm), porque debilita el material a lo largo de la línea de costura. Además, la superficie plástica o adherente tiende a frenarse contra la base metálica de un prensatelas normal.",
+        "Consulta esta tabla para elegir exactamente aguja, pie y largo de puntada según el material:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada para cuero natural, ante, polipiel y vinilo",
+        "headers": [
+          "Material",
+          "Aguja recomendada",
+          "Largo de puntada",
+          "Prensatelas ideal"
+        ],
+        "rows": [
+          [
+            "Cuero natural fino / napa (1-1,5 mm)",
+            "Cuero (H-LL) 90/14",
+            "3,0 - 3,5 mm",
+            "Teflón antiadherente o rodillo"
+          ],
+          [
+            "Cuero medio o serraje (hasta 2,5 mm)",
+            "Cuero (H-LL) 100/16",
+            "3,5 - 4,0 mm",
+            "Rodillo o doble arrastre"
+          ],
+          [
+            "Polipiel / cuerina flexible",
+            "Microtex 80/12 - 90/14",
+            "3,0 - 3,5 mm",
+            "Teflón o rodillo"
+          ],
+          [
+            "Vinilo grueso o lona plastificada",
+            "Jeans 90/14 - 100/16",
+            "3,5 - 4,0 mm",
+            "Teflón + papel seda si pega abajo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué aguja elegir para polipiel y vinilo sin rasgar la costura",
+      "level": 2,
+      "paragraphs": [
+        "Para polipiel de bolsos, tapicería ligera o chaquetas sintéticas, la mejor aliada es la aguja Microtex 90/14 (punta muy aguda cónica, sin filos cortantes) o una Jeans 90/14 si la base textil es gruesa. La punta cónica aparta los hilos del reverso textil sin seccionarlos y deja un orificio pequeño y redondeado que no se abre al tirar.",
+        "Si la polipiel tiene un reverso muy elástico (como la polipiel de punto fino para pantalones o leggings), sustituye la Microtex por una aguja Stretch 80/12 o 90/14 para evitar saltos de puntada en el lado elástico."
+      ]
+    },
+    {
+      "heading": "Prensatelas, pinzas y trucos para que la polipiel no se quede pegada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando coses vinilo o cuerina brillante con un prensatelas metálico estándar, la fricción frena la capa superior mientras los dientes inferiores siguen empujando la de abajo. El resultado son puntadas diminutas amontonadas en un sitio o costuras completamente torcidas.",
+        "Aplica estas medidas sencillas para conseguir un arrastre fluido:"
+      ],
+      "bullets": [
+        "Sustituye los alfileres por pinzas de costura (Wonder Clips), porque cada alfiler deja un agujero permanente en cuero o vinilo.",
+        "Usa un prensatelas de teflón (blanco) o un prensatelas de rodillo; si no tienes ninguno, pega un trozo de cinta adhesiva mate (celo mágico) en la suela del prensatelas normal.",
+        "Coloca una tira de papel de seda o papel vegetal debajo del vinilo si la cara inferior brillante roza con la placa metálica de la máquina.",
+        "Reduce ligeramente la presión del prensatelas si tu máquina dispone de regulador superior."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Ni el cuero ni la polipiel permiten descoser sin dejar marca. Antes de empezar tu proyecto definitivo, haz siempre una prueba en un retal doble del mismo material para verificar tensión, largo de puntada y deslizamiento del prensatelas."
+      }
+    },
+    {
+      "heading": "Límites reales de una máquina doméstica frente al cuero grueso",
+      "level": 2,
+      "paragraphs": [
+        "Una máquina de coser doméstica —incluso una reforzada como la Singer Heavy Duty 4423 o la Janome HD-3000— puede coser con soltura polipiel, ante y cuero blando de confección de hasta 2 o 2,5 milímetros de espesor total sumando capas. Sin embargo, no está pensada para cuero vegetal rígido de guarnicionería, cinturones gruesos o suelas.",
+        "Forzar cuero rígido de más de 3 milímetros en una máquina doméstica somete el motor y las correas a sobrecalentamiento y puede desincronizar la barra de aguja. Para piezas de talabartería gruesa lo correcto es coser a mano con lezna y puntada de guarnicionero o acudir a una máquina industrial de triple arrastre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aguja de cuero (130/705 H-LL) para coser polipiel?",
+      "answer": "No es lo más recomendable. La punta cortante de la aguja de cuero hace microcortes afilados que pueden rasgar la base textil de la polipiel si la costura soporta tirantez. En polipiel rinde mejor una aguja Microtex 90/14 o Jeans 90/14."
+    },
+    {
+      "question": "¿Qué hilo debo usar para coser cuero y polipiel?",
+      "answer": "Usa hilo de poliéster 100 % resistente (grosor 40 o 50 estándar, o hilo de nailon/poliéster de tapicería fina si la aguja es 100/16). Evita el hilo de algodón puro en cuero natural, ya que los taninos del curtido pueden debilitar el algodón con el tiempo."
+    },
+    {
+      "question": "¿Por qué mi máquina hace puntadas muy pequeñas en polipiel?",
+      "answer": "Porque la suela metálica del prensatelas se queda adherida al recubrimiento plástico de la polipiel e impide que avance. Cambia a un prensatelas de teflón o rodillo, alarga la puntada a 3,5 mm y notarás el cambio al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

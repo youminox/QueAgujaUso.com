@@ -1,0 +1,160 @@
+{
+  "id": 245,
+  "slug": "como-usar-placa-niveladora-hump-jumper-en-costuras-gruesas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensatelas-y-accesorios-maquina",
+  "title": "Cómo Usar el Nivelador de Prensatelas (Hump Jumper) en Vaqueros",
+  "metaDescription": "Guía práctica sobre nivelador prensatelas hump jumper bajos vaqueros: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "nivelador prensatelas hump jumper bajos vaqueros",
+  "secondaryKeywords": [
+    "nivelador prensatelas hump jumper bajos vaqueros guia",
+    "nivelador prensatelas hump jumper bajos vaqueros paso a paso",
+    "nivelador prensatelas hump jumper bajos vaqueros costura",
+    "prensatelas y accesorios maquina consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"nivelador prensatelas hump jumper bajos vaqueros\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Jeans 100/16"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-J (Jeans / Denim)",
+    "needleSize": "100/16 o 110/18 (bajos de vaquero)",
+    "pointType": "Punta aguda media reforzada + placa niveladora (Hump Jumper)",
+    "fabricMatch": "Bajos de jeans/mezclilla, tirantes de mochila, lona y costuras cruzadas"
+  },
+  "directAnswer": "El nivelador de prensatelas (Hump Jumper o placa compensadora de altura) sirve para mantener el pie completamente horizontal al subir o bajar un escalón grueso, como la costura lateral de unos vaqueros. Cuando el prensatelas choca con el escalón, clava la aguja abajo, levanta el pie, desliza el nivelador por DETRÁS del pie bajo el talón y cose hasta subir al lomo; luego colócalo DELANTE al bajar.",
+  "recommendedProduct": {
+    "badge": "Pareja obligatoria del nivelador en vaqueros",
+    "title": "Agujas Schmetz Jeans / Denim 100/16 y 110/18 (130/705 H-J)",
+    "subtitle": "Incluso con el prensatelas nivelado, necesitas una caña reforzada y punta afilada Jeans para atravesar 6 a 8 capas de mezclilla sin doblar ni partir la aguja",
+    "features": [
+      "Fuste rígido que minimiza la flexión al golpear costuras cruzadas de vaquero o lona",
+      "Calibre 100/16 para tejido vaquero medio y 110/18 para denim grueso o hilo de pespunte",
+      "Compatible con todas las máquinas domésticas de caña plana"
+    ],
+    "queryES": "Schmetz agujas jeans denim 100/16 110/18",
+    "queryUS": "Schmetz Jeans denim needles 100/16 110/18",
+    "ctaLabel": "Ver Schmetz Jeans 100/16-110/18 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué se atasca la máquina al llegar a la costura lateral del vaquero",
+      "level": 2,
+      "paragraphs": [
+        "Coser el tramo plano de un bajo de pantalón vaquero (3 capas de mezclilla) es fácil para casi cualquier máquina doméstica. El problema llega justo al encontrarse con la costura lateral o la entrepierna doblada, donde se juntan de golpe 6 a 9 capas de tela rígida creando un escalón de varios milímetros.",
+        "Cuando la punta delantera del prensatelas sube ese escalón mientras la parte trasera sigue abajo sobre la tela fina, el pie queda inclinado hacia atrás en ángulo agudo. Como resultado, los dientes de arrastre traseros pierden contacto con el pie, la máquina patina clavando diez puntadas en el mismo sitio, se forma un nudo abajo y, si intentas tirar de la tela con la mano, partes la aguja."
+      ]
+    },
+    {
+      "heading": "Cómo usar el Hump Jumper paso a paso al subir y al bajar el escalón",
+      "level": 2,
+      "paragraphs": [
+        "El nivelador (Hump Jumper, Bulky Seam Jumper o Jean-a-ma-Jig) es una cuña de plástico rígido con dos extremos de distinto grosor (normalmente uno fino de ~3 mm y otro grueso de ~6 mm) y una ranura central para que no choque con la aguja.",
+        "La clave está en saber en qué lado colocarlo en cada fase del cruce:"
+      ],
+      "bullets": [
+        "Al SUBIR el escalón (detrás): cose despacio hasta que la punta delantera del prensatelas toque el bulto grueso. Detente con la aguja CLAVADA dentro de la tela, levanta el prensatelas e introduce el nivelador por DETRÁS del pie (entre el talón del pie y los dientes traseros), eligiendo el lado cuyo grosor iguale la altura del escalón.",
+        "Baja el prensatelas: verás que ahora queda totalmente horizontal. Cose despacio (o gira el volante a mano) hasta que todo el prensatelas esté subido encima del bulto grueso; en ese momento el nivelador se caerá solo por detrás o podrás retirarlo.",
+        "Al BAJAR del escalón (delante): cuando la punta delantera del pie empieza a asomar por el otro lado del bulto y quiere caer en picado, detente con la aguja clavada, levanta el pie y coloca el nivelador por DELANTE del prensatelas (apoyado sobre la tela plana, dejando la ranura abierta para la aguja) hasta cruzar por completo el bulto."
+      ],
+      "callout": {
+        "label": "Si no tienes un Hump Jumper comprado",
+        "text": "Puedes improvisar un nivelador de taller en diez segundos doblando un trozo de cartón grueso (como la tapa de un cuaderno) o cuatro capas de retal vaquero sobrante hasta igualar la altura del escalón, y deslizándolo exactamente detrás del prensatelas antes de subir el bulto."
+      }
+    },
+    {
+      "heading": "Tabla técnica de ajustes para bajos de vaqueros y costuras gruesas",
+      "level": 2,
+      "paragraphs": [
+        "Además de nivelar el pie, preparar el bulto con un martillo de goma o sastre y ajustar la puntada marca la diferencia entre una costura profesional y una aguja rota. Consulta esta tabla de referencia:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada para cruzar costuras abultadas sin roturas",
+        "headers": [
+          "Material / zona",
+          "Aguja recomendada",
+          "Largo de puntada",
+          "Truco mecánico adicional"
+        ],
+        "rows": [
+          [
+            "Bajo de vaquero estándar (6 capas)",
+            "Jeans 100/16 (130/705 H-J)",
+            "3,0 - 3,5 mm",
+            "Aplastar el cruce con martillo o mazo antes de coser + nivelador"
+          ],
+          [
+            "Vaquero grueso o lona de mochila (8+ capas)",
+            "Jeans 110/18 (130/705 H-J)",
+            "3,5 - 4,0 mm",
+            "Girar el volante manualmente al pasar justo por el lomo del bulto"
+          ],
+          [
+            "Asas de bolso en polipiel o corcho",
+            "Microtex 90/14 o Universal 100/16",
+            "3,5 mm",
+            "Prensatelas de teflón/rodillo + nivelador detrás"
+          ],
+          [
+            "Trabillas y presillas en cinturilla",
+            "Jeans 100/16",
+            "2,8 - 3,0 mm",
+            "Botón de bloqueo negro en el propio prensatelas (si lo tiene) o nivelador"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Para qué sirve el botón negro en el lateral de tu prensatelas estándar",
+      "level": 2,
+      "paragraphs": [
+        "Muchas máquinas modernas (Brother, Janome, Singer, Alfa) incluyen de serie en el prensatelas universal (pie J o estándar) un pequeño botón o pasador negro de bloqueo en el lado derecho. Muy poca gente sabe para qué sirve.",
+        "Ese botón cumple una función parecida al Hump Jumper al iniciar una costura sobre tela gruesa: colocas el borde del vaquero bajo el pie, levantas el pie ligeramente hasta que quede horizontal, presionas el botón negro hacia dentro y bajas la palanca. El prensatelas queda bloqueado en horizontal para las primeras puntadas y se desbloquea automáticamente en cuanto avanza la tela. Para cruzar bultos en mitad de la costura, sin embargo, el nivelador suelto (Hump Jumper) sigue siendo más cómodo y adaptable."
+      ]
+    },
+    {
+      "heading": "Cómo aplastar el cruce de la costura antes de coser (truco de sastrería)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de llevar el bajo de los vaqueros a la máquina, puedes reducir el grosor físico del escalón a la mitad en treinta segundos. Humedece ligeramente la zona de la costura lateral gruesa, plánchala con vapor y, justo después, golpea suavemente el bulto sobre una superficie dura con un mazo de goma o madera (protegiendo la tela con un paño para no marcar el tinte).",
+        "También ayuda muchísimo escalonar los márgenes interiores: si vas a hacer un bajo doble, recorta en diagonal una pequeña esquina del margen oculto en la zona de la costura lateral para eliminar dos capas innecesarias dentro del doblez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo tirar de la tela por detrás cuando el prensatelas se atasca en el escalón?",
+      "answer": "Al tirar hacia atrás mientras la aguja está clavada en seis capas de vaquero, doblas ligeramente la aguja hacia delante; en la siguiente bajada golpeará el borde metálico de la placa de aguja y se partirá al instante."
+    },
+    {
+      "question": "¿El nivelador Hump Jumper sirve también para empezar a coser desde el borde de una tela gruesa?",
+      "answer": "Sí. De hecho es uno de sus mejores usos: al empezar a coser un bolso de lona o una trabilla desde el mismo borde, la parte trasera del pie queda en el aire y el pie cae inclinado. Pon el nivelador detrás del pie antes de dar la primera puntada y avanzará recto desde el milímetro cero."
+    },
+    {
+      "question": "¿Qué extremo del nivelador debo usar, el fino o el grueso?",
+      "answer": "Elige siempre el extremo que tenga una altura más parecida a la del escalón que vas a subir. Para vaquero fino o cuatro capas de algodón usa el lado fino (~3 mm); para costuras laterales de jeans gruesos o cinturillas usa el lado grueso (~6 mm)."
+    },
+    {
+      "question": "¿Puedo usar hilo grueso de pespunte en la canilla al hacer bajos de vaquero?",
+      "answer": "No es recomendable en máquinas domésticas. Usa el hilo grueso especial de pespunte (Topstitch o Jeans Tex 40-60) únicamente en la aguja superior con aguja Jeans 100/16 o 110/18, y mantén hilo de poliéster estándar en la canilla inferior para no atascar el portabobinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-prensatelas-universales-maquina-de-coser",
+    "mejores-prensatelas-doble-arrastre-walking-foot",
+    "como-saber-si-mi-maquina-es-cana-baja-alta-o-inclinada",
+    "como-instalar-y-usar-prensatelas-doble-arrastre-walking-foot"
+  ]
+}

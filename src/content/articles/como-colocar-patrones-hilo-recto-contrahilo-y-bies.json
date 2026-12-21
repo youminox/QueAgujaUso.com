@@ -1,0 +1,162 @@
+{
+  "id": 52,
+  "slug": "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Cómo Colocar Patrones en la Tela: Hilo Recto, Contrahilo y Bies",
+  "metaDescription": "Guía práctica sobre hilo recto contrahilo y bies cortar tela: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "hilo recto contrahilo y bies cortar tela",
+  "secondaryKeywords": [
+    "hilo recto contrahilo y bies cortar tela guia",
+    "hilo recto contrahilo y bies cortar tela paso a paso",
+    "hilo recto contrahilo y bies cortar tela costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"hilo recto contrahilo y bies cortar tela\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Kai N5210 Tijeras",
+    "Omnigrid Regla 15x60 cm"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1056,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Corte y patronaje",
+    "needleSize": "Regla 15x60 cm + tijeras 21-25 cm",
+    "pointType": "Hilo recto (0°), Contrahilo (90°), Bies (45°)",
+    "fabricMatch": "Tejidos planos de calada y punto estable"
+  },
+  "directAnswer": "El hilo recto (urdimbre) corre paralelo al orillo de la tela, ofrece la máxima estabilidad y se usa en casi todas las piezas de un patrón. El contrahilo (trama) es perpendicular al orillo (90°), tiene ligera holgura y sirve para canesús o piezas que requieren mínima elasticidad. El bies corta a 45° respecto al orillo, aporta caída fluida y elasticidad natural para remates curvos y vestidos lenceros.",
+  "recommendedProduct": {
+    "badge": "Precisión de corte",
+    "title": "Tijeras Kai N5210 (21 cm) + Regla Omnigrid",
+    "subtitle": "Herramientas de corte y medición milimétrica para alinear patrones exactamente al hilo de la tela",
+    "features": [
+      "Tijeras de acero inoxidable japonés con hoja afilada hasta la punta",
+      "Regla acrílica transparente con marcas de 45° para trazar bies exacto",
+      "Permite comprobar la equidistancia al orillo antes de clavar alfileres"
+    ],
+    "queryES": "Kai N5210 tijeras costura regla Omnigrid",
+    "queryUS": "Kai N5210 sewing scissors Omnigrid ruler",
+    "ctaLabel": "Ver herramientas Kai y Omnigrid en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué es el orillo y cómo determina las tres direcciones del tejido",
+      "level": 2,
+      "paragraphs": [
+        "Antes de apoyar un patrón de papel sobre la mesa, debes identificar los orillos de la tela: son los dos bordes laterales rematados de fábrica que no se deshilachan (a veces llevan pequeños agujeritos o letras impresas). Esos orillos marcan la dirección longitudinal en la que se tejió la pieza en el telar.",
+        "Si una prenda se tuerce hacia un lado después del primer lavado —un fallo clásico en pantalones o camisetas baratas—, casi siempre se debe a que el patrón se cortó desviado unos grados respecto al orillo. Respetar la dirección del hilo garantiza que la prenda caiga verticalmente y mantenga su forma con el uso."
+      ]
+    },
+    {
+      "heading": "Hilo recto (0°), contrahilo (90°) y bies (45°): diferencias mecánicas",
+      "level": 2,
+      "paragraphs": [
+        "En un tejido plano de calada, los hilos de urdimbre (hilo recto) están tensados durante toda la fabricación, por lo que apenas ceden al estirarlos. Cortar cuerpos, faldas, mangas y perneras al hilo recto asegura que la prenda no se deforme ni se estire por su propio peso.",
+        "El contrahilo corresponde a los hilos de trama que cruzan de un orillo a otro formando 90 grados. Al tener algo más de ondulación que la urdimbre, ceden ligeramente. El bies, situado exactamente a 45 grados en diagonal, aprovecha la deformación en rombo de la cuadrícula textil para estirarse de forma natural y adaptarse sin pliegues a escotes, sisas y curvas."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa de direcciones de corte y aplicaciones reales",
+      "level": 2,
+      "paragraphs": [
+        "Cada dirección responde de forma distinta tanto al cortar con tijeras como al pasar por debajo del prensatelas. Esta tabla resume el comportamiento técnico de cada orientación:"
+      ],
+      "table": {
+        "caption": "Comportamiento y uso recomendado de hilo recto, contrahilo y bies",
+        "headers": [
+          "Dirección",
+          "Ángulo respecto al orillo",
+          "Elasticidad / Caída",
+          "Uso habitual en patronaje"
+        ],
+        "rows": [
+          [
+            "Hilo recto (Urdimbre)",
+            "0° (paralelo al orillo)",
+            "Nula / Caída firme y vertical",
+            "Cuerpos, mangas, pantalones, faldas rectas"
+          ],
+          [
+            "Contrahilo (Trama)",
+            "90° (perpendicular al orillo)",
+            "Muy leve / Ligera holgura",
+            "Cinturillas, puños, canesús, aprovechamiento de estampados"
+          ],
+          [
+            "Bies perfecto",
+            "45° (diagonal exacta)",
+            "Alta elasticidad / Caída fluida",
+            "Cintas al bies, vestidos lenceros, faldas de capa"
+          ],
+          [
+            "Falso bies",
+            "Entre 15° y 35°",
+            "Irregular (revira la prenda)",
+            "Evitar salvo diseño específico; produce torsión"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo alinear el patrón al hilo recto paso a paso con exactitud",
+      "level": 2,
+      "paragraphs": [
+        "No basta con mirar a ojo si el patrón está recto respecto al borde de la tela, porque un error de apenas 2 centímetros entre la parte superior y la inferior de una pierna de pantalón provoca que la costura lateral gire hacia delante al caminar.",
+        "Aplica este método de sastrería antes de cortar cada pieza:"
+      ],
+      "bullets": [
+        "Extiende la tela doblada orillo con orillo sobre una mesa amplia sin que cuelgue por los bordes (el peso colgando deforma el grano).",
+        "Localiza la línea de flecha larga impresa en el patrón de papel (la línea de hilo recto).",
+        "Mide con una regla larga o cinta métrica la distancia desde la punta superior de la flecha hasta el orillo, y ajusta la parte inferior de la flecha para que marque exactamente los mismos milímetros hasta el orillo.",
+        "Sujeta primero la línea central con pesas de patrón o alfileres perpendiculares y luego fija el contorno antes de cortar con tijeras de sastre."
+      ],
+      "callout": {
+        "label": "Prepara la tela antes de medir",
+        "text": "Lava y plancha el tejido antes de colocar los patrones si es algodón, lino o viscosa. Además, si la tela viene torcida en la pieza, da un tirón suave en diagonal contraria o rasga un hilo de trama para enderezar el borde superior."
+      }
+    },
+    {
+      "heading": "Precauciones al coser piezas cortadas al bies",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cortes una prenda o un vivo al bies exacto de 45 grados, la tela se vuelve muy sensible al manejo. Si cuelgas una falda cortada al bies en una percha durante 24 horas antes de hacer el bajo, notarás que ha crecido varios centímetros por el centro o los laterales debido a su propia gravedad.",
+        "Por esa razón, en vestidos o faldas al bies conviene dejar reposar la prenda colgada toda una noche antes de igualar el dobladillo inferior. Al coser las costuras laterales a máquina, evita estirar la tela con los dedos y estabiliza las zonas de hombros o cremalleras con una tira fina de entretela termoadhesiva para que el escote no ceda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cortar un patrón al contrahilo para que quepa en menos tela?",
+      "answer": "En tejidos planos lisos y estables (como popelín o algodón básico) se puede hacer en piezas pequeñas como cinturillas, bolsillos o canesús. Sin embargo, en telas con pelo (terciopelo, pana) o estampados direccionales cambiará el brillo y el sentido del dibujo."
+    },
+    {
+      "question": "¿Cómo saco tiras al bies a 45 grados si no tengo regla de patchwork?",
+      "answer": "Dobla una esquina de la tela llevando el borde recto superior (trama) hasta alinearlo exactamente con el orillo lateral (urdimbre). El pliegue diagonal que se forma queda exactamente a 45 grados; úsalo como guía para marcar líneas paralelas."
+    },
+    {
+      "question": "¿Qué significa el símbolo de doblez o lomo en un patrón?",
+      "answer": "Indica que ese borde recto del patrón debe colocarse justo encima del pliegue de la tela doblada al hilo recto, para que al cortar y abrir la pieza salga entera y simétrica sin costura central."
+    },
+    {
+      "question": "¿En telas de punto o licra también existe el hilo recto?",
+      "answer": "Sí, aunque en punto se habla de sentido de las columnas (vertical, equivalente al hilo recto) y sentido de las pasadas (horizontal, donde suele estar la mayor elasticidad). Coloca la flecha del patrón paralela a las columnas verticales del tejido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa",
+    "como-afilar-limpiar-y-ajustar-tijeras-de-costura"
+  ]
+}

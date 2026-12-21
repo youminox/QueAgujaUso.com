@@ -1,0 +1,178 @@
+{
+  "id": 169,
+  "slug": "tabla-margenes-de-costura-segun-parte-de-la-prenda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Tabla de Márgenes de Costura Exactos (Sisa, Costado, Bajo y Cierre)",
+  "metaDescription": "Guía práctica sobre cuanto margen de costura dejar tabla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "cuanto margen de costura dejar tabla",
+  "secondaryKeywords": [
+    "cuanto margen de costura dejar tabla guia",
+    "cuanto margen de costura dejar tabla paso a paso",
+    "cuanto margen de costura dejar tabla costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"cuanto margen de costura dejar tabla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Dritz Seam Gauge Calibre"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Patronaje y Corte Técnico",
+    "needleSize": "Márgenes de 0,6 cm a 4 cm según zona",
+    "pointType": "Guía de placa + calibre metálico",
+    "fabricMatch": "Confección a medida, arreglos, sastrería, punto y remalladora"
+  },
+  "directAnswer": "El margen de costura estándar varía según la zona de la prenda y el tejido: deja 1,5 cm (o 1 cm en confección rápida) en costados y hombros, entre 0,7 y 1 cm en curvas cerradas como sisas y escotes para que no tiren, de 1,5 a 2 cm donde vayas a montar una cremallera o cierre, y de 2 a 4 cm en el bajo o dobladillo.",
+  "recommendedProduct": {
+    "badge": "Herramienta esencial de medición",
+    "title": "Dritz Seam Gauge (Calibre Deslizante 15 cm)",
+    "subtitle": "Regla metálica de bolsillo con tope deslizante para marcar márgenes de costura, dobladillos y distancia entre ojales con exactitud milimétrica",
+    "features": [
+      "Escala doble en centímetros/milímetros y pulgadas grabada sobre aluminio ligero",
+      "Cursor deslizante que mantiene fija la medida de margen (1 cm, 1,5 cm, 3 cm) sin moverse",
+      "Incluye punta biselada útil para sacar esquinas de cuellos y medir pliegues"
+    ],
+    "queryES": "Dritz Seam Gauge calibre costura",
+    "queryUS": "Dritz sewing gauge 6 inch",
+    "ctaLabel": "Ver calibre Dritz Seam Gauge en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué no todas las partes de una prenda llevan el mismo margen",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al empezar a cortar patrones propios o patrones europeos sin margen incluido es añadir 1,5 cm por igual a todo el contorno. Aunque parece práctico, un margen ancho en curvas pronunciadas como la sisa, el cuello o la entrepierna genera exceso de tela que impide que la curva asiente plana al girar la pieza.",
+        "Por el contrario, dejar apenas 0,7 cm en un costado de pantalón o en una espalda entallada te deja sin margen de maniobra si necesitas ensanchar la prenda en la primera prueba. Adaptar el margen a la función mecánica de cada costura ahorra tiempo de recorte y mejora la caída final."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de márgenes de costura según zona de la prenda",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla de referencia al trasladar tus patrones a la tela (cuando el patrón no traiga ya el margen incorporado):"
+      ],
+      "table": {
+        "caption": "Márgenes de costura estándar en confección doméstica, sastrería y remalladora",
+        "headers": [
+          "Zona de la prenda o técnica",
+          "Confección estándar",
+          "Sastrería / A medida",
+          "Remalladora / Overlock (punto)"
+        ],
+        "rows": [
+          [
+            "Costados y costuras centrales rectas",
+            "1,5 cm",
+            "2,0 cm (para holgura de ajuste)",
+            "0,7 - 1,0 cm"
+          ],
+          [
+            "Hombros",
+            "1,5 cm",
+            "1,5 - 2,0 cm",
+            "0,7 - 1,0 cm"
+          ],
+          [
+            "Sisas, bocamangas y escotes curvos",
+            "1,0 cm",
+            "1,0 cm",
+            "0,6 - 0,7 cm"
+          ],
+          [
+            "Cuellos, solapas y vistas",
+            "0,7 - 1,0 cm",
+            "0,6 - 0,8 cm",
+            "No aplica (costura recta)"
+          ],
+          [
+            "Cremallera / cierre invisible o normal",
+            "1,5 - 2,0 cm",
+            "2,0 cm",
+            "1,5 cm (en máquina plana)"
+          ],
+          [
+            "Dobladillo / bajo de falda, vestido o manga",
+            "2,5 - 3,0 cm",
+            "4,0 cm",
+            "2,0 - 2,5 cm (recubridora/gemela)"
+          ],
+          [
+            "Bajo de pantalón de vestir",
+            "3,0 - 4,0 cm",
+            "4,0 - 5,0 cm",
+            "2,5 cm (en jogger o punto)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencias entre patrones con margen incluido y sin margen",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar las tijeras, verifica siempre en las instrucciones si tu patrón ya incluye los márgenes. Las marcas anglosajonas comerciales (como Simplicity, McCall's, Vogue o Butterick) y la mayoría de patrones PDF independientes modernos suelen incluir un margen estándar de 1,5 cm (5/8\") o 1 cm (3/8\"), aunque en las zonas de bajo añaden más.",
+        "En cambio, muchas revistas de patronaje europeas tradicionales (como Burda Style o Patrones) imprimen las líneas de costura netas sin margen añadido, precisamente para que tú elijas si quieres dejar 1 cm para remallar directo o 2 cm en costados para hacer prueba de talla."
+      ],
+      "bullets": [
+        "Si un patrón ya incluye 1,5 cm de margen y quieres coserlo en remalladora/overlock a 0,7 cm, recorta la diferencia con la cuchilla de la máquina o descuenta 0,8 cm al cortar.",
+        "Marca siempre piquetes (cortes de 3 a 4 mm dentro del margen) en sisas, cinturas y caderas para no perder la referencia de unión.",
+        "En tejidos que se deshilachan mucho (lino suelto, tweed, gasa), nunca bajes de 1,5 cm en costados para evitar que la costura se abra con el uso."
+      ]
+    },
+    {
+      "heading": "Cómo mantener el margen exacto al coser en la máquina",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve cortar un margen perfecto de 1,5 cm si luego coses a ojo a 1,1 cm: la prenda acabará quedando más ancha o descuadrada en los cruces. Todas las máquinas de coser llevan grabadas en la placa de aguja líneas paralelas con medidas en milímetros (10, 15, 20 mm) y en fracciones de pulgada (3/8\", 1/2\", 5/8\").",
+        "La regla de oro al coser es mirar el borde derecho de la tela alineado con la marca de la placa, nunca mirar la aguja subiendo y bajando. Si la línea grabada en tu máquina es poco visible, pega una tira de cinta de carrocero o cinta washi justo en la marca de 1,5 cm para crear un tope visual y táctil."
+      ],
+      "callout": {
+        "label": "Truco para márgenes en curvas de sisa y cuello",
+        "text": "Si dejaste 1,5 cm en una sisa o escote para hacer prueba y luego la curva tira al dar la vuelta, recorta el margen a 6 mm una vez cosida la costura definitiva y haz pequeños piquetes en V en las curvas cóncavas sin tocar la puntada."
+      }
+    },
+    {
+      "heading": "Ajuste de márgenes para costura francesa, inglesa y ribete al bies",
+      "level": 2,
+      "paragraphs": [
+        "Ciertos acabados limpios sin remalladora requieren sumar el ancho de dos pasadas en el margen de corte. Para una costura francesa (ideal en seda, gasa o camisería fina sin sobrehilado), necesitas 1,5 cm totales: primero coses revés con revés a 0,6 cm, recortas el borde a 3 mm, giras derecho con derecho y coses la segunda pasada a 0,7 o 0,8 cm para encerrar por completo los hilos sueltos.",
+        "Para una costura inglesa o sobrecargada (típica de pantalones vaqueros y camisas Oxford), deja 1,5 cm en el lado que cubrirá y 0,7 cm en el lado que quedará envuelto, o corta ambos a 1,5 cm y recorta uno de los márgenes a la mitad después de la primera costura recta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la equivalencia exacta de 5/8 y 3/8 de pulgada en centímetros?",
+      "answer": "En patrones estadounidenses y anglosajones, 5/8 de pulgada equivale exactamente a 1,58 cm (se redondea a 1,5 cm en costura), 1/2 pulgada son 1,27 cm, 3/8 de pulgada equivalen a 0,95 cm (1 cm) y 1/4 de pulgada usado en patchwork son 0,63 cm (6 mm)."
+    },
+    {
+      "question": "¿Cuánto margen debo dejar si voy a coser directamente con remalladora / overlock?",
+      "answer": "Si vas a ensamblar camisetas o sudaderas directamente con remalladora de 4 hilos, el margen ideal es de 0,7 a 1 cm. La cuchilla recortará apenas 1 o 2 mm del borde para igualar las capas y el ancho de la puntada quedará justo en la línea de patrón."
+    },
+    {
+      "question": "¿Por qué se deja más margen en los costados cuando coses a medida?",
+      "answer": "Dejar 2 cm en los costados y en la costura central trasera de un pantalón o vestido permite soltar hasta 1 cm por costura (4 cm de contorno total) durante la prueba sobre el cuerpo sin tener que volver a cortar la pieza."
+    },
+    {
+      "question": "¿Puedo dejar el mismo margen de 1 cm en toda la prenda para ir más rápido?",
+      "answer": "Sí puedes hacerlo en prendas informales o proyectos rápidos con telas estables que ya hayas probado antes, salvo en el bajo (donde conviene dejar 2-3 cm para un dobladillo limpio) y en la abertura de la cremallera (donde 1,5 cm facilita mucho el montaje)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 87,
+  "slug": "diferencia-entre-aguja-jersey-punta-bola-y-aguja-stretch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Diferencia entre Aguja Jersey (SUK) y Stretch: Cuándo Falla Cada Una",
+  "metaDescription": "Guía práctica sobre diferencia entre aguja jersey y stretch: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "diferencia entre aguja jersey y stretch",
+  "secondaryKeywords": [
+    "diferencia entre aguja jersey y stretch guia",
+    "diferencia entre aguja jersey y stretch paso a paso",
+    "diferencia entre aguja jersey y stretch costura",
+    "agujas costura costura"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"diferencia entre aguja jersey y stretch\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Stretch 75/11",
+    "Schmetz Jersey 80/12"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1033,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-SUK vs 130/705 H-S",
+    "needleSize": "75/11 a 90/14",
+    "pointType": "Punta bola media (SUK) vs Rebaje especial (Stretch)",
+    "fabricMatch": "Camisetas de algodón, sudadera, licra, spandex y bañadores"
+  },
+  "directAnswer": "Aunque ambas tienen punta redondeada para no cortar los hilos del tejido de punto, la aguja Jersey (130/705 H-SUK) está diseñada para punto de algodón o lana sin elastano (camisetas, sudaderas, jersey), mientras que la aguja Stretch (130/705 H-S) incorpora un rebaje (scarf) especial y ojo elevado pensados específicamente para tejidos con alto porcentaje de elastano o licra donde una aguja Jersey salta puntadas.",
+  "recommendedProduct": {
+    "badge": "Dúo imprescindible en punto",
+    "title": "Schmetz Stretch 75/11 + Schmetz Jersey 80/12",
+    "subtitle": "Combinación de agujas alemanas con banda amarilla (Stretch) y banda naranja (Jersey) para todo tipo de punto",
+    "features": [
+      "Banda amarilla Stretch 75/11 para licra, ropa deportiva, baño y lencería elástica",
+      "Banda naranja Jersey 80/12 para camisetas de algodón, felpa y sudadera",
+      "Talón plano estándar 130/705 H compatible con todas las máquinas domésticas"
+    ],
+    "queryES": "Schmetz Stretch 75 11 Jersey 80 12 agujas",
+    "queryUS": "Schmetz Stretch 75/11 Jersey Ball Point needles",
+    "ctaLabel": "Ver agujas Schmetz en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué nunca debes coser punto con una aguja Universal",
+      "level": 2,
+      "paragraphs": [
+        "Los tejidos planos (como el algodón de sábana o el lino) se forman cruzando hilos en ángulo recto; los tejidos de punto (como una camiseta o unas mallas deportivas) se fabrican entrelazando bucles continuos. Si clavas una aguja Universal afilada en un tejido de punto, la punta puede seccionar el bucle de hilo y provocar carreras o pequeños agujeros que se agrandan tras el primer lavado.",
+        "Tanto la aguja Jersey (también llamada Ball Point o SUK) como la aguja Stretch sustituyen esa punta cortante por una punta redondeada que aparta las fibras al entrar entre los bucles sin romperlos. Sin embargo, ahí termina su parecido: su geometría interna es distinta."
+      ],
+      "callout": {
+        "label": "Código de colores Schmetz",
+        "text": "En tu alfiletero, la aguja Jersey (SUK) lleva banda NARANJA en el hombro; la aguja Stretch lleva banda AMARILLA. Si se borra la caja, el color te dice al instante cuál es cuál."
+      }
+    },
+    {
+      "heading": "Geometría interna: qué tiene la Stretch que le falta a la Jersey",
+      "level": 2,
+      "paragraphs": [
+        "Cuando coses tejidos con un alto contenido de elastano, lycra o spandex (bañadores, leggings, camisetas técnicas de gimnasio o elásticos vistos), la goma interior del tejido abraza con fuerza la caña de la aguja al subir. Ese agarre frena ligeramente el hilo superior e impide que forme la lazada trasera en el momento exacto en que pasa el garfio de la máquina.",
+        "El resultado es el fallo clásico del punto elástico: puntadas saltadas (huecos largos sin coser cada varios centímetros). Para solucionarlo, la aguja Stretch (130/705 H-S) tiene una punta bola más pequeña y un rebaje (scarf) más profundo y largo detrás del ojo, lo que permite que la punta del garfio pase muchísimo más cerca del hilo y capture la lazada aunque el tejido sea muy elástico."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa: aguja Jersey (SUK) vs. aguja Stretch (S)",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre una u otra depende fundamentalmente de cuánta goma (elastano/spandex) tenga la tela y de lo tupido que sea el punto. Consulta esta guía rápida:"
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre aguja Jersey (SUK) y aguja Stretch (S)",
+        "headers": [
+          "Característica",
+          "Aguja Jersey (130/705 H-SUK)",
+          "Aguja Stretch (130/705 H-S)",
+          "Aguja Super Stretch (Organ HAx1SP)"
+        ],
+        "rows": [
+          [
+            "Forma de punta",
+            "Punta de bola media (más redondeada)",
+            "Punta de bola ligeramente más fina",
+            "Punta bola media con cuello reforzado"
+          ],
+          [
+            "Rebaje trasero (Scarf)",
+            "Estándar",
+            "Más profundo y alargado",
+            "Extra amplio para máximo agarre"
+          ],
+          [
+            "Color banda Schmetz",
+            "Naranja",
+            "Amarilla",
+            "Equivalente a Stretch reforzada"
+          ],
+          [
+            "Tejidos ideales",
+            "Algodón 100 % punto, sudadera, felpa, lana",
+            "Licra, spandex, baño, lencería, viscosa elástica",
+            "Tejidos deportivos muy densos o con mucha goma"
+          ],
+          [
+            "Cuándo falla",
+            "Salta puntadas en licras o gomas elásticas",
+            "Puede dejar microagujeros en punto muy grueso y suelto",
+            "Innecesaria en algodón plano"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo falla la aguja Jersey y cuándo falla la aguja Stretch",
+      "level": 2,
+      "paragraphs": [
+        "La aguja Jersey (SUK) falla típicamente cuando la tela estira en las cuatro direcciones (como un bañador o unas mallas de yoga) o cuando coses directamente sobre una cinta elástica o goma de cintura. Verás que la máquina cose tres puntadas bien y luego deja un tramo largo sin hilo superior.",
+        "Por su parte, la aguja Stretch puede quedarse menos óptima en punto de jersey grueso de algodón rústico o tejidos de lana abiertos sin elastano, donde la punta bola media de la SUK entra más suave entre las mallas sin enganchar hebras. Aun así, en caso de duda con camisetas modernas que llevan un 5 % de elastano, la Stretch 75/11 suele ser la apuesta más segura."
+      ]
+    },
+    {
+      "heading": "Ajustes de puntada y prensatelas que acompañan a estas agujas",
+      "level": 2,
+      "paragraphs": [
+        "Montar la aguja correcta es la mitad del trabajo; la otra mitad es evitar que la costura reviente al ponerse la prenda o que quede ondulada. Sigue estos ajustes básicos en tu máquina doméstica:"
+      ],
+      "bullets": [
+        "Nunca uses puntada recta estándar en costuras que estiran: selecciona un zigzag estrecho (ancho 1 a 1,5 mm, largo 2,5 mm), zigzag de tres pasos o la puntada rayo (lightning) de tu máquina.",
+        "Si tu máquina tiene regulador de presión del prensatelas, bájalo ligeramente (a 1 o 1,5) para que el pie no aplaste y estire el punto al avanzar.",
+        "En telas ultrafinas de punto de viscosa o baño que se hunden en la placa, coloca una tira de papel de seda debajo al empezar la costura y usa aguja Stretch 75/11."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si solo puedo comprar una caja para empezar a coser camisetas, cuál elijo: Jersey o Stretch?",
+      "answer": "Elige Schmetz Stretch 75/11 (banda amarilla). Funciona bien tanto en camisetas de algodón 100 % como en camisetas con elastano, puños de canalé y ropa deportiva, evitando saltos de puntada."
+    },
+    {
+      "question": "¿Qué calibre de aguja Stretch o Jersey necesito para sudadera gruesa?",
+      "answer": "Para sudadera (french terry o felpa perchada) sube al calibre 90/14 en Jersey (SUK) o Stretch. Un calibre 75/11 puede flexar al cruzar las costuras gruesas de los hombros o las sisas."
+    },
+    {
+      "question": "¿Puedo usar aguja doble Stretch en mi máquina normal?",
+      "answer": "Sí. Existen agujas gemelas Schmetz Twin Stretch (por ejemplo, 4,0/75) pensadas para hacer dobladillos de camiseta profesionales con dos líneas paralelas por el derecho y zigzag elástico por el revés."
+    },
+    {
+      "question": "¿Por qué sigue saltando puntadas mi máquina incluso con aguja Stretch nueva?",
+      "answer": "Comprueba que estás usando hilo de poliéster de buena calidad (como Gütermann Coselotodo), verifica que la aguja esté subida hasta el tope en su alojamiento con el talón plano hacia atrás, y limpia la pelusa del garfio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

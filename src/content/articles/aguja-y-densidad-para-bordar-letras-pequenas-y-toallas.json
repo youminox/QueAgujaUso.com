@@ -1,0 +1,162 @@
+{
+  "id": 163,
+  "slug": "aguja-y-densidad-para-bordar-letras-pequenas-y-toallas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Aguja y Densidad Correcta para Bordar Letras Pequeñas y Toallas",
+  "metaDescription": "Guía práctica sobre como bordar letras pequenas y toallas a maquina: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "como bordar letras pequenas y toallas a maquina",
+  "secondaryKeywords": [
+    "como bordar letras pequenas y toallas a maquina guia",
+    "como bordar letras pequenas y toallas a maquina paso a paso",
+    "como bordar letras pequenas y toallas a maquina costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como bordar letras pequenas y toallas a maquina\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Embroidery 75/11",
+    "Madeira Avalon"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1142,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-E",
+    "needleSize": "75/11 (toallas) y 65/9 - 70/10 (microletras)",
+    "pointType": "Embroidery ojo grande + bola ligera",
+    "fabricMatch": "Rizo de toalla, albornoces, puños de camisa y letras < 6 mm"
+  },
+  "directAnswer": "Para bordar toallas sin que las letras se hundan en el rizo, utiliza aguja Embroidery 75/11, un estabilizador recortable o arrancable firme abajo y una película hidrosoluble superior (como Madeira Avalon) que aplaste el rizo durante el bordado. Si bordas letras muy pequeñas (menos de 5 mm) sobre tela fina, baja a aguja 65/9 o 70/10 con hilo fino de 60 Wt y reduce la densidad para evitar nudos.",
+  "recommendedProduct": {
+    "badge": "Soluble superior esencial",
+    "title": "Madeira Avalon Film (Estabilizador Hidrosoluble Transparente)",
+    "subtitle": "Lámina transparente soluble en agua para colocar encima de toallas, terciopelo y punto",
+    "features": [
+      "Impide que las puntadas de satén y letras pequeñas desaparezcan entre los bucles del rizo",
+      "Se retira fácilmente arrancando el sobrante y disolviendo los restos con un paño húmedo",
+      "Formato en rollo muy rendidor para toallas, albornoces, mantas polares y gorros"
+    ],
+    "queryES": "Madeira Avalon estabilizador hidrosoluble bordado",
+    "queryUS": "Madeira Avalon water soluble topping embroidery",
+    "ctaLabel": "Ver Madeira Avalon en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué las letras pequeñas y el rizo de toalla son los dos retos del bordado",
+      "level": 2,
+      "paragraphs": [
+        "En bordado a máquina existen dos escenarios donde un diseño que luce perfecto en pantalla sale ilegible sobre la prenda real: las letras diminutas (por debajo de 5 o 6 milímetros de altura) y los tejidos con pelo o rizo alto como las toallas de baño y los albornoces.",
+        "En el caso de las microletras, el hilo estándar 40 Wt y la aguja 75/11 resultan demasiado gruesos para las curvas cerradas de letras como la 'e', la 'a' o la 's', provocando apelotonamientos de hilo y roturas de aguja. En las toallas ocurre lo contrario: si no colocas una barrera encima del rizo, los bucles de algodón atraviesan las puntadas y se tragan la tipografía."
+      ]
+    },
+    {
+      "heading": "Cómo preparar el sándwich perfecto para bordar toallas y albornoces",
+      "level": 2,
+      "paragraphs": [
+        "Una toalla no debe quedar nunca demasiado apretada dentro del bastidor hasta deformar el rizo, ni demasiado suelta como para desplazarse bajo el prensatelas. La combinación de estabilizadores inferior y superior hace todo el trabajo de sujeción.",
+        "Aplica esta configuración probada para nombres, monogramas y logotipos sobre rizo de algodón:"
+      ],
+      "bullets": [
+        "Debajo de la toalla: coloca un estabilizador arrancable (tear-away) de gramaje medio-alto o, mejor aún para toallas que se lavan mucho, un recortable fino (no-show mesh / cut-away) fijado con spray temporal.",
+        "Encima de la toalla: coloca una hoja transparente de plástico hidrosoluble (Madeira Avalon Film o Solvy) sobre la zona del bordado antes de cerrar el bastidor o fijada con una costura de hilván previa.",
+        "Aguja y puntada: monta una Schmetz Embroidery 75/11 (o 90/14 si el rizo es muy denso de 600 g/m²), elige tipografías limpias sin remates finos y usa puntada de refuerzo (underlay) tipo doble zig-zag o tatami debajo del satén."
+      ],
+      "callout": {
+        "label": "Truco para toallas de rizo muy alto",
+        "text": "Si el texto sigue hundiéndose ligeramente, añade un marco o fondo de tatami ligero (knockdown stitch) del mismo color que la toalla debajo de las letras: aplasta el rizo de forma permanente y hace que el nombre destaque nítido."
+      }
+    },
+    {
+      "heading": "Ajustes de aguja, hilo y densidad para letras de menos de 6 mm",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cliente pide iniciales en el puño de una camisa o un texto de 4 mm en una etiqueta escolar, reducir el tamaño del diseño en la pantalla de la máquina sin cambiar de hilo ni de aguja es un error seguro. Al encoger un archivo de bordado más de un 15-20 %, la máquina intenta meter el mismo número de puntadas en menos espacio.",
+        "Para bordar microtexto nítido debes cambiar tres variables simultáneamente: pasa a un hilo más fino de 60 Wt (en lugar del 40 Wt habitual), monta una aguja Embroidery más fina (65/9 o 70/10) para que las perforaciones no rompan los puentes de tela entre letras, y ajusta la densidad del satén en tu software (subiendo el espaciado de 0,40 mm a 0,45-0,50 mm) eliminando el exceso de puntadas de refuerzo interior."
+      ]
+    },
+    {
+      "heading": "Tabla técnica: aguja, hilo, densidad y estabilizador según el proyecto",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar los parámetros antes de pulsar el botón de inicio ahorra tiempo de descosido y evita perforar toallas o camisas nuevas.",
+        "Guía rápida de referencia para configurar tu bordadora doméstica:"
+      ],
+      "table": {
+        "caption": "Parámetros recomendados de bordado para letras pequeñas y tejidos con rizo",
+        "headers": [
+          "Proyecto / tamaño",
+          "Aguja recomendada",
+          "Hilo y densidad",
+          "Estabilizador (abajo + arriba)"
+        ],
+        "rows": [
+          [
+            "Letras estándar en toalla (> 12 mm)",
+            "Embroidery 75/11",
+            "40 Wt / densidad 0,38 - 0,40 mm",
+            "Tear-away firme + Avalon Film arriba"
+          ],
+          [
+            "Toalla gruesa / albornoz (600 g/m²)",
+            "Embroidery 90/14 Titanium",
+            "40 Wt / densidad 0,35 - 0,38 mm + underlay",
+            "Cut-away / Tear-away doble + Avalon doble"
+          ],
+          [
+            "Letras medianas en camisa (7 - 10 mm)",
+            "Embroidery 75/11",
+            "40 Wt / densidad 0,42 mm",
+            "Cut-away fino o Tear-away medio"
+          ],
+          [
+            "Microletras (< 5 mm) en camisa o etiqueta",
+            "Embroidery 65/9 o 70/10",
+            "60 Wt / densidad 0,48 - 0,50 mm",
+            "Cut-away no-show mesh + película si hay textura"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Velocidad de la bordadora y retirada limpia del estabilizador soluble",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en microletras como en toallas gruesas, bajar la velocidad de la bordadora a 500 o 600 puntadas por minuto mejora notablemente la definición de los bordes y reduce las roturas de hilo en esquinas cerradas.",
+        "Al terminar el bordado, arranca suavemente el exceso de película Madeira Avalon tirando hacia fuera en paralelo a la tela (nunca hacia arriba para no estirar las puntadas). Los pequeños restos que queden atrapados dentro de las letras 'O' o 'e' desaparecen al pasar un bastoncillo húmedo o una esponja con agua tibia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar film transparente de cocina en lugar de estabilizador hidrosoluble Avalon?",
+      "answer": "No es recomendable para trabajos de calidad. Aunque en una emergencia frena algo el rizo, el film de cocina no se disuelve en agua, deja bordes plásticos imposibles de sacar en letras cerradas y puede derretirse si planchas la toalla."
+    },
+    {
+      "question": "¿Qué tamaño mínimo de letra queda legible con hilo normal 40 Wt y aguja 75/11?",
+      "answer": "Con hilo estándar 40 Wt y aguja 75/11, el límite práctico para que las letras sigan siendo limpias y legibles suele estar entre 6 y 7 milímetros de altura. Por debajo de 5 mm es casi obligatorio pasar a hilo 60 Wt y aguja 65/9 o 70/10."
+    },
+    {
+      "question": "¿Se puede poner un trozo de toalla muy gruesa en el bastidor normal sin forzar el aro?",
+      "answer": "Si el rizo es demasiado grueso y temes romper el tornillo del bastidor o dejar marcas permanentes, puedes usar la técnica de 'flotado': fija solo el estabilizador en el bastidor, rocía adhesivo temporal y pega la toalla encima con una costura de hilván perimetral."
+    },
+    {
+      "question": "¿Por qué se ven puntadas blancas de la canilla por encima al bordar letras en toalla?",
+      "answer": "En toallas gruesas la fricción del rizo frena ligeramente el hilo superior o el hilo de canilla tiene demasiada tensión. Reduce ligeramente la tensión superior en la pantalla (por ejemplo de 4 a 3 o 3,2) para que el hilo de color envuelva limpiamente hacia abajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

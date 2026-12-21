@@ -1,0 +1,166 @@
+{
+  "id": 135,
+  "slug": "como-saber-si-un-hilo-de-coser-esta-viejo-o-podrido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Cómo Saber si un Hilo de Coser Está Viejo o Podrido (Prueba Rápida)",
+  "metaDescription": "Guía práctica sobre como saber si hilo de coser esta viejo pasado: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como saber si hilo de coser esta viejo pasado",
+  "secondaryKeywords": [
+    "como saber si hilo de coser esta viejo pasado guia",
+    "como saber si hilo de coser esta viejo pasado paso a paso",
+    "como saber si hilo de coser esta viejo pasado costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como saber si hilo de coser esta viejo pasado\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Coselotodo Set"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "80/12 estándar",
+    "pointType": "Universal / Poliéster 100%",
+    "fabricMatch": "Comprobación de resistencia en carretes antiguos"
+  },
+  "directAnswer": "Para saber en segundos si un hilo de coser está viejo o podrido, desenrolla unos 30 cm del carrete, enróllalo en tus dedos índices y da un tirón seco pero moderado: un hilo sano de poliéster o algodón en buen estado ofrece resistencia elástica y cuesta romperlo sin hacer fuerza en los dedos, mientras que un hilo pasado se parte al instante con un chasquido seco y casi sin esfuerzo. Si se rompe fácil, no lo uses en la máquina de coser porque partirá cada pocas puntadas.",
+  "recommendedProduct": {
+    "badge": "Renovación de costurero",
+    "title": "Set de Hilos Gütermann Coselotodo 100% Poliéster",
+    "subtitle": "Carretes de poliéster Micro Core Technology de alta tenacidad que no se pudren con la humedad",
+    "features": [
+      "100% poliéster de filamento continuo resistente al paso del tiempo y la humedad",
+      "Sin pelusa ni puntos débiles que atasquen los discos de tensión",
+      "Compatible con cualquier máquina doméstica y aguja 70/10 a 90/14"
+    ],
+    "queryES": "Gutermann Coselotodo pack hilos poliester",
+    "queryUS": "Gutermann Sew All polyester thread set",
+    "ctaLabel": "Ver set Gütermann en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué se pudren y debilitan los hilos antiguos aunque parezcan nuevos",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común heredar costureros antiguos llenos de carretes de madera o plástico con colores preciosos y pensar que sirven igual que el primer día. Sin embargo, el hilo textil —especialmente el de algodón 100%, seda y rayón— se degrada con los años debido a tres enemigos silenciosos: la humedad ambiental, la radiación ultravioleta de la luz solar y los cambios de temperatura.",
+        "Con el tiempo, las fibras naturales de celulosa sufren oxidación y ataque microbiano microscópico que rompe las cadenas moleculares del algodón. A simple vista el carrete parece intacto, pero en realidad ha perdido su elasticidad y su resistencia a la tracción. En una máquina de coser moderna que golpea el hilo cientos de veces por minuto contra el ojo de la aguja, un hilo pasado se deshace al instante."
+      ]
+    },
+    {
+      "heading": "La prueba del tirón de 5 segundos y otras tres señales de alerta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enhebrar cualquier carrete que lleve más de cinco años guardado (o que hayas comprado de segunda mano en mercadillos), aplica este protocolo rápido de inspección:"
+      ],
+      "bullets": [
+        "Prueba del tirón: saca 30 cm de hilo (descarta los primeros 50 cm exteriores que estuvieron expuestos a la luz), sujeta ambos extremos y da un tirón firme y seco. Si rompe sin apenas oponerse o sin dejarte marca en los dedos, está podrido.",
+        "Inspección visual a contraluz: observa si el hilo tiene zonas más peludas, motas de polvo grisáceo o tramos más finos e irregulares.",
+        "Color desvaído en la cara exterior: si la capa externa del carrete está más pálida que la capa interior al levantar unas vueltas, ha sufrido daño solar.",
+        "Olor a humedad o moho: los carretes de madera guardados en trasteros húmedos absorben humedad y debilitan el algodón desde el núcleo."
+      ],
+      "callout": {
+        "label": "No confundas hilo de hilvanar con hilo de coser",
+        "text": "Muchos carretes antiguos en cajas familiares son de hilo de hilvanar (algodón flojo sin apenas torsión pensado precisamente para romperse fácil con la mano al quitar el hilván). Si se rompe sin esfuerzo, quizá sea hilo de hilván y no un hilo defectuoso."
+      }
+    },
+    {
+      "heading": "Diferencias de envejecimiento según el material del hilo",
+      "level": 2,
+      "paragraphs": [
+        "No todos los hilos envejecen al mismo ritmo. Mientras un carrete de algodón de los años ochenta suele estar quebradizo, un hilo sintético moderno bien guardado en un cajón cerrado puede durar décadas en buen estado. Esta tabla compara la vida útil real de cada composición:"
+      ],
+      "table": {
+        "caption": "Resistencia al paso del tiempo según material del hilo de coser",
+        "headers": [
+          "Material del hilo",
+          "Vida útil estimada (bien guardado)",
+          "Sensibilidad a humedad y sol",
+          "Comportamiento en máquina si envejece"
+        ],
+        "rows": [
+          [
+            "Algodón 100%",
+            "5 a 10 años",
+            "Muy alta (se pudre y debilita)",
+            "Se parte constantemente en la aguja y deja pelusa"
+          ],
+          [
+            "Poliéster 100% (ej. Gütermann)",
+            "15 a 30+ años",
+            "Baja (resiste bien la humedad)",
+            "Si estuvo al sol directo se vuelve rígido y quebradizo"
+          ],
+          [
+            "Seda natural",
+            "8 a 15 años",
+            "Alta (sensible a luz y calor)",
+            "Pierde brillo y se deshilacha en los tensores"
+          ],
+          [
+            "Rayón / Viscosa (bordado)",
+            "5 a 12 años",
+            "Alta (debilidad ante humedad)",
+            "Roturas continuas al bordar rellenos densos"
+          ],
+          [
+            "Nailon transparente / Elástico",
+            "3 a 7 años",
+            "Media-alta (se cristaliza o pasa)",
+            "El hilo elástico pierde goma; el nailon se vuelve duro"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué problemas causa un hilo pasado si insistes en coser con él",
+      "level": 2,
+      "paragraphs": [
+        "El primer síntoma al coser con hilo envejecido es la rotura repetida del hilo superior justo al acelerar o al pasar por una costura doble. Pero el problema va más allá de la molestia de volver a enhebrar: si terminas una prenda con hilo debilitado, las costuras se abrirán en la lavadora o al primer estirón al sentarte.",
+        "Además, los hilos viejos de algodón sueltan una gran cantidad de polvillo y fibra corta dentro de los platillos de tensión superior y alrededor del garfio inferior, lo que altera la tensión de la canilla y obliga a limpiar la máquina con mucha más frecuencia."
+      ]
+    },
+    {
+      "heading": "Cómo conservar tus carretes nuevos y qué hacer con los viejos",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes carretes antiguos que no superan la prueba del tirón, no hace falta tirarlos todos si los colores te gustan: puedes aprovecharlos para hilvanar a mano (donde interesa que el hilo parta fácil al retirarlo), para marcar líneas de flojos en sastrería o para manualidades de papel y decoración sin tensión.",
+        "Para tus carretes buenos de poliéster, guárdalos siempre dentro de cajas opacas con tapa o cajones cerrados lejos de ventanas soleadas y radiadores. Los expositores abiertos de pared quedan muy bonitos en el taller, pero exponen los hilos al polvo y a la luz ultravioleta todos los días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si el hilo solo está pasado en la capa exterior del carrete, puedo usar el interior?",
+      "answer": "A veces sí. Si el carrete estuvo expuesto al sol en una estantería, retira las primeras dos o tres vueltas exteriores decoloradas y repite la prueba del tirón con el hilo interno. Si el interior resiste con firmeza, puedes usarlo para proyectos sin exigencia extrema."
+    },
+    {
+      "question": "¿El hilo de poliéster también caduca con los años?",
+      "answer": "Dura mucho más que el algodón porque no se pudre por humedad, pero la luz solar directa y el calor extremo degradan los polímeros plásticos con los años, volviéndolo quebradizo. Guardado a oscuras en un cajón puede durar más de 20 años."
+    },
+    {
+      "question": "¿Puedo usar hilo viejo de algodón solo en la canilla inferior?",
+      "answer": "No es recomendable. La costura depende por igual del hilo superior y del inferior; si el hilo de la canilla está podrido, se partirá al lavar o usar la prenda dejando la costura abierta."
+    },
+    {
+      "question": "¿Por qué los carretes de madera antiguos suelen estar pasados?",
+      "answer": "Los carretes de madera dejaron de fabricarse de forma masiva hace décadas, por lo que casi todos contienen algodón hilado de hace 30, 40 o 50 años. Tras tanto tiempo, las fibras naturales de celulosa han perdido gran parte de su resistencia original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+    "tabla-maestra-compatibilidad-hilo-aguja-y-tela"
+  ]
+}

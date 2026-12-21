@@ -1,0 +1,161 @@
+{
+  "id": 249,
+  "slug": "cada-cuanto-cambiar-cuchilla-cuter-rotativo-tungsteno-titanio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Cada Cuánto Cambiar la Cuchilla del Cúter: Tungsteno vs Titanio",
+  "metaDescription": "Guía práctica sobre cuando cambiar cuchilla cuter rotativo: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "cuando cambiar cuchilla cuter rotativo",
+  "secondaryKeywords": [
+    "cuando cambiar cuchilla cuter rotativo guia",
+    "cuando cambiar cuchilla cuter rotativo paso a paso",
+    "cuando cambiar cuchilla cuter rotativo costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"cuando cambiar cuchilla cuter rotativo\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Olfa Cuchillas RB45-10"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Cuchillas rotativas 28 / 45 / 60 mm",
+    "needleSize": "RB45 (estándar 45 mm)",
+    "pointType": "Acero tungsteno (Olfa) vs recubrimiento titanio",
+    "fabricMatch": "Patchwork, algodón, licra, guata y lonas"
+  },
+  "directAnswer": "Debes cambiar la cuchilla del cúter rotativo en cuanto notes que deja pequeños hilos sin cortar cada pocos centímetros o que necesitas hacer fuerza excesiva hacia abajo (habitualmente tras 15 a 30 horas de corte en algodón, o mucho antes si cortas papel o guata sintética). Las cuchillas de acero tungsteno (como Olfa RB45) cortan muy limpio desde el primer día; las de recubrimiento de titanio duran algo más en tejidos abrasivos.",
+  "recommendedProduct": {
+    "badge": "Recambio de taller",
+    "title": "Olfa Cuchillas de Recambio RB45-10 (45 mm)",
+    "subtitle": "Estuche de 10 cuchillas circulares de acero tungsteno japonés compatibles con la mayoría de cúteres de 45 mm",
+    "features": [
+      "Filo de acero herramienta tungsteno afilado por ambas caras",
+      "Compatible con cúteres Olfa, Fiskars, Clover y Prym de 45 mm",
+      "Caja dispensadora rígida para almacenar cuchillas nuevas y usadas con seguridad"
+    ],
+    "queryES": "Olfa RB45 10 cuchillas cuter rotativo 45mm",
+    "queryUS": "Olfa RB45 10 rotary cutter blades 45mm",
+    "ctaLabel": "Ver recambio Olfa RB45-10 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cuatro señales inequívocas de que la cuchilla pide cambio",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de personas alarga la vida de una cuchilla rotativa mucho más allá de su punto óptimo, y eso acaba dañando tanto la muñeca como la base de corte autorreparable. Cuando la cuchilla pierde filo, aprietas más fuerte contra la regla acrílica, el cúter puede resbalar fuera de la línea y la base de corte sufre surcos profundos que ya no se cierran.",
+        "Sustituye el disco inmediatamente en cuanto detectes cualquiera de estos cuatro síntomas:"
+      ],
+      "bullets": [
+        "Saltos milimétricos: al levantar la tela tras cortar, quedan pequeños puentes de dos o tres hilos unidos cada pocos centímetros (señal de micro-mella en un punto del disco).",
+        "Exceso de presión: necesitas apoyar el peso del hombro para cortar dos capas simples de algodón.",
+        "Arrastre en telas finas: en lugar de seccionar la gasa o el punto, la cuchilla empuja la tela formando pequeñas arrugas delante del disco.",
+        "Ruido áspero o vibración al rodar por la base de corte."
+      ]
+    },
+    {
+      "heading": "Acero tungsteno frente a recubrimiento de titanio: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar recambios de 45 mm verás principalmente dos familias: las cuchillas estándar de acero al carbono/tungsteno (como las clásicas Olfa RB45 grises) y las cuchillas doradas con recubrimiento de nitruro de titanio (como Olfa Endurance o Fiskars Titanium).",
+        "El acero tungsteno sin recubrir ofrece un filo inicial extraordinariamente fino y suave, ideal para cortes quirúrgicos en seda, algodón de patchwork y licra. Las cuchillas con baño de titanio parten de un acero similar recubierto con una capa superficial ultradura que resiste mejor la abrasión de telas sintéticas, polar, fieltro o lona, alargando la vida útil entre un 30% y un 50%, aunque su coste por unidad también es superior."
+      ],
+      "callout": {
+        "label": "El enemigo mortal de la cuchilla: papel y alfileres",
+        "text": "Un solo choque accidental contra un alfiler metálico o el borde de una regla de metal hace una mella microscópica en el disco: desde ese instante dejará un salto sin cortar en cada vuelta completa de 14 cm. Y nunca cortes patrones de papel con tu cuchilla de tela."
+      }
+    },
+    {
+      "heading": "Tabla de vida útil estimada y material recomendado según uso",
+      "level": 2,
+      "paragraphs": [
+        "No existe un número fijo de días para cambiar el disco, porque cortar fieltro sintético desgasta el filo cinco veces más rápido que cortar popelín de algodón. Esta tabla orientativa te ayuda a planificar tus recambios:"
+      ],
+      "table": {
+        "caption": "Duración media de una cuchilla rotativa de 45 mm según el material cortado",
+        "headers": [
+          "Material cortado",
+          "Desgaste del filo",
+          "Vida útil estimada",
+          "Cuchilla recomendada"
+        ],
+        "rows": [
+          [
+            "Algodón patchwork / Popelín",
+            "Bajo",
+            "20 - 30 horas de corte (2-3 mantas)",
+            "Tungsteno estándar (Olfa RB45)"
+          ],
+          [
+            "Licra, punto, seda, viscosa",
+            "Medio-bajo (exige filo perfecto)",
+            "15 - 20 horas de corte limpio",
+            "Tungsteno nuevo sin mellas"
+          ],
+          [
+            "Fieltro sintético, guata, polar",
+            "Alto (fibras muy abrasivas)",
+            "6 - 10 horas de corte",
+            "Recubrimiento Titanio / Endurance"
+          ],
+          [
+            "Vaquero (denim), lona, polipiel",
+            "Muy alto",
+            "5 - 8 horas (o 2-3 bolsos)",
+            "Titanio o disco 60 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo prolongar la duración de tus cuchillas y usarlas con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Dos hábitos sencillos duplican la vida útil de cada paquete de diez cuchillas. El primero es usar siempre una base de corte autorreparable limpia (nunca cortes sobre madera, cristal, cartón o mesas de formica). Conviene limpiar el polvo de pelusa incrustado en la base de corte de vez en cuando con un cepillo suave o goma de borrar escolar para que las fibras no desafilen el disco.",
+        "El segundo hábito es guardar las cuchillas retiradas en el compartimento de 'usadas' del estuche en lugar de tirarlas directamente a la basura: una cuchilla que ya no corta bien la seda sigue siendo perfecta durante meses para recortar patrones de papel kraft o cartulina sin estropear las cuchillas nuevas."
+      ]
+    },
+    {
+      "heading": "Paso a paso para cambiar la cuchilla sin perder arandelas ni cortarte",
+      "level": 2,
+      "paragraphs": [
+        "Cada modelo de cúter (Olfa RTY-2/DX, Fiskars o Prym) lleva un orden exacto de tuerca y arandela curva de presión. Si montas la arandela al revés, el disco bailará o quedará bloqueado.",
+        "Antes de desenroscar la tuerca trasera sobre una superficie despejada, coloca la cuchilla vieja sobre la mesa siguiendo el orden de las piezas conforme las sacas: tornillo, disco viejo, arandela cónica y tuerca. Limpia cualquier pelusa enrollada alrededor del eje metálico con un bastoncillo, coloca la cuchilla nueva (teniendo cuidado si vienen aceitadas de fábrica para que no se peguen dos discos juntos) y aprieta la tuerca lo justo para que el disco gire suave sin holgura lateral."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los afiladores de cuchillas rotativas que venden en Amazon?",
+      "answer": "Pueden alargar un poco la vida de una cuchilla ligeramente gastada para cortar telas normales o fieltro, pero nunca recuperan el filo limpio de fábrica para cortar seda o gasa, ni eliminan una mella provocada por un alfiler."
+    },
+    {
+      "question": "¿Las cuchillas Olfa de 45 mm sirven para un cúter Fiskars o Clover?",
+      "answer": "En la inmensa mayoría de cúteres estándar de 45 mm sí son compatibles, ya que el diámetro del orificio central es universal. Solo en algunos modelos especiales de cambio rápido sin tuerca de Fiskars conviene verificar la muesca central."
+    },
+    {
+      "question": "¿Por qué vienen dos cuchillas pegadas en el paquete nuevo?",
+      "answer": "Los fabricantes recubren las cuchillas con una película fina de aceite protector contra la oxidación, lo que hace que a veces se adhieran dos discos juntos. Sepáralas con cuidado antes de montar el disco para no poner dos a la vez."
+    },
+    {
+      "question": "¿Es mejor una cuchilla de 45 mm o de 60 mm para telas gruesas?",
+      "answer": "La de 45 mm es la más polivalente para curvas y rectas. Si cortas habitualmente varias capas de guata gruesa, lana de abrigo o polar, una de 60 mm rueda con más facilidad por encima del grosor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}

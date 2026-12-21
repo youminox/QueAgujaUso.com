@@ -1,0 +1,179 @@
+{
+  "id": 57,
+  "slug": "tabla-temperaturas-planchado-lana-seda-lino-viscosa-poliester",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "planchado-merceria-y-taller",
+  "title": "Tabla de Temperaturas de Planchado por Fibra y Uso de Paño Húmedo",
+  "metaDescription": "Guía práctica sobre temperatura plancha segun tela tabla costura: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "temperatura plancha segun tela tabla costura",
+  "secondaryKeywords": [
+    "temperatura plancha segun tela tabla costura guia",
+    "temperatura plancha segun tela tabla costura paso a paso",
+    "temperatura plancha segun tela tabla costura costura",
+    "planchado merceria y taller consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"temperatura plancha segun tela tabla costura\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Oliso TG1600 ProPlus"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Escala de 1 a 3 Puntos",
+    "needleSize": "110 °C a 220 °C",
+    "pointType": "Seco, vapor o paño húmedo",
+    "fabricMatch": "Lana, seda, lino, viscosa, algodón y poliéster"
+  },
+  "directAnswer": "Cada fibra textil reacciona de forma distinta al calor y a la humedad: el poliéster y la seda se derriten o amarillean por encima de 150 °C, la viscosa se encoge si se plancha mojada y el lino necesita hasta 210 °C con vapor intenso para perder las arrugas. La regla más segura en costura es empezar siempre por el punto más bajo, planchar por el revés y usar un paño protector (de algodón o organza) en lana, seda y tejidos sintéticos oscuros.",
+  "recommendedProduct": {
+    "badge": "Plancha de precisión para taller",
+    "title": "Oliso TG1600 ProPlus SmartIron",
+    "subtitle": "Plancha con patas automáticas iTouch, suela cerámica antiadherente y control preciso por fibra",
+    "features": [
+      "Sistema automático que eleva la suela al soltar el mango, evitando quemaduras en la tabla",
+      "Suela cerámica suave que desliza sin enganchar telas delicadas ni entretelas",
+      "Control exacto de temperatura y vapor horizontal para algodón, lana, seda y sintéticos"
+    ],
+    "queryES": "Oliso TG1600 plancha costura",
+    "queryUS": "Oliso TG1600 ProPlus smart iron",
+    "ctaLabel": "Ver plancha Oliso en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué significan los puntos del selector y los grados reales de tu plancha",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las planchas domésticas y de taller utilizan una escala universal de uno a tres puntos en la ruleta de temperatura. Aunque muchos aficionados miran solo el nombre de la tela escrito en el dial, en confección trabajamos a menudo con tejidos por metros que no traen etiqueta de lavado y con mezclas de fibras.",
+        "Un punto equivale aproximadamente a 110 °C (fibras sintéticas delicadas como nailon, acrílico y acetato), dos puntos oscilan entre 140 °C y 155 °C (lana, seda y poliéster resistente), y tres puntos alcanzan entre 180 °C y 220 °C (algodón grueso y lino). Recuerda que al bajar la ruleta de 3 puntos a 1 punto la suela tarda entre 3 y 5 minutos en enfriarse realmente: haz siempre una prueba en un retal antes de tocar seda o poliéster."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de temperaturas, vapor y paño por tipo de fibra",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla de referencia rápida cada vez que prepares una tela antes de cortar o cuando vayas a asentar costuras durante el montaje de una prenda:"
+      ],
+      "table": {
+        "caption": "Temperaturas recomendadas de planchado, uso de vapor y paño protector según fibra",
+        "headers": [
+          "Fibra / Tejido",
+          "Selector / Temperatura",
+          "Uso de vapor",
+          "Paño protector",
+          "Precaución principal"
+        ],
+        "rows": [
+          [
+            "Lino y cáñamo",
+            "3 puntos (200 - 220 °C)",
+            "Sí, abundante o tela húmeda",
+            "Opcional en tonos oscuros",
+            "Planchar ligeramente húmedo para quitar arrugas"
+          ],
+          [
+            "Algodón y vaquero",
+            "3 puntos (180 - 205 °C)",
+            "Sí, medio a alto",
+            "No necesario (salvo oscuros)",
+            "No dejar fija la suela más de 5 segundos"
+          ],
+          [
+            "Lana y paño de abrigo",
+            "2 puntos (140 - 155 °C)",
+            "Sí, con moderación",
+            "Obligatorio (paño húmedo)",
+            "Nunca arrastrar ni apoyar en seco o saca brillos"
+          ],
+          [
+            "Seda natural",
+            "1,5 - 2 puntos (130 - 150 °C)",
+            "En seco (evitar gotas)",
+            "Obligatorio (organza o muselina)",
+            "Las gotas de agua dejan cercos permanentes"
+          ],
+          [
+            "Viscosa / Rayón",
+            "1,5 - 2 puntos (135 - 150 °C)",
+            "Muy poco o en seco",
+            "Recomendable por el revés",
+            "Se debilita y deforma si la planchas mojada"
+          ],
+          [
+            "Poliéster y poliamida",
+            "1 - 1,5 puntos (110 - 135 °C)",
+            "Suave o en seco",
+            "Sí, evita fundir fibras",
+            "Por encima de 160 °C se encoge y cristaliza"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco del paño húmedo (press cloth) en lana, seda y tejidos oscuros",
+      "level": 2,
+      "paragraphs": [
+        "El paño de planchar es una herramienta básica de sastrería que actúa como barrera térmica y protectora entre la suela metálica y la prenda. Cuando apoyas una plancha directamente sobre lana virgen, sarga azul marino o crepé de poliéster, el contacto directo aplasta las escamas de la fibra y genera un brillo plástico imposible de eliminar.",
+        "Para tejidos de lana gruesa o chaquetas, humedece ligeramente un trapo de algodón blanco limpio (sin suavizante ni estampados que puedan desteñir), escúrrelo bien y colócalo sobre la costura; al presionar con la plancha a dos puntos, el propio paño genera un vapor uniforme y suave que moldea la lana sin quemarla. Para seda o gasas transparentes, utiliza un retal seco de organza de seda o muselina fina que te permita ver la costura a través del paño."
+      ],
+      "callout": {
+        "label": "Regla para mezclas de fibras",
+        "text": "Si estás cosiendo una tela mezclada —por ejemplo, 70% algodón y 30% poliéster, o lino con elastano—, ajusta siempre la plancha a la temperatura de la fibra más delicada del porcentaje, no a la más resistente."
+      }
+    },
+    {
+      "heading": "Cuidados especiales para viscosa, seda y tejidos con elastano",
+      "level": 2,
+      "paragraphs": [
+        "La viscosa (y sus primas el tencel, modal y rayón) es una fibra celulósica regenerada muy fresca y con gran caída, pero traicionera bajo la plancha. En mojado pierde gran parte de su resistencia mecánica: si aplicas demasiado vapor o la planchas recién salida de la lavadora arrastrando la suela, la prenda puede estirarse o encoger de forma desigual.",
+        "Con la seda natural ocurre algo similar respecto al agua: los chorros de vapor con cal o las gotas del pulverizador dejan manchas en forma de cerco sobre sedas lisas y satenes. Trabaja siempre por el revés, a temperatura media-baja y en seco, dejando que el calor suave relaje el tejido sobre un paño protector."
+      ],
+      "bullets": [
+        "Lycra y tejidos con elastano (licra): nunca superes 1 punto (110 °C) o el hilo elástico interno perderá su capacidad de recuperación.",
+        "Terciopelo y pana: jamás presiones en plano sobre una tabla dura porque aplastarás el pelo; plánchalos por el revés sobre una toalla gruesa o cepillo de terciopelo con vapor suave sin apoyar todo el peso.",
+        "Polipiel (cuerina): no apliques calor directo por la cara plástica bajo ningún concepto; presiona únicamente por el revés textil a temperatura mínima con papel de horno o paño."
+      ]
+    },
+    {
+      "heading": "Cómo limpiar la suela si se ha pegado fibra sintética o adhesivo",
+      "level": 2,
+      "paragraphs": [
+        "Si por descuido tocas un borde de poliéster o entretela termoadhesiva con la plancha a tres puntos, retira la plancha de inmediato y no sigas cosiendo hasta limpiar la suela: cualquier resto fundido manchará la siguiente pieza de tela clara.",
+        "Con la plancha desenchufada pero todavía tibia (no ardiendo), pasa una barra limpiadora de planchas específica o un paño de algodón doblado con un poco de sal fina o bicarbonato sobre papel estraza. Evita estropajos metálicos o cuchillas que rayen el revestimiento cerámico o inoxidable de la suela."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo usar vapor en telas de seda natural?",
+      "answer": "Muchas sedas (como el shantung, el tafetán o el satén de seda) reaccionan a las gotas de agua formando cercos o manchas oscuras permanentes al secarse. Es mucho más seguro presionar por el revés en seco a temperatura media-baja (1,5 puntos) con un paño protector."
+    },
+    {
+      "question": "¿Qué temperatura uso para pre-encoger algodón y lino antes de cortar?",
+      "answer": "Tras lavar y secar la tela antes de cortar el patrón, plánchala a 3 puntos (190-210 °C) con vapor abundante mientras aún conserve un punto de humedad residual. Así el tejido queda completamente liso y al hilo antes de apoyar los patrones."
+    },
+    {
+      "question": "¿Puedo usar papel de horno como paño protector al planchar?",
+      "answer": "Sí, el papel vegetal de horno (sin cera) sirve muy bien para proteger la suela cuando fusionas entretela o prensas polipiel por el revés, aunque no deja pasar el vapor hacia la tela. Para lana que necesita humedad, es mejor un paño de algodón."
+    },
+    {
+      "question": "¿Cómo quito los brillos si ya he planchado una lana o poliéster demasiado caliente?",
+      "answer": "Si la fibra sintética se ha derretido, el daño es permanente. En lana o mezclas naturales, puedes intentar recuperar el pelo aplicando vapor suave a través de un paño húmedo con unas gotas de vinagre blanco y cepillando suavemente con un cepillo de ropa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-planchas-de-vapor-para-costura-y-patchwork",
+    "clover-wonder-clips-pinzas-costura-analisis-opiniones",
+    "diferencia-planchar-en-casa-vs-planchado-de-costura-presionar",
+    "como-usar-almohadilla-sastre-tailors-ham-y-clapper-madera"
+  ]
+}

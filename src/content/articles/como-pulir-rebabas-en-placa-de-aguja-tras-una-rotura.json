@@ -1,0 +1,166 @@
+{
+  "id": 287,
+  "slug": "como-pulir-rebabas-en-placa-de-aguja-tras-una-rotura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Cómo Revisar y Pulir Rebabas en la Placa tras Romper una Aguja",
+  "metaDescription": "Guía práctica sobre rebabas placa de aguja maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "rebabas placa de aguja maquina de coser",
+  "secondaryKeywords": [
+    "rebabas placa de aguja maquina de coser guia",
+    "rebabas placa de aguja maquina de coser paso a paso",
+    "rebabas placa de aguja maquina de coser costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"rebabas placa de aguja maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1230,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Mantenimiento Mecánico de Placa y Garfio",
+    "needleSize": "Lija al agua grano 600 - 1500 · Cordón abrasivo",
+    "pointType": "Pulido de espejo sin alterar geometría",
+    "fabricMatch": "Prevención de roturas de hilo, enganches en seda y nidos de hilo"
+  },
+  "directAnswer": "Tras partirse una aguja contra la placa de la máquina, el impacto suele levantar una microrebaba metálica afilada en el borde de la ranura que corta el hilo y engancha las telas finas. Para eliminarla, desmonta la placa, localiza el punto áspero pasando una media de nailon o la uña, pule suavemente con papel de lija al agua muy fino (grano 600 seguido de 1200-1500) o cordón abrasivo de joyería y limpia todo el polvo metálico antes de montar una aguja nueva.",
+  "recommendedProduct": {
+    "badge": "Repuesto obligatorio tras cualquier rotura",
+    "title": "Schmetz Universal 130/705 H Surtido",
+    "subtitle": "Pack de agujas alemanas de precisión para sustituir de inmediato cualquier aguja doblada o despuntada tras un choque",
+    "features": [
+      "Incluye calibres 70/10, 80/12 y 90/14 para no forzar agujas finas sobre telas gruesas",
+      "Fuste rígido y código de doble color que evita confusiones al cambiar de proyecto",
+      "Ojo pulido que desliza sin fricción tras haber restaurado la placa de aguja"
+    ],
+    "queryES": "Schmetz Universal 130 705 H",
+    "queryUS": "Schmetz Universal sewing needles 130/705 H",
+    "ctaLabel": "Ver pack Schmetz Universal en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué una aguja rota deja la máquina fallando aunque pongas una nueva",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tiras de la tela mientras coses o la aguja golpea un alfiler o una cremallera metálica, el acero templado se flexiona y choca contra el borde de la placa de aguja o contra la carcasa del portacanillas antes de partirse. Aunque tú retires los trozos de aguja rota y montes una aguja nueva, el impacto casi siempre deja una muesca o rebaba microscópica en el metal.",
+        "Esa rebaba actúa como una cuchilla diminuta: cada vez que el hilo superior baja para formar la lazada o roza el borde del orificio, las fibras se deshilachan y el hilo se rompe de repente sin que hayas tocado la tensión. Además, en tejidos delicados como seda, gasa o punto fino, la rebaba tira de los hilos de la trama creando carreras."
+      ]
+    },
+    {
+      "heading": "Cómo detectar rebabas en segundos con el truco de la media de nailon",
+      "level": 2,
+      "paragraphs": [
+        "Muchos picotazos de aguja son tan pequeños que no se ven a simple vista, pero basta pasar la yema del dedo o una media vieja de nailon (o un bastoncillo de algodón) por todo el perímetro de la ranura de la placa para detectarlos al instante. Donde la fibra de la media se enganche o quede un hilito atrapado, hay una rebaba.",
+        "No te limites a revisar la cara superior de la placa: desmonta los dos tornillos de la placa de aguja, dale la vuelta y revisa también la cara inferior, así como el borde superior del cesto portacanillas (si es de plástico) y la pista metálica del garfio rotativo."
+      ],
+      "bullets": [
+        "Desenchufa siempre la máquina de la corriente antes de desmontar la placa de aguja.",
+        "Recoge y junta todas las piezas de la aguja rota sobre un papel blanco para asegurarte de que no ha caído ningún fragmento dentro de los dientes o el cangrejo.",
+        "Revisa también la base metálica del prensatelas por si la aguja golpeó al doblarse."
+      ]
+    },
+    {
+      "heading": "Paso a paso para pulir la placa de aguja sin dañar el cromado",
+      "level": 2,
+      "paragraphs": [
+        "El objetivo del pulido no es rebajar la placa ni agrandar el agujero, sino suavizar exclusivamente la arista levantada hasta devolverle el tacto de espejo. Enrolla una tira estrecha de lija al agua de grano 600 u 800 alrededor de un palillo redondo o pásala doblada por dentro de la ranura con movimientos suaves en un solo sentido.",
+        "Una vez que el borde deje de raspar al tacto, repite el proceso con lija al agua de grano 1200 o 1500 (o con una lima de uñas pulidora de cuatro caras, usando únicamente las caras finas de brillo) para dejar el acero completamente liso. Si tienes cordón abrasivo de joyería (tipo Mitchell's Abrasive Cord), resulta comodísimo para pulir orificios estrechos de placas de puntada recta."
+      ],
+      "callout": {
+        "label": "Limpieza obligatoria del polvo metálico",
+        "text": "Después de lijar, lava la placa con un paño humedecido en alcohol isopropílico o agua jabonosa y sécala por completo antes de volver a atornillarla. Jamás dejes polvillo abrasivo de la lija caer dentro del garfio o los engranajes de la máquina."
+      }
+    },
+    {
+      "heading": "Diagnóstico según la pieza golpeada y herramienta adecuada",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de dónde impactó la aguja, el método de reparación cambia. Consulta esta tabla antes de empezar a lijar:"
+      ],
+      "table": {
+        "caption": "Guía de pulido y reparación tras rotura de aguja por componente",
+        "headers": [
+          "Pieza afectada",
+          "Síntoma típico al coser",
+          "Cómo pulir / reparar",
+          "¿Cuándo sustituir la pieza?"
+        ],
+        "rows": [
+          [
+            "Placa de aguja metálica (borde superior)",
+            "Engancha telas finas y deshilacha el hilo",
+            "Lija al agua grano 600 -> 1500",
+            "Si tiene un cráter profundo o está doblada"
+          ],
+          [
+            "Ranura interna de la placa",
+            "El hilo superior se corta cada pocas puntadas",
+            "Cordón abrasivo o tira de lija 800-1200",
+            "Si el orificio se ha deformado hacia los lados"
+          ],
+          [
+            "Canillero plástico (Drop-in)",
+            "Bucleado inferior y rotura del hilo de canilla",
+            "Lija 1000-1500 muy suave en la muesca",
+            "Si el corte afecta al muelle de tensión o guía"
+          ],
+          [
+            "Garfio / Lanzadera metálica",
+            "Salta puntadas y parte el hilo abajo",
+            "Lija 1500-2000 (nunca tocar la punta del garfio)",
+            "Si la punta del garfio está despuntada o mellada"
+          ],
+          [
+            "Prensatelas metálico",
+            "La tela se frena o deja marcas",
+            "Lija 800-1200 en la suela del patín",
+            "Si la barra o la ranura quedaron torcidas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo evitar que vuelvan a romperse agujas contra la placa",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las roturas de aguja que dañan la placa tienen una causa prevenible. La más común es tirar de la tela hacia atrás o hacia los lados mientras la máquina está cosiendo: los dientes de arrastre deben mover el tejido solos; si tiras con fuerza, doblas la aguja en plena bajada y la estrellas contra el borde de la ranura.",
+        "También es vital adaptar el calibre de la aguja al grosor real del proyecto (subir a 90/14 o 100/16 en vaqueros y lonas), retirar los alfileres antes de que lleguen al prensatelas y comprobar en el volante manual que la aguja no golpea la placa si acabas de cambiar de puntada recta a zigzag o aguja gemela."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una lima metálica de uñas normal para quitar una rebaba de la placa?",
+      "answer": "Evita las limas metálicas gruesas o de cartón de grano áspero (100-180), porque rayan profundamente el cromado de la placa y crean nuevas aristas donde se enganchará el hilo. Utiliza únicamente lija al agua fina (grano 600 a 1500) o el lado pulidor suave de una lima de uñas de 4 pasos."
+    },
+    {
+      "question": "¿Qué hago si la rebaba está en el canillero de plástico negro de mi máquina?",
+      "answer": "Puedes suavizar un pequeño picotazo superficial en el borde plástico con lija grano 1200-1500, pero si la aguja perforó el canillero o dañó la guía metálica donde pasa el hilo, lo más seguro y económico es comprar un portacanillas de repuesto original."
+    },
+    {
+      "question": "¿Cuánto cuesta una placa de aguja nueva si no consigo pulirla bien?",
+      "answer": "Una placa de aguja estándar de repuesto para máquinas domésticas (Singer, Brother, Janome o Alfa) suele costar entre 12 € y 28 €, dependiendo del modelo. Si la mella es muy profunda, cambiarla te ahorrará muchos disgustos."
+    },
+    {
+      "question": "¿Es normal que se rompa la aguja al coser sobre un cruce grueso de vaquero?",
+      "answer": "Ocurre con frecuencia si usas una aguja fina (70/10 u 80/12) y el prensatelas queda inclinado hacia atrás al subir el escalón. Usa una aguja Jeans 90/14 o 100/16, coloca un nivelador de altura detrás del prensatelas y pasa el cruce girando el volante a mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

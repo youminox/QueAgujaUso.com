@@ -1,0 +1,165 @@
+{
+  "id": 113,
+  "slug": "diferencia-cangrejo-oscilante-vertical-vs-rotativo-horizontal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Canillero Vertical Oscilante vs Horizontal Rotativo: Ventajas",
+  "metaDescription": "Guía práctica sobre cangrejo oscilante vertical vs rotativo horizontal: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "cangrejo oscilante vertical vs rotativo horizontal",
+  "secondaryKeywords": [
+    "cangrejo oscilante vertical vs rotativo horizontal guia",
+    "cangrejo oscilante vertical vs rotativo horizontal paso a paso",
+    "cangrejo oscilante vertical vs rotativo horizontal costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"cangrejo oscilante vertical vs rotativo horizontal\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Heavy Duty 4423",
+    "Alfa Style 40"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "70/10 a 100/16",
+    "pointType": "Universal / Jeans / Stretch",
+    "fabricMatch": "Comparativa mecánica de lanzadera y portacanillas"
+  },
+  "directAnswer": "El canillero horizontal rotativo (carga superior con tapa transparente) es más silencioso, permite ver cuánto hilo queda en la canilla, admite puntadas más anchas (hasta 7 mm) y rara vez se atasca; es el estándar en Brother, Singer Heavy Duty y gama media. El cangrejo vertical oscilante (portacanillas metálico frontal) es ligeramente más ruidoso y lento, pero destaca por su fácil ajuste manual de tensión inferior y durabilidad metálica.",
+  "recommendedProduct": {
+    "badge": "Ejemplo rotativo resistente",
+    "title": "Singer Heavy Duty 4423 (Garfio Horizontal)",
+    "subtitle": "Máquina mecánica rápida con lanzadera horizontal rotativa de carga superior y chasis metálico",
+    "features": [
+      "Carga superior de canilla con tapa transparente para controlar el hilo restante",
+      "Funcionamiento fluido de hasta 1.100 puntadas por minuto sin atascos",
+      "Estructura interna metálica apta para mezclilla, lona y arreglos diarios"
+    ],
+    "queryES": "Singer Heavy Duty 4423 maquina de coser",
+    "queryUS": "Singer Heavy Duty 4423 sewing machine",
+    "ctaLabel": "Ver Singer Heavy Duty 4423 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo funciona cada sistema de garfio debajo de la placa de aguja",
+      "level": 2,
+      "paragraphs": [
+        "Para formar una puntada de pespunte, la aguja baja atravesando la tela con el hilo superior y forma un pequeño bucle detrás del ojo. Ese bucle debe ser capturado por una pieza móvil llamada garfio, cangrejo o lanzadera, que lo hace dar la vuelta completa alrededor de la canilla inferior.",
+        "En el sistema vertical oscilante (clásico de Singer Promise, Alfa Next o máquinas tradicionales), el portacanillas metálico va colocado en posición vertical detrás de una compuerta frontal; el garfio realiza un movimiento de ida y vuelta en semicírculo (oscila) para enlazar el hilo. En el sistema horizontal rotativo (Brother, Janome, Singer Heavy Duty), la canilla descansa plana bajo una ventanilla transparente y el garfio gira continuamente 360 grados en un solo sentido."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa: canillero vertical oscilante vs horizontal rotativo",
+      "level": 2,
+      "paragraphs": [
+        "Ambos sistemas cosen perfectamente cuando están bien enhebrados, pero cambian bastante la experiencia diaria de uso, el mantenimiento y el ancho máximo de zigzag. Esta tabla resume sus diferencias reales:"
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre cangrejo vertical oscilante y horizontal rotativo",
+        "headers": [
+          "Característica",
+          "Vertical Oscilante (Metálico)",
+          "Horizontal Rotativo (Carga superior)"
+        ],
+        "rows": [
+          [
+            "Posición de carga",
+            "Frontal (requiere abrir brazo libre)",
+            "Superior (bajo tapa transparente)"
+          ],
+          [
+            "Visibilidad del hilo",
+            "Nula (hay que sacar el portacanillas)",
+            "Total en todo momento"
+          ],
+          [
+            "Ruido y vibración",
+            "Mayor (movimiento de vaivén metálico)",
+            "Muy bajo (giro continuo 360°)"
+          ],
+          [
+            "Ancho máximo de puntada",
+            "Normalmente hasta 5 mm",
+            "Hasta 7 mm (permite festones anchos)"
+          ],
+          [
+            "Lubricación / Mantenimiento",
+            "Requiere 1 gota de aceite periódica",
+            "Libre de aceite en pista plástica (solo limpiar pelusa)"
+          ],
+          [
+            "Ajuste de tensión inferior",
+            "Muy fácil en tornillo del portacanillas",
+            "Viene calibrado de fábrica (acceso más oculto)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ventajas reales del garfio horizontal rotativo",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que casi todas las máquinas modernas de gama media y electrónica (como Brother FS40s, Janome o Singer Heavy Duty) apuestan por el sistema horizontal es la comodidad de uso. Colocar la canilla desde arriba lleva cinco segundos y la tapa transparente te avisa visualmente antes de quedarte sin hilo en mitad de un pespunte largo.",
+        "Al girar de forma continua en lugar de frenar y cambiar de dirección en cada puntada, el garfio rotativo produce menos vibraciones, alcanza mayor velocidad con menos ruido y tolera mejor hilos ligeramente irregulares sin formar los temidos enredos en la pista inferior."
+      ],
+      "callout": {
+        "label": "Cuidado con el plástico de la caja de bobina",
+        "text": "En el sistema horizontal rotativo la canilla descansa dentro de una cesta negra de resina técnica. Nunca cosas forzando con una aguja doblada: un impacto fuerte de la aguja puede picar el borde plástico de la cesta y provocar enganches de hilo."
+      }
+    },
+    {
+      "heading": "Cuándo sigue teniendo sentido el cangrejo vertical oscilante",
+      "level": 2,
+      "paragraphs": [
+        "El cangrejo vertical oscilante no es inferior en calidad de puntada; de hecho, sigue presente en máquinas de iniciación económicas (Singer Promise, Alfa Style) y en algunas máquinas muy apreciadas por su robustez mecánica. Su principal baza es que el portacanillas metálico independiente se saca entero en la mano, lo que facilita limpiar restos de hilo o ajustar su pequeño tornillo lateral si trabajas con hilos especiales.",
+        "Además, al ser todas sus piezas de acero, resiste bien el paso de los años si mantienes limpia la pista semicircular y aplicas una gota de aceite mineral de máquina de coser cada cierto tiempo."
+      ]
+    },
+    {
+      "heading": "Errores típicos al colocar la canilla en cada sistema",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los atascos inferiores en máquinas domésticas no se deben a una avería del cangrejo, sino a colocar la bobina girando en el sentido equivocado:"
+      ],
+      "bullets": [
+        "En canillero horizontal rotativo: coloca la canilla de forma que el hilo salga por la izquierda formando la letra 'P' (sentido antihorario al tirar del cabo) y pásalo por la ranura de tensión.",
+        "En portacanillas vertical metálico: introduce la canilla de modo que al tirar del hilo gire en sentido horario, pasa el hilo por la hendidura lateral debajo de la chapita y asegúrate de que el portacanillas hace 'clic' al encajarlo en el eje central.",
+        "Nunca mezcles canillas metálicas en una máquina diseñada para canillas transparentes de plástico, ni canillas de altura distinta (10,5 mm vs 11,5 mm)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál cose telas más gruesas: el canillero vertical o el horizontal?",
+      "answer": "La capacidad de coser telas gruesas depende de la potencia del motor, el chasis y los dientes de arrastre más que de la orientación del garfio. Hay máquinas horizontales muy potentes (como Singer Heavy Duty 4423) y máquinas verticales robustas (como Alfa Practik)."
+    },
+    {
+      "question": "¿Se puede poner aceite en un canillero horizontal rotativo?",
+      "answer": "Por norma general no debes echar aceite en la cesta plástica del garfio rotativo moderno, ya que el aceite atrapa pelusa y forma una pasta espesa. Consulta el manual: la mayoría solo requieren limpieza con pincel seco."
+    },
+    {
+      "question": "¿Por qué las máquinas con cangrejo vertical solo hacen zigzag de 5 mm?",
+      "answer": "Porque la geometría del arco que describe la lanzadera oscilante limita el desplazamiento lateral de la aguja. El diseño rotativo horizontal deja una ventana más ancha que permite zigzags y festones de hasta 7 mm."
+    },
+    {
+      "question": "¿Es verdad que las máquinas con canillero horizontal se atascan menos?",
+      "answer": "Sí, especialmente para principiantes, porque el diseño sin pista metálica cerrada evita que un cabo suelto quede atrapado entre el aro retén y el cangrejo oscilante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

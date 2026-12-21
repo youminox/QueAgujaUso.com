@@ -1,0 +1,173 @@
+{
+  "id": 187,
+  "slug": "como-guardar-y-desechar-agujas-de-coser-usadas-con-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "planchado-merceria-y-taller",
+  "title": "Cómo Organizar Agujas Abiertas por Calibre y Desechar las Usadas",
+  "metaDescription": "Guía práctica sobre como guardar organizar agujas de coser usadas: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como guardar organizar agujas de coser usadas",
+  "secondaryKeywords": [
+    "como guardar organizar agujas de coser usadas guia",
+    "como guardar organizar agujas de coser usadas paso a paso",
+    "como guardar organizar agujas de coser usadas costura",
+    "planchado merceria y taller consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como guardar organizar agujas de coser usadas\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Prym Organizador de Agujas"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Organización y Bioseguridad",
+    "needleSize": "Calibres 60/8 a 110/18",
+    "pointType": "Alfiletero dividido / Contenedor rígido",
+    "fabricMatch": "Mantenimiento diario del taller y costurero"
+  },
+  "directAnswer": "Para organizar agujas abiertas sin confundir calibres, utiliza un organizador compartimentado por tipo y grosor (como el Prym Needle Twister o un alfiletero cuadriculado con etiquetas) y jamás devuelvas una aguja usada al blíster nuevo sin marcarla. Para desechar agujas rotas o despuntadas con seguridad, guárdalas en un bote rígido de plástico con tapa roscada (como un envase vacío de pastillas o un depósito de cuchillas) y ciérralo con cinta adhesiva antes de tirarlo.",
+  "recommendedProduct": {
+    "badge": "Orden magnético seguro",
+    "title": "Prym Organizador de Agujas Magnético Twister",
+    "subtitle": "Estuche giratorio con base imantada que mantiene las agujas ordenadas por separado sin riesgo de pinchazos",
+    "features": [
+      "Mecanismo retráctil tipo barra de labios que eleva las agujas en abanico para coger una sola",
+      "Base magnética interna que sujeta agujas de máquina y de mano aunque se caiga al suelo",
+      "Tapa rígida protectora ideal para llevar en la bolsa de clases de costura"
+    ],
+    "queryES": "Prym organizador de agujas magnetico",
+    "queryUS": "Prym magnetic needle twister case",
+    "ctaLabel": "Ver organizador Prym en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El problema de las agujas sueltas encima de la máquina",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo empieza dejando la aguja que acaba de quitar de la máquina sobre la bandeja de accesorios o clavada en un alfiletero cualquiera. Al cabo de dos semanas tienes cuatro agujas mezcladas sin saber si aquella 75/11 era Stretch, Microtex o Universal, ni cuántas horas reales de costura lleva encima.",
+        "Montar por error una aguja despuntada sobre seda o una aguja Universal sobre licra provoca saltos de puntada, enganchones irreversibles en la tela o roturas de hilo constantes. Además, una aguja sin punta suelta por la mesa es un riesgo evidente de pinchazo o caída al suelo donde mascotas y niños pueden pisarla."
+      ]
+    },
+    {
+      "heading": "Cómo identificar una aguja si perdiste su blíster original",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes varias agujas mezcladas en el costurero, antes de descartarlas puedes identificar muchas de ellas observando las bandas de color pintadas en el cono del talón (estándar de Schmetz y algunas marcas europeas) y el grosor grabado en la parte plana.",
+        "Ten en cuenta que marcas como Organ o agujas genéricas antiguas no llevan código de color, así que necesitarás una lupa de 5x o la cámara macro del móvil para leer el número troquelado en el talón (por ejemplo, 80/12 o 90/14) y comprobar si la punta es afilada o redondeada."
+      ],
+      "table": {
+        "caption": "Código de colores estándar Schmetz en el talón para clasificar agujas sueltas",
+        "headers": [
+          "Color superior (Tipo)",
+          "Tipo de aguja",
+          "Color inferior (Calibre)",
+          "Grosor métrico / Singer"
+        ],
+        "rows": [
+          [
+            "Sin color superior",
+            "Universal (130/705 H)",
+            "Verde",
+            "70/10"
+          ],
+          [
+            "Amarillo",
+            "Jersey / Bola (H-SUK)",
+            "Naranja",
+            "80/12"
+          ],
+          [
+            "Azul claro",
+            "Stretch (H-S)",
+            "Azul",
+            "90/14"
+          ],
+          [
+            "Azul oscuro",
+            "Jeans / Denim (H-J)",
+            "Morado",
+            "100/16"
+          ],
+          [
+            "Lila / Violeta",
+            "Microtex (H-M)",
+            "Marrón",
+            "110/18"
+          ],
+          [
+            "Rojo",
+            "Embroidery / Bordado (H-E)",
+            "Rosa claro",
+            "75/11"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tres métodos infalibles para guardar agujas a medio usar",
+      "level": 2,
+      "paragraphs": [
+        "Una aguja de máquina dura entre 6 y 8 horas de costura continua; es normal quitar una aguja Jeans 90/14 tras hacer un arreglo de diez minutos y querer reutilizarla la semana siguiente. Para que no se mezcle con las nuevas ni pierdas el rastro de su desgaste, aplica un sistema fijo en tu mesa de trabajo.",
+        "El método más visual y económico es fabricar un alfiletero de fieltro o espuma EVA dividido en cuadrícula con rotulador permanente: filas para el tipo (Universal, Stretch, Jeans, Microtex) y columnas para el calibre (70, 80, 90, 100). Clava siempre la aguja que quitas de la máquina en su casilla correspondiente."
+      ],
+      "bullets": [
+        "Alfiletero cuadriculado: perfecto si cambias de tejido varias veces al día; de un vistazo ves qué aguja tienes disponible.",
+        "Estuche magnético compartimentado (como Prym Twister o cajas de pastillas semanales): ideal si transportas tus herramientas o prefieres guardar las agujas tumbadas sin humedad.",
+        "Tarjeta de fieltro dentro de la funda: si guardas la aguja de nuevo en su estuche original de plástico, introdúcela al revés (con la punta hacia arriba) para distinguir al instante que ya ha sido usada."
+      ]
+    },
+    {
+      "heading": "Prueba de la uña y de las medias: cuándo jubilar una aguja sin dudar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una aguja que parece recta a simple vista puede tener una microrebaba en la punta tras rozar un alfiler o una cremallera metálica. Si dudas de si una aguja guardada sigue en buen estado, pasa suavemente la punta por la superficie de tu uña o deslízala por un retal de media de nailon.",
+        "Si notas el más mínimo arañazo en la uña o un tirón de hilo en la media, esa aguja ha terminado su vida útil. Asimismo, apoya la cara plana del talón sobre un cristal o espejo plano: si la punta se separa o no queda paralela al resto del vástago, está doblada y debe desecharse de inmediato para no golpear el garfio de la máquina."
+      ],
+      "callout": {
+        "label": "Nunca reutilices una aguja que golpeó un alfiler",
+        "text": "Aunque la aguja no se haya partido en el impacto, el choque contra el acero del alfiler aplasta o desvía la punta unas micras. Seguir cosiendo con ella deshilachará el hilo superior y puede rayar la placa de la aguja."
+      }
+    },
+    {
+      "heading": "Cómo desechar agujas rotas o gastadas de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "Tirar agujas sueltas directamente a la bolsa de basura doméstica supone un peligro grave para ti, tu familia y los operarios de recogida y plantas de reciclaje, ya que perforan las bolsas con facilidad. Nunca las eches al contenedor amarillo de envases ni sueltas en la papelera del taller.",
+        "La solución más sencilla es reutilizar un envase de plástico duro y grueso con tapa de rosca o cierre a presión: botes de vitaminas, envases de caramelos metálicos o cajas de minas vacías. Rotula el bote con un marcador permanente poniendo «AGUJA USADA / METAL» y, cuando esté lleno hasta tres cuartos, sella la tapa con cinta americana antes de depositarlo en el contenedor de residuos generales o llevarlo a un punto limpio según la normativa local."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se oxidan las agujas si las guardo clavadas en un alfiletero?",
+      "answer": "Pueden oxidarse si vives en una zona muy húmeda y el alfiletero está relleno de algodón o fibra que retiene humedad. Los alfileteros rellenos de lana virgen o serrín fino mantienen mejor el acero, y los estuches cerrados con una bolsita de gel de sílice protegen aún más."
+    },
+    {
+      "question": "¿Puedo usar un imán fuerte para recoger y guardar agujas de máquina?",
+      "answer": "Sí, los acericos magnéticos son muy seguros para recoger agujas y alfileres. Solo ten precaución con máquinas de coser computarizadas modernas: mantén los imanes potentes alejados de la pantalla LCD y de las tarjetas electrónicas internas."
+    },
+    {
+      "question": "¿Cuántas veces se puede reutilizar una aguja antes de tirarla?",
+      "answer": "No se mide en veces que se monta, sino en horas de costura y tipo de tejido: unas 6 a 8 horas en telas medias, o incluso menos tras proyectos gruesos de lona, guata adhesiva o polipiel."
+    },
+    {
+      "question": "¿Qué hago si se parte una aguja y no encuentro la punta rota?",
+      "answer": "Detén la costura al instante, apaga la máquina, retira la tela con cuidado y pasa un imán por la zona de la placa, la caja de la bobina y el suelo alrededor de la mesa. Nunca sigas cosiendo hasta localizar el fragmento metálico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-planchas-de-vapor-para-costura-y-patchwork",
+    "clover-wonder-clips-pinzas-costura-analisis-opiniones",
+    "diferencia-planchar-en-casa-vs-planchado-de-costura-presionar",
+    "como-usar-almohadilla-sastre-tailors-ham-y-clapper-madera"
+  ]
+}

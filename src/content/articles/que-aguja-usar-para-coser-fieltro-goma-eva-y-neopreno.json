@@ -1,0 +1,173 @@
+{
+  "id": 271,
+  "slug": "que-aguja-usar-para-coser-fieltro-goma-eva-y-neopreno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Qué Aguja Usar para Coser Fieltro, Goma Eva y Neopreno en Máquina",
+  "metaDescription": "Guía práctica sobre que aguja usar para coser fieltro neopreno: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "que aguja usar para coser fieltro neopreno",
+  "secondaryKeywords": [
+    "que aguja usar para coser fieltro neopreno guia",
+    "que aguja usar para coser fieltro neopreno paso a paso",
+    "que aguja usar para coser fieltro neopreno costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"que aguja usar para coser fieltro neopreno\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Super Nonstick",
+    "Schmetz Stretch 90/14"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-S / Nonstick",
+    "needleSize": "80/12, 90/14 y 100/16",
+    "pointType": "Stretch (Neopreno) / Universal o Nonstick",
+    "fabricMatch": "Fieltro, goma EVA, foam y neopreno"
+  },
+  "directAnswer": "Para coser fieltro grueso sin atascos usa una aguja Universal 90/14 o Jeans 90/14; para neopreno (tejido de goma elástica forrada) es obligatorio usar una aguja Stretch 90/14 (banda amarilla) o Super Stretch para evitar saltos de puntada; y para goma EVA (foamy) o fieltro adhesivo, la mejor opción es una aguja Schmetz Super Nonstick 90/14 con largo de puntada de 3,5 a 4 mm para no perforar ni troquelar la espuma.",
+  "recommendedProduct": {
+    "badge": "Antiadherente anti-saltos",
+    "title": "Schmetz Super Nonstick + Stretch 90/14 (130/705 H)",
+    "subtitle": "Agujas con recubrimiento PTFE antiadherente para goma EVA/pegamentos y punta Stretch para neopreno",
+    "features": [
+      "El recubrimiento antiadherente evita que el residuo de goma EVA o adhesivo frene la aguja",
+      "Ojo ampliado en Super Nonstick y rebaje anti-salto en Stretch para espuma elástica",
+      "Compatible con todas las máquinas domésticas estándar de talón plano"
+    ],
+    "queryES": "Schmetz Super Nonstick agujas maquina",
+    "queryUS": "Schmetz Super Nonstick sewing needles",
+    "ctaLabel": "Ver Schmetz Super Nonstick en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué el fieltro, la goma EVA y el neopreno atascan la máquina normal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a veces se agrupan en manualidades y disfraces, estos tres materiales se comportan de forma muy distinta bajo la aguja. El fieltro (de lana o poliéster) es un tejido no tejido de fibras prensadas que genera mucha fricción y pelusa; si la aguja es demasiado fina (70/10), se flexiona y se parte al cruzar dos capas.",
+        "El neopreno y la goma EVA (foamy), en cambio, son espumas cerradas de caucho o etileno-vinil-acetato. Al tener efecto 'ventosa' alrededor del metal, abrazan el vástago de la aguja cuando sube, provocando saltos de puntada continuos si usas una aguja Universal convencional y sobrecalentando la punta por rozamiento."
+      ]
+    },
+    {
+      "heading": "Tabla técnica de aguja, puntada y prensatelas para cada material",
+      "level": 2,
+      "paragraphs": [
+        "Consulta esta tabla para ajustar tu máquina antes de empezar a coser fieltro, goma EVA o neopreno:"
+      ],
+      "table": {
+        "caption": "Configuración exacta de aguja, largo de puntada y prensatelas en materiales esponjosos",
+        "headers": [
+          "Material",
+          "Aguja recomendada",
+          "Largo de puntada",
+          "Prensatelas ideal",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Fieltro fino o medio (1-2 mm)",
+            "Universal 80/12 o 90/14",
+            "3,0 a 3,5 mm",
+            "Estándar o Doble Arrastre",
+            "Limpiar pelusa del garfio tras el proyecto"
+          ],
+          [
+            "Fieltro grueso o fieltro adhesivo",
+            "Super Nonstick 90/14 o Jeans 100/16",
+            "3,5 a 4,0 mm",
+            "Teflón o Doble Arrastre",
+            "No tirar de la tela para no doblar la aguja"
+          ],
+          [
+            "Goma EVA / Foamy (2-3 mm)",
+            "Super Nonstick 80/12 o 90/14",
+            "3,5 a 4,5 mm",
+            "Teflón o Rodillo",
+            "Puntada corta (< 2,5 mm) troquela y corta la EVA"
+          ],
+          [
+            "Neopreno fino / medio (1,5-3 mm)",
+            "Stretch 90/14 (130/705 H-S)",
+            "3,0 a 3,5 mm (o zigzag)",
+            "Doble Arrastre o Teflón",
+            "La aguja Universal salta puntadas en el neopreno"
+          ],
+          [
+            "Neopreno grueso / Foam de bolsos",
+            "Stretch 90/14 o Jeans 100/16",
+            "3,5 a 4,0 mm",
+            "Doble Arrastre obligatorio",
+            "Coser a velocidad media-baja"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El secreto del largo de puntada en goma EVA y neopreno",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al coser goma EVA (foamy) o neopreno sin forro es dejar el largo de puntada en el valor estándar de fábrica (2,0 o 2,5 mm). A diferencia de una tela tejida cuyos hilos se apartan, la goma EVA queda perforada permanentemente en cada pinchazo de aguja.",
+        "Si pones muchas puntadas muy juntas, creas una línea de perforación idéntica a la de un sello postal: en cuanto dobles la pieza o tires de la costura, la goma EVA se rasgará por toda la línea de puntos. Sube siempre el largo de puntada a 3,5 o 4 mm (e incluso 4,5 mm si tu máquina lo permite)."
+      ],
+      "callout": {
+        "label": "Truco para que la goma EVA no se frene",
+        "text": "La goma EVA se queda pegada tanto a la chapa metálica inferior como al prensatelas. Si no tienes prensatelas de teflón ni de rodillo, pega un trocito de cinta de carrocero mate bajo la suela del prensatelas estándar o coloca una tira de papel de seda debajo de la goma EVA."
+      }
+    },
+    {
+      "heading": "Por qué el neopreno exige aguja Stretch 90/14 y no Universal",
+      "level": 2,
+      "paragraphs": [
+        "El neopreno utilizado en fundas de portátil, bolsas térmicas o prendas deportivas lleva un núcleo de goma elástica recubierto por dos caras de tejido de punto (habitualmente nailon o poliéster). Si intentas coserlo con una aguja Universal o Jeans, notarás que la máquina salta puntadas cada pocos centímetros.",
+        "La aguja Schmetz Stretch 90/14 (identificada por su banda superior amarilla y banda inferior verde) combina el grosor suficiente para atravesar la espuma sin doblarse con el rebaje especial anti-salto que mantiene el bucle de hilo abierto frente al garfio."
+      ],
+      "bullets": [
+        "Para costuras planas en fundas de neopreno: usa zigzag ancho o puntada de tres pasos uniendo borde con borde a tope.",
+        "Usa siempre hilo 100% poliéster resistente (como Gütermann Coselotodo o Mara); nunca hilo de algodón.",
+        "Sujeta las capas con pinzas Wonder Clips en lugar de alfileres para no dejar agujeros permanentes en el neopreno o goma EVA."
+      ]
+    },
+    {
+      "heading": "Cuidados posteriores de la máquina tras coser fieltro y espumas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el fieltro sintético como las espumas sueltan partículas diminutas y fibras cortas que caen directamente por la ranura de la placa de aguja hacia los dientes de arrastre y el portacanillas. Cuando termines tu proyecto, retira la placa de aguja y limpia a conciencia con el cepillo de la máquina antes de volver a coser ropa normal.",
+        "Asimismo, sustituye la aguja si has cosido goma EVA o fieltro con adhesivo durante varias horas, ya que el roce con el caucho desgasta y calienta la punta mucho más rápido que el algodón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo coser goma EVA en una máquina de coser doméstica normal?",
+      "answer": "Sí, sin problema, siempre que no superes dos o tres capas (unos 4-6 mm en total). Usa una aguja 90/14 (idealmente Super Nonstick), sube el largo de puntada a 3,5-4 mm para no troquelarla y ayuda al avance con prensatelas de teflón o papel de seda."
+    },
+    {
+      "question": "¿Qué aguja uso si el neopreno lleva tela por fuera y se me saltan puntadas?",
+      "answer": "Cambia inmediatamente a una aguja Schmetz Stretch 90/14 (130/705 H-S) u Organ Super Stretch #14. Su rebaje especial evita que la goma interna del neopreno atrape el hilo e impida enlazar la puntada inferior."
+    },
+    {
+      "question": "¿Sirve la aguja de cuero para coser fieltro o goma EVA?",
+      "answer": "No es recomendable. La aguja de cuero tiene punta cortante en forma de cuña diseñada para cortar piel natural; en fieltro y goma EVA corta demasiadas fibras o abre cortes anchos que debilitan la costura bajo tensión."
+    },
+    {
+      "question": "¿Con qué hilo se cosen el fieltro y el neopreno?",
+      "answer": "Utiliza siempre hilo 100% poliéster de buena calidad (grosor estándar No. 100 o algo más grueso No. 50/Topstitch si quieres costuras decorativas vistas en fieltro). Evita el hilo de algodón porque se desgasta con la fricción de la goma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

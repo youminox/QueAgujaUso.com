@@ -1,0 +1,169 @@
+{
+  "id": 123,
+  "slug": "como-tomar-medidas-corporales-exactas-para-patronaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "planchado-merceria-y-taller",
+  "title": "Cómo Tomar Medidas Corporales Exactas para Patronaje sin Errores",
+  "metaDescription": "Guía práctica sobre como tomar medidas corporales para coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como tomar medidas corporales para coser",
+  "secondaryKeywords": [
+    "como tomar medidas corporales para coser guia",
+    "como tomar medidas corporales para coser paso a paso",
+    "como tomar medidas corporales para coser costura",
+    "planchado merceria y taller consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como tomar medidas corporales para coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Hoechstmass Cinta Métrica Fibra Vidrio"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Cinta métrica fibra de vidrio",
+    "needleSize": "150 cm / 60 pulgadas (sin estiramiento)",
+    "pointType": "Medición anatómica + holgura de patrón",
+    "fabricMatch": "Patronaje a medida, Burda y prendas ajustadas"
+  },
+  "directAnswer": "Para tomar medidas corporales exactas antes de trazar o elegir talla de patrón, ata primero una goma fina o cordón alrededor de la cintura natural como referencia fija, mide sobre ropa interior o prenda muy pegada sin ropa gruesa y mantén la cinta métrica de fibra de vidrio paralela al suelo sin apretar ni dejar holgura. La holgura para respirar y moverse se añade después en el patrón, nunca al medir el cuerpo.",
+  "recommendedProduct": {
+    "badge": "Precisión alemana",
+    "title": "Cinta Métrica de Sastre Hoechstmass en Fibra de Vidrio (150 cm)",
+    "subtitle": "Cinta profesional indeformable en centímetros que no cede ni se estira con el uso",
+    "features": [
+      "Fabricada en fibra de vidrio recubierta de PVC que mantiene la medida exacta año tras año",
+      "Punteras metálicas remachadas en ambos extremos para evitar desgarros",
+      "Números grandes y nítidos en ambos lados sobre fondo amarillo o blanco"
+    ],
+    "queryES": "Hoechstmass cinta metrica costura fibra vidrio",
+    "queryUS": "Hoechstmass fiberglass sewing measuring tape",
+    "ctaLabel": "Ver cinta Hoechstmass en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Preparación previa: por qué la cinta de PVC barato falsea tus tallas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de anotar un solo centímetro, revisa tu herramienta de medición. Las cintas métricas promocionales de plástico PVC blando se estiran con la tracción y el calor de las manos; tras un año de uso pueden llegar a medir hasta 1,5 centímetros de más en metro y medio, suficiente para arruinar el entalle de una chaqueta o unos pantalones.",
+        "Utiliza una cinta métrica de sastre reforzada con fibra de vidrio (como Hoechstmass o Prym), ponte ropa interior habitual (el sujetador que llevarás con la prenda es decisivo para la altura de pecho) y permanece de pie en postura natural, descalzo o con el calzado habitual del proyecto, sin meter tripa ni sacar pecho."
+      ]
+    },
+    {
+      "heading": "El truco de la goma en la cintura y el orden correcto de medición",
+      "level": 2,
+      "paragraphs": [
+        "El mayor foco de errores en patronaje ocurre al medir largos verticales (talle delantero, talle de espalda, altura de cadera y largo de falda) porque no tenemos una referencia fija de dónde empieza la cintura. Para resolverlo, ata un elástico fino o cordón de algodón alrededor de tu cintura natural y muévete un par de segundos: la goma se asentará automáticamente en la parte más estrecha y anatómica del tronco.",
+        "Mide siempre en este orden lógico de arriba abajo:"
+      ],
+      "bullets": [
+        "Contorno de cuello: alrededor de la base del cuello pasando por el hueco de la clavícula.",
+        "Contorno de pecho (busto): rodeando la parte más prominente del pecho y pasando recto por los omóplatos.",
+        "Contorno de cintura: directamente sobre la goma guía atada previamente, sin apretar.",
+        "Contorno de cadera: rodeando la parte más ancha de los glúteos (normalmente entre 18 y 22 cm bajo la cintura).",
+        "Largo de talle delantero y espalda: desde el punto más alto del hombro (junto al cuello) hasta la goma de la cintura."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de medidas corporales y cómo tomarlas sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Cada medida cumple una función geométrica distinta en el patrón base. Si te mides tú solo frente al espejo es fácil inclinar la cinta en la espalda y sumar centímetros falsos.",
+        "Usa esta tabla como lista de verificación:"
+      ],
+      "table": {
+        "caption": "Guía de puntos anatómicos y precauciones al tomar medidas para patronaje",
+        "headers": [
+          "Medida",
+          "Punto exacto de referencia",
+          "Error frecuente a evitar",
+          "Para qué sirve en el patrón"
+        ],
+        "rows": [
+          [
+            "Pecho / Busto",
+            "Parte más saliente y espalda recta",
+            "Dejar caer la cinta por la espalda",
+            "Elegir talla base en camisas y vestidos"
+          ],
+          [
+            "Cintura",
+            "Cintura natural (sobre goma guía)",
+            "Medir a la altura del pantalón vaquero",
+            "Ajustar pinzas y pretinas"
+          ],
+          [
+            "Cadera",
+            "Zona más prominente de glúteos",
+            "Medir demasiado arriba (cadera alta)",
+            "Elegir talla en faldas y pantalones"
+          ],
+          [
+            "Ancho de espalda",
+            "De pliegue de axila a axila por detrás",
+            "Encorvar los hombros hacia delante",
+            "Evitar tiranteces al mover los brazos"
+          ],
+          [
+            "Largo de brazo",
+            "Hueso del hombro a muñeca con codo flexionado",
+            "Medir con el brazo estirado rígido",
+            "Que la manga no quede corta al doblar codo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Medida corporal frente a holgura del patrón: la diferencia clave",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual de quienes empiezan a coser con patrones comerciales (como Burda, Simplicity o patrones independientes en PDF) es meter un par de dedos debajo de la cinta métrica al medirse \"por si acaso\". Si haces eso, sumas holgura dos veces: la que tú añadiste al medir y la que ya incorpora el propio patrón.",
+        "Toma siempre las medidas anatómicas pegadas al cuerpo (sin estrangular la piel, pero sin huecos). Después compara tu tabla corporal con la tabla de medidas del cuerpo que trae el patrón y, si el sobre incluye la tabla de medidas de la prenda terminada, decide si prefieres un ajuste más entallado o más suelto según el tejido."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "En vestidos, blusas y chaquetas, elige la talla por tu contorno de pecho (o por el contorno de pecho superior si tienes mucho busto para hacer ajuste FBA), mientras que en faldas y pantalones la referencia principal es siempre el contorno de cadera."
+      }
+    },
+    {
+      "heading": "Cuándo volver a medirte y cómo guardar tu ficha de medidas",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo cambia con las estaciones, el calzado o simplemente un cambio de sujetador. Anota siempre la fecha en tu ficha de medidas y repasa pecho, cintura y cadera al inicio de cada temporada antes de cortar una tela cara como lana o seda.",
+        "Si coses para otras personas, guarda una libreta o archivo con sus medidas completas (incluyendo altura de pecho y ancho de espalda) y especifica si fueron tomadas sobre camiseta fina o sujetador armado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tomarme las medidas yo mismo o necesito ayuda?",
+      "answer": "Los contornos de pecho, cintura y cadera puedes tomarlos tú mismo frente a un espejo de cuerpo entero comprobando que la cinta queda horizontal. En cambio, para el talle de espalda, el ancho de espalda y el largo de brazo con codo doblado es muy recomendable pedir ayuda a otra persona para no alterar la postura."
+    },
+    {
+      "question": "¿Qué hago si mi pecho corresponde a una talla 40 y mi cadera a una 44?",
+      "answer": "Es completamente normal: casi nadie encaja en una sola talla estándar. Calca el patrón en talla 40 en la zona de hombros y pecho y dibuja una línea suave graduada (mezcla de tallas) hacia la talla 44 a partir de la cintura o la cadera."
+    },
+    {
+      "question": "¿Cómo sé si una cinta métrica vieja está estirada?",
+      "answer": "Extiende tu cinta de costura sobre la mesa junto a una regla acrílica rígida de patchwork o un metro metálico de carpintero desde el 0 hasta los 60 cm. Si hay más de 2 milímetros de diferencia, desecha la cinta vieja y cámbiala por una de fibra de vidrio."
+    },
+    {
+      "question": "¿Se mide igual para tela plana que para licra o punto elástico?",
+      "answer": "La toma de medidas sobre el cuerpo es exactamente la misma (anatómica y sin holgura). Lo que cambia después es el patrón: los patrones de tejido plano añaden holgura positiva para moverte, mientras que los patrones de licra aplican holgura negativa para quedar ceñidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-planchas-de-vapor-para-costura-y-patchwork",
+    "clover-wonder-clips-pinzas-costura-analisis-opiniones",
+    "diferencia-planchar-en-casa-vs-planchado-de-costura-presionar",
+    "como-usar-almohadilla-sastre-tailors-ham-y-clapper-madera"
+  ]
+}

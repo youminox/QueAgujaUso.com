@@ -1,0 +1,161 @@
+{
+  "id": 105,
+  "slug": "como-cortar-telas-de-punto-terciopelo-y-pana-sentido-pelo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Cómo Cortar Terciopelo, Pana y Punto Respetando el Sentido del Pelo",
+  "metaDescription": "Guía práctica sobre como cortar terciopelo pana sentido del pelo: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como cortar terciopelo pana sentido del pelo",
+  "secondaryKeywords": [
+    "como cortar terciopelo pana sentido del pelo guia",
+    "como cortar terciopelo pana sentido del pelo paso a paso",
+    "como cortar terciopelo pana sentido del pelo costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como cortar terciopelo pana sentido del pelo\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Kai 7230 Tijeras"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Corte direccional (Nap / Pelo)",
+    "needleSize": "80/12 a 100/16",
+    "pointType": "Stretch (terciopelo elástico) / Universal o Jeans (pana)",
+    "fabricMatch": "Terciopelo, pana, velour, peluche y punto con brillo"
+  },
+  "directAnswer": "Al cortar terciopelo, pana o punto con pelo, todas las piezas del patrón deben colocarse exactamente en la misma dirección (nunca invertidas para ahorrar tela), o cambiarán de tono bajo la luz. Si colocas el pelo peinado hacia arriba obtendrás un color más profundo e intenso (ideal en terciopelo de fiesta); si lo colocas hacia abajo ganarás brillo suave y mayor resistencia al roce en pantalones de pana.",
+  "recommendedProduct": {
+    "badge": "Corte limpio sin aplastar el pelo",
+    "title": "Tijeras de Sastre Kai 7230 (23 cm)",
+    "subtitle": "Acero japonés de alto carbono con filo limpio para cortar terciopelo y pana en capa única",
+    "features": [
+      "Hojas largas y equilibradas que cortan en una sola pasada sin morder el pelo",
+      "Mango ergonómico cómodo para sesiones largas de patronaje",
+      "Acero AUS8A de gran retención de filo en tejidos densos como la pana"
+    ],
+    "queryES": "Kai 7230 tijeras sastre costura",
+    "queryUS": "Kai 7230 9 inch tailor shears",
+    "ctaLabel": "Ver tijeras Kai 7230 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué cambia el color de la tela si giras una pieza del patrón",
+      "level": 2,
+      "paragraphs": [
+        "El terciopelo, la pana, el velour y algunos puntos aterciopelados tienen miles de fibras cortas erguidas o ligeramente inclinadas sobre la base del tejido. Cuando la luz incide sobre ellas, el ángulo de inclinación del pelo determina si la superficie absorbe la luz (viéndose más oscura y saturada) o la refleja hacia el ojo del observador (viéndose más clara y brillante).",
+        "Si por ahorrar treinta centímetros de tela colocas la manga izquierda mirando hacia arriba y el cuerpo mirando hacia abajo, una vez cosida la prenda parecerá hecha con dos telas de distinto color. Por eso los patrones profesionales incluyen el símbolo 'con pelo' (With Nap) indicando que todas las piezas deben orientarse idénticas."
+      ]
+    },
+    {
+      "heading": "Pelo hacia arriba o pelo hacia abajo: qué elegir según la prenda",
+      "level": 2,
+      "paragraphs": [
+        "Pasa la palma de la mano suavemente a lo largo del hilo recto de la tela. Notarás que en una dirección la superficie se siente completamente lisa y suave (a favor del pelo), mientras que en la contraria ofrece cierta resistencia y el pelo se eriza (a contrapelo).",
+        "En terciopelo de seda o viscosa para vestidos y chaquetas de vestir se suele cortar a contrapelo (pelo peinado hacia arriba): al mirar la prenda de frente, la luz penetra entre las fibras y el color luce mucho más rico, profundo y mate. En cambio, en pantalones de pana, faldas de diario o tapicería es preferible cortar a favor del pelo (hacia abajo) para que la tela deslice al sentarse, no atrape pelusa y brille de forma uniforme."
+      ],
+      "callout": {
+        "label": "Marca el revés con tiza antes de cortar",
+        "text": "Dibuja una flecha grande con tiza de sastre en el revés de la tela en varios puntos señalando la dirección elegida antes de apoyar los patrones. Así evitarás girar una pieza por distracción."
+      }
+    },
+    {
+      "heading": "Tabla técnica para cortar y coser telas con pelo sin desplazamientos",
+      "level": 2,
+      "paragraphs": [
+        "Además del cambio de tono, el terciopelo y la pana presentan un reto físico al cortar y coser: cuando pones dos capas de pelo cara con cara, las fibras actúan como miles de pequeños ganchos o cepillos que empujan una capa sobre otra.",
+        "La siguiente tabla resume cómo preparar el corte y qué aguja montar en la máquina para cada variedad:"
+      ],
+      "table": {
+        "caption": "Guía de corte y confección para terciopelo, pana y punto aterciopelado",
+        "headers": [
+          "Material",
+          "Dirección habitual del pelo",
+          "Método de corte",
+          "Aguja y prensatelas"
+        ],
+        "rows": [
+          [
+            "Terciopelo de seda / viscosa",
+            "Hacia arriba (color profundo)",
+            "Capa única con pesas y tijera afilada",
+            "Microtex 70/10 + doble arrastre"
+          ],
+          [
+            "Terciopelo elástico (punto)",
+            "Hacia arriba o abajo (todas igual)",
+            "Capa única + cúter rotativo 45 mm",
+            "Stretch 75/11 o 80/12 + doble arrastre"
+          ],
+          [
+            "Pana fina (babycord)",
+            "Hacia abajo (mayor durabilidad)",
+            "Capa única o doble muy sujeta",
+            "Universal 80/12 - 90/14"
+          ],
+          [
+            "Pana gruesa (8-12 canales)",
+            "Hacia abajo (evita desgaste)",
+            "Capa única con tijeras de sastre",
+            "Jeans o Universal 90/14 - 100/16"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo cortar terciopelo y pana en capa única sin que patinen",
+      "level": 2,
+      "paragraphs": [
+        "Nunca cortes terciopelo doblado derecho contra derecho con tijeras si buscas precisión en costuras curvas o pinzas. Las fibras del pelo se entrelazan y la capa superior avanza más rápido que la inferior, dejando piezas asimétricas.",
+        "Extiende la tela en una sola capa con el revés hacia arriba sobre la mesa. Si el patrón tiene piezas simétricas completas (como una espalda entera al doblez), dibuja el patrón completo en papel para no doblar la tela; si es una pieza par (dos mangas, dos delanteros), corta primero una pieza, voltea el patrón de papel en espejo manteniendo exactamente la misma dirección de la flecha del hilo y corta la segunda pieza."
+      ],
+      "bullets": [
+        "Usa pesas de patrón en lugar de alfileres en el centro de la tela para no aplastar ni marcar el pelo del terciopelo.",
+        "Si necesitas sujetar márgenes, clava alfileres extrafinos perpendicularmente al borde de corte.",
+        "En pana gruesa, alinea las rayas o canales verticales de los bolsillos y costuras centrales antes de cortar."
+      ]
+    },
+    {
+      "heading": "Cuidados al planchar y coser para no chafarlo después de cortar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez cortadas las piezas, el error que arruina el terciopelo es apoyar la plancha caliente directamente sobre el pelo: las fibras quedan aplastadas con un brillo artificial irreversible. Para abrir costuras, coloca un retal sobrante de la misma tela derecho contra derecho debajo de la costura (o usa una tabla especial de agujas para terciopelo llamada needle board) y aplica solo vapor ligero por el revés sin presionar con el peso de la plancha.",
+        "Al pasar a la máquina de coser, recuerda que el prensatelas metálico normal tiende a empujar el pelo hacia delante haciendo que una pieza acabe más larga que la otra al final de la costura. Monta un prensatelas de doble arrastre (walking foot) o hilvana a mano con puntadas cortas antes de coser a máquina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta tela extra debo comprar si el tejido tiene pelo (terciopelo o pana)?",
+      "answer": "Al no poder encajar piezas invertidas (cabeza con pies), necesitarás entre un 15% y un 25% más de metraje que en una tela plana sin dirección. Consulta el esquema 'Con pelo' (With Nap) en el sobre de tu patrón."
+    },
+    {
+      "question": "¿Puedo usar cúter rotativo para cortar pana gruesa?",
+      "answer": "Sí, especialmente con un cúter de 45 mm o 60 mm y cuchilla nueva, presionando con firmeza sobre base de corte en capa única. En pana muy gruesa, unas buenas tijeras de sastre largas como las Kai 7230 también dan un corte muy limpio."
+    },
+    {
+      "question": "¿Cómo sé cuál es el derecho y el revés en un punto terciopelo?",
+      "answer": "El lado del pelo suave y brillante es el derecho; el revés muestra la estructura tejida de la malla de punto, normalmente mate y sin pelo."
+    },
+    {
+      "question": "¿Por qué se me desplaza el terciopelo elástico al coser a máquina?",
+      "answer": "Porque los dientes inferiores arrastran la capa de abajo mientras la base del prensatelas frena el pelo de arriba. Soluciónalo hilvanando primero a mano, usando aguja Stretch 75/11 y montando un prensatelas de doble arrastre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}

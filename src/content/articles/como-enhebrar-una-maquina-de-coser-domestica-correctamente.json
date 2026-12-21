@@ -1,0 +1,170 @@
+{
+  "id": 73,
+  "slug": "como-enhebrar-una-maquina-de-coser-domestica-correctamente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Enhebrar una Máquina de Coser Doméstica (Error del Prensatelas)",
+  "metaDescription": "Guía práctica sobre como enhebrar maquina de coser correctamente: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como enhebrar maquina de coser correctamente",
+  "secondaryKeywords": [
+    "como enhebrar maquina de coser correctamente guia",
+    "como enhebrar maquina de coser correctamente paso a paso",
+    "como enhebrar maquina de coser correctamente costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como enhebrar maquina de coser correctamente\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1333,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (HAx1)",
+    "needleSize": "80/12 estándar (70/10 a 100/16)",
+    "pointType": "Universal / según tejido",
+    "fabricMatch": "Enhebrado correcto para todo tipo de máquinas domésticas"
+  },
+  "directAnswer": "Para enhebrar correctamente una máquina de coser doméstica, levanta siempre el prensatelas antes de pasar el hilo superior (así se abren los discos de tensión) y sitúa la aguja y el tirahílos en su punto más alto girando el volante hacia ti. Enhebrar con el prensatelas bajado impide que el hilo entre entre los platillos de tensión y provoca enormes nudos debajo de la tela.",
+  "recommendedProduct": {
+    "badge": "Aguja estándar recomendada",
+    "title": "Schmetz Universal 130/705 H Surtido (70/10 - 90/14)",
+    "subtitle": "Estuche de agujas domésticas con ojo pulido para evitar deshilachados y facilitar el enhebrado",
+    "features": [
+      "Ojo cuidadosamente pulido que reduce el rozamiento y las roturas del hilo superior",
+      "Sistema universal 130/705 H (talón plano) compatible con Singer, Brother, Alfa, Janome y Juki",
+      "Incluye calibres 70/10, 80/12 y 90/14 para cubrir telas finas, medias y gruesas"
+    ],
+    "queryES": "Schmetz Universal 130 705 H surtido agujas",
+    "queryUS": "Schmetz Universal 130/705 H assorted needles",
+    "ctaLabel": "Ver Schmetz Universal en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El error número uno: enhebrar con el prensatelas bajado",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los problemas de tensión en principiantes y usuarios con prisa nacen en un gesto aparentemente inofensivo: pasar el hilo por la ranura frontal mientras el prensatelas está apoyado sobre la chapa metálica. En todas las máquinas domésticas, el mecanismo de la palanca del prensatelas está conectado a los platillos de tensión superior.",
+        "Cuando el prensatelas está abajo, esos platillos metálicos permanecen apretados entre sí según el número que marque tu ruleta (por ejemplo, en el 4). Si pasas el hilo en ese estado, el hilo resbala por fuera de los discos sin quedar atrapado. El resultado inmediato al coser es una costura con tensión cero arriba y una maraña de hilo (nido de pájaro) en el revés de la tela."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de empezar",
+        "text": "Prensatelas ARRIBA para enhebrar (discos abiertos para que entre el hilo) y prensatelas ABAJO para coser (discos cerrados para frenar el hilo). Si dudas de si entró bien, baja el prensatelas y tira suavemente del hilo antes de enhebrar la aguja: debes notar una resistencia firme."
+      }
+    },
+    {
+      "heading": "Pasos exactos para enhebrar el hilo superior sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada marca dibuja sus flechas numéricas (1, 2, 3, 4...) sobre la carcasa, la física del recorrido es prácticamente idéntica en Singer, Brother, Alfa, Janome o Elna. Solo cambia la orientación del carrete (vertical u horizontal) y algún pasahílos extra sobre la barra de la aguja.",
+        "Sigue esta secuencia paso a paso sin saltarte ningún punto:"
+      ],
+      "bullets": [
+        "Sube la palanca del prensatelas al máximo y gira el volante hacia ti hasta que el tirahílos (la palanca metálica que sube y baja en la ranura izquierda) quede en su punto más alto.",
+        "Coloca el carrete en el portacarretes con su tope correspondiente y pasa el hilo por la guía superior trasera (paso 1).",
+        "Baja el hilo por la ranura derecha hasta el fondo de la U inferior, pasando por entre los discos de tensión abiertos (paso 2).",
+        "Sube por la ranura izquierda y engancha el hilo de derecha a izquierda en el ojo del tirahílos metálico (paso 3).",
+        "Baja recto hacia la aguja y pasa el hilo por las dos guías pequeñas de alambre situadas justo encima de la abrazadera de la aguja (paso 4).",
+        "Corta la punta del hilo en diagonal con tijeras afiladas y enhebra el ojo de la aguja de delante hacia atrás (o usa el enhebrador automático con la aguja arriba del todo)."
+      ]
+    },
+    {
+      "heading": "Cómo colocar la canilla o bobina inferior según tu tipo de garfio",
+      "level": 2,
+      "paragraphs": [
+        "Una vez enhebrado el hilo superior, toca preparar el hilo inferior. Existen dos sistemas principales en el mercado doméstico: el garfio rotativo horizontal (carga superior con tapa transparente, típico de Brother, Janome y muchas Singer electrónicas) y el garfio oscilante vertical (portabobinas metálico extraíble detrás de la tapa frontal, típico de máquinas mecánicas clásicas).",
+        "En el garfio rotativo horizontal, la canilla debe entrar de modo que el hilo salga por la izquierda formando una letra 'P' (al tirar del hilo, la bobina gira en sentido antihorario). Luego se desliza el hilo por la ranura frontal hasta hacer un ligero clic bajo la lengüeta metálica. En el garfio vertical metálico, se introduce la canilla en el portabobinas girando en sentido horario (forma de '9'), se pasa el hilo por la ranura lateral hasta debajo del muelle y se encaja el canillero hasta oír el clic firme."
+      ]
+    },
+    {
+      "heading": "Tabla de errores típicos de enhebrado y cómo identificarlos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando algo se salta durante el enhebrado, la máquina te avisa de forma muy concreta en las primeras puntadas. No toques los tornillos internos ni desmontes el garfio antes de comprobar estos síntomas básicos:",
+        "Revisa esta tabla diagnóstica para localizar en segundos qué guía o paso quedó fuera de su sitio:"
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de fallos de enhebrado en máquinas domésticas",
+        "headers": [
+          "Fallo al coser",
+          "Paso olvidado al enhebrar",
+          "Comprobación visual",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Nido de hilo enorme debajo de la tela",
+            "Prensatelas bajado al enhebrar o hilo fuera del tirahílos",
+            "El hilo superior corre libre sin resistencia con el pie bajado",
+            "Subir el prensatelas y reenhebrar desde el carrete"
+          ],
+          [
+            "El hilo se sale de la aguja en la primera puntada",
+            "Tirahílos abajo al empezar o cabo demasiado corto",
+            "El tirahílos no estaba arriba del todo",
+            "Dejar 12-15 cm de cola hacia atrás y subir el tirahílos"
+          ],
+          [
+            "Puntadas flojas arriba, tela arrugada",
+            "Canilla colocada al revés o fuera del muelle del canillero",
+            "La bobina gira en sentido opuesto al dibujo de la tapa",
+            "Dar la vuelta a la canilla y pasar el hilo por la ranura guía"
+          ],
+          [
+            "El hilo se deshilacha y se parte junto a la aguja",
+            "Ojo de aguja pequeño para el hilo o aguja puesta al revés",
+            "La cara plana de la aguja no mira hacia atrás",
+            "Colocar talón plano atrás y usar aguja 80/12 o 90/14"
+          ],
+          [
+            "La máquina no sube el hilo de la canilla",
+            "Aguja doblada, mal insertada o portabobinas sin encajar",
+            "La aguja no llega al tope superior del soporte",
+            "Aflojar tornillo, subir la aguja hasta el tope y apretar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo sacar el hilo de la canilla antes de empezar a coser",
+      "level": 2,
+      "paragraphs": [
+        "Aunque algunas máquinas modernas de carga superior permiten empezar a coser directamente tras cortar el hilo en la cuchilla lateral de la tapa, sacar manualmente el hilo de la canilla sigue siendo la costumbre más limpia y segura para evitar enredos iniciales en telas finas o patchwork.",
+        "Sujeta suavemente el extremo del hilo superior con la mano izquierda, gira el volante hacia ti una vuelta completa hasta que la aguja baje y vuelva a subir a su punto máximo, y tira con suavidad del hilo superior: verás aparecer una lazada del hilo de la canilla por el agujero de la placa. Sácala con unas pinzas o el dedo y lleva ambos cabos (superior e inferior) juntos por debajo del prensatelas hacia atrás unos 15 centímetros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia dónde se gira el volante para enhebrar o sacar el hilo?",
+      "answer": "Siempre hacia ti (en sentido contrario a las agujas del reloj si miras el volante desde el lado derecho). Girar el volante hacia atrás puede desincronizar el lazo del hilo en el garfio y provocar un atasco inmediato."
+    },
+    {
+      "question": "¿En qué dirección se enhebra la aguja de una máquina doméstica?",
+      "answer": "En el 99 % de las máquinas domésticas actuales de talón plano (sistema 130/705 H), la cara plana del talón mira hacia atrás y la aguja se enhebra de delante hacia atrás. Solo algunas máquinas antiguas de colección (como ciertas Singer 15) llevan ojo lateral."
+    },
+    {
+      "question": "¿Por qué el enhebrador automático no pasa el hilo por el ojo de la aguja?",
+      "answer": "El motivo más frecuente es usar una aguja demasiado fina (60/8 o 70/10, cuyo ojo es más estrecho que el ganchito del enhebrador), no haber subido la aguja a su posición más alta o tener una aguja ligeramente doblada."
+    },
+    {
+      "question": "¿Debo sujetar los hilos al empezar a coser?",
+      "answer": "Sí, sujetar ligeramente ambos cabos hacia atrás durante las 2 o 3 primeras puntadas evita que el movimiento del tirahílos absorba el extremo superior hacia abajo y forme un nudo en el inicio de la costura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

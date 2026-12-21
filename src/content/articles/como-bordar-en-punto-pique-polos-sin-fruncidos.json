@@ -1,0 +1,161 @@
+{
+  "id": 227,
+  "slug": "como-bordar-en-punto-pique-polos-sin-fruncidos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Bordar sobre Polos de Punto Piqué sin Fruncidos (Puckering)",
+  "metaDescription": "Guía práctica sobre evitar fruncidos bordado maquina punto pique: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "evitar fruncidos bordado maquina punto pique",
+  "secondaryKeywords": [
+    "evitar fruncidos bordado maquina punto pique guia",
+    "evitar fruncidos bordado maquina punto pique paso a paso",
+    "evitar fruncidos bordado maquina punto pique costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"evitar fruncidos bordado maquina punto pique\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "New brothread Cut-Away 2.5 oz"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-E / H-S",
+    "needleSize": "75/11 (punta bola ligera o Ballpoint)",
+    "pointType": "Embroidery 75/11 + estabilizador Cut-Away 2.5 oz",
+    "fabricMatch": "Polos de punto piqué, uniformes laborales y camisetas polo"
+  },
+  "directAnswer": "Para bordar polos de punto piqué sin fruncidos (puckering), utiliza siempre estabilizador recortable (Cut-Away) de gramaje medio (2,5 oz / 70-80 g/m²) fijado con spray adhesivo temporal, monta una aguja Embroidery 75/11 (de bola ligera) y evita estirar el polo al cerrarlo en el bastidor. El estabilizador arrancable (Tear-Away) se desintegra al perforarse y provoca arrugas permanentes alrededor del logotipo.",
+  "recommendedProduct": {
+    "badge": "Estabilizador obligatorio",
+    "title": "New brothread Estabilizador Recortable (Cut-Away) 2.5 oz",
+    "subtitle": "Entretela recortable permanente de peso medio para bordar polos de piqué, sudaderas y camisetas",
+    "features": [
+      "Gramaje medio de 2,5 oz (aprox. 70 g/m²) que soporta logotipos de pecho sin ceder tras lavar",
+      "Mantiene las celdillas del punto piqué bloqueadas durante miles de puntadas sin deformarse",
+      "Rollo ancho recortable compatible con bastidores de 4x4, 5x7 y 8x12 pulgadas"
+    ],
+    "queryES": "New brothread estabilizador cut away recortable bordado",
+    "queryUS": "New brothread cut away embroidery stabilizer 2.5 oz",
+    "ctaLabel": "Ver Cut-Away 2.5 oz en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué el punto piqué de los polos se arruga alrededor del bordado",
+      "level": 2,
+      "paragraphs": [
+        "El tejido de punto piqué de los polos combina una textura en relieve (panal o nido de abeja) con una elasticidad natural en sentido horizontal y vertical. Cuando la máquina clava miles de puntadas densas en una zona pequeña del pecho, la tensión del hilo tiende a encoger el diseño hacia el centro mientras el tejido elástico alrededor intenta expandirse.",
+        "El error más repetido que causa ese fruncido feo alrededor del escudo consiste en usar estabilizador arrancable (tear-away) o estirar el polo como la piel de un tambor dentro del bastidor. Al soltar el bastidor, el polo recupera su tamaño original y la tela sobrante forma ondas permanentes alrededor del bordado."
+      ]
+    },
+    {
+      "heading": "La regla de oro: estabilizador Cut-Away (recortable) y bastidor sin tensión",
+      "level": 2,
+      "paragraphs": [
+        "En bordado profesional de polos, la norma es innegociable: 'si la prenda se estira, el estabilizador no se arranca, se recorta'. El estabilizador Cut-Away permanece cosido detrás del diseño durante toda la vida útil del polo, sujetando la estructura del bordado incluso tras decenas de lavados y planchados.",
+        "Para montar el polo en el bastidor sin deformar el punto:"
+      ],
+      "bullets": [
+        "Rocía una ligera bruma de adhesivo temporal en espray sobre el Cut-Away de 2,5 oz y pégalo liso por el revés de la zona del pecho (sin estirar la tela).",
+        "Coloca el aro interior y exterior con el tornillo flojo, presiona recto hacia abajo sin tirar de los bordes del polo y aprieta el tornillo solo al final.",
+        "Si el logotipo tiene letras pequeñas sobre piqué grueso, añade una lámina hidrosoluble (Avalon Film) encima para que el hilo no se hunda en los poros del tejido."
+      ],
+      "callout": {
+        "label": "Usa también Cut-Away termoadhesivo si el piqué es muy fino",
+        "text": "En polos técnicos de poliéster fino (deportivos), un Cut-Away termoadhesivo (Fusible No-Show Mesh) planchado a baja temperatura antes de embastidar inmoviliza el punto por completo y evita que se deslice."
+      }
+    },
+    {
+      "heading": "Aguja, hilo y densidad recomendados para logotipos en pecho",
+      "level": 2,
+      "paragraphs": [
+        "La aguja estándar ideal para punto piqué es una Embroidery 75/11 (como Schmetz 130/705 H-E u Organ 15x1 ST), ya que incorpora punta de bola ligera que aparta las fibras de algodón sin cortar las mallas. Si el polo lleva un porcentaje muy alto de elastano o lycra y notas pequeñas carreras o saltos, cambia a una Ballpoint/Jersey 75/11 o Stretch 75/11.",
+        "En cuanto al diseño digitalizado, evita rellenos tatami excesivamente densos sobre polos ligeros: una densidad estándar de 0,40 a 0,45 mm con buen refuerzo interior (underlay en rejilla o borde) queda mucho más plana y flexible que un bloque macizo sobrecargado de puntadas."
+      ]
+    },
+    {
+      "heading": "Tabla técnica de configuración para bordar polos de piqué",
+      "level": 2,
+      "paragraphs": [
+        "Adapta la combinación de estabilizador y aguja según el grosor del polo y la complejidad del diseño:",
+        "Revisa esta tabla antes de empezar una tirada de uniformes o polos personalizados:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada para bordado sin fruncidos en punto piqué",
+        "headers": [
+          "Tipo de polo / diseño",
+          "Estabilizador inferior",
+          "Estabilizador superior",
+          "Aguja y velocidad"
+        ],
+        "rows": [
+          [
+            "Polo algodón 100 % estándar (logotipo pecho)",
+            "Cut-Away 2,5 oz (70 g/m²)",
+            "Opcional (Avalon si hay letras < 8 mm)",
+            "Embroidery 75/11 a 600-700 ppm"
+          ],
+          [
+            "Polo grueso / sudadera piqué (diseño denso)",
+            "Cut-Away 2,5 oz + 1 capa Tear-Away flotada",
+            "Avalon Film hidrosoluble",
+            "Embroidery 75/11 o 90/14 a 600 ppm"
+          ],
+          [
+            "Polo técnico poliéster / elastano fino",
+            "Cut-Away No-Show Mesh (fusible o doble)",
+            "Avalon Film para nitidez",
+            "Stretch o Ballpoint 75/11 a 550 ppm"
+          ],
+          [
+            "Nombre pequeño (< 7 mm) sobre piqué",
+            "Cut-Away 2,5 oz con spray temporal",
+            "Avalon Film obligatorio",
+            "Embroidery 70/10 + hilo 40/60 Wt"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo recortar el estabilizador por el revés sin cortar el polo",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar el polo del bastidor, utiliza unas tijeras curvas de apliques (pico de pato o punta doblada) para recortar el sobrante del estabilizador Cut-Away dejando un margen redondeado de unos 5 a 8 milímetros alrededor del diseño. Nunca dejes esquinas cuadradas en punta porque rozan la piel al llevar la prenda puesta.",
+        "Si el polo es de uniforme laboral o para pieles sensibles, puedes planchar encima del revés un trozo de entretela suave protectora (tipo Tender Touch o Cloud Cover) que tapa las puntadas ásperas de la canilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura y distancia se coloca el bordado en el pecho izquierdo de un polo?",
+      "answer": "La medida estándar de taller en polos de adulto es situar el centro del diseño a unos 18-20 cm por debajo de la costura del hombro y alineado con el borde exterior de la tapeta de botones (aproximadamente 9-11 cm desde el centro del pecho hacia la izquierda)."
+    },
+    {
+      "question": "¿Puedo usar dos capas de estabilizador arrancable (Tear-Away) en lugar de Cut-Away?",
+      "answer": "Aunque mejora un poco frente a una sola capa, el Tear-Away sigue rompiéndose en cada perforación de aguja. Tras el primer lavado en lavadora, el bordado perderá soporte y el punto piqué se fruncirá alrededor. Para polos usa siempre Cut-Away."
+    },
+    {
+      "question": "¿Por qué quedan marcas circulares brillantes del bastidor en polos oscuros?",
+      "answer": "El aro plástico apretado en exceso aplasta las fibras del piqué oscuro ('hoop burn'). Para evitarlo, no aprietes el tornillo demasiado, envuelve el aro interior con cinta de tela o usa la técnica de flotado pegando solo el Cut-Away en el bastidor."
+    },
+    {
+      "question": "¿Debo bajar la tensión del hilo superior al bordar punto piqué?",
+      "answer": "Si ves que la tela se encoge demasiado hacia el centro del satén o asoma el hilo blanco de canilla por arriba, reduce ligeramente la tensión superior (por ejemplo medio punto o un punto) y comprueba la tensión del portabobinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

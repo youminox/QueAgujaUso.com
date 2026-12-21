@@ -1,0 +1,162 @@
+{
+  "id": 259,
+  "slug": "como-calcular-precio-de-bordado-personalizado-puntadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Calcular el Precio de un Bordado por Millares de Puntadas",
+  "metaDescription": "Guía práctica sobre como cobrar bordado personalizado por puntadas: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como cobrar bordado personalizado por puntadas",
+  "secondaryKeywords": [
+    "como cobrar bordado personalizado por puntadas guia",
+    "como cobrar bordado personalizado por puntadas paso a paso",
+    "como cobrar bordado personalizado por puntadas costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como cobrar bordado personalizado por puntadas\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Brother PE900",
+    "New brothread 40 wt"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Costeo de Bordado",
+    "needleSize": "Tarifa por 1.000 puntadas",
+    "pointType": "Hilo 40 Wt + Estabilizador",
+    "fabricMatch": "Polos, toallas, parches y bordado personalizado"
+  },
+  "directAnswer": "Para calcular el precio de un bordado personalizado de forma rentable, suma el coste base de preparación y bastidor (tiempo de montaje, estabilizador, hilo y cambios de color) más una tarifa por cada 1.000 puntadas (habitualmente entre 0,80 € y 1,50 € en tiradas pequeñas domésticas, bajando a 0,40 €-0,70 € en volumen). Añade aparte el picaje o digitalización del logotipo la primera vez y aplica siempre un precio mínimo por prenda para no perder dinero en diseños pequeños.",
+  "recommendedProduct": {
+    "badge": "Control de costes en hilo",
+    "title": "New brothread Kit de 40 Carretes de Hilo de Bordar Poliéster 40 Wt (500 m)",
+    "subtitle": "Paleta completa de alta resistencia y brillo uniforme para reducir costes por millar de puntadas sin sacrificar calidad",
+    "features": [
+      "Conos de 500 metros de poliéster 40 Wt compatibles con Brother, Janome y multiaguja",
+      "Resistencia al lavado industrial y lejía suave sin perder el color en uniformes",
+      "Permite presupuestar colores corporativos al instante sin comprar bobinas sueltas caras"
+    ],
+    "queryES": "New brothread 40 hilos bordar poliester 500m",
+    "queryUS": "New brothread 40 polyester embroidery thread kit",
+    "ctaLabel": "Ver kit de hilos New brothread en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué cobrar solo por tamaño en centímetros hace perder dinero",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al empezar a vender bordados con una máquina doméstica (como una Brother PE900 o Innov-is F540E) es presupuestar por el tamaño físico del dibujo: por ejemplo, cobrar lo mismo por cualquier diseño que quepa en 10 x 10 cm.",
+        "Un contorno ligero o unas iniciales en 10 x 10 cm pueden tener apenas 3.500 puntadas y bordarse en seis minutos, mientras que un escudo completamente relleno con puntada tatami en ese mismo espacio supera las 22.000 puntadas, consume seis veces más hilo, desgasta antes la aguja y ocupa la máquina casi cuarenta minutos entre cambios de color. Por eso la industria calcula siempre por millares de puntadas más tiempo de preparación."
+      ]
+    },
+    {
+      "heading": "Fórmula real paso a paso para presupuestar cualquier bordado",
+      "level": 2,
+      "paragraphs": [
+        "Tu fórmula de taller debe cubrir tres bloques claros: materiales consumibles (estabilizador, hilo superior, hilo de bobina, aguja y spray adhesivo), tiempo activo de máquina y mano de obra (colocar la prenda en el bastidor, cambiar hilos en máquinas de una aguja y limpiar saltos de hilo).",
+        "Usa la siguiente fórmula base como punto de partida fiable: Precio del bordado = Coste fijo de preparación (3 € a 5 € por prenda en una aguja) + (Número de millares de puntadas × Tarifa por 1.000 puntadas). Si además aportas tú la prenda (polo, toalla o sudadera), súmala con su margen comercial."
+      ],
+      "table": {
+        "caption": "Referencia orientativa de tarifas por millar de puntadas según volumen y tipo de taller",
+        "headers": [
+          "Volumen del pedido",
+          "Tarifa por 1.000 puntadas",
+          "Cargo fijo de montaje (1 aguja)",
+          "Ejemplo práctico (8.000 puntadas)"
+        ],
+        "rows": [
+          [
+            "1 a 5 unidades (regalo / único)",
+            "1,20 € - 1,50 €",
+            "4,00 € - 6,00 €",
+            "13,60 € - 18,00 € por bordado"
+          ],
+          [
+            "6 a 15 unidades (equipo / evento)",
+            "0,90 € - 1,15 €",
+            "3,00 € - 4,00 €",
+            "10,20 € - 13,20 € por bordado"
+          ],
+          [
+            "16 a 50 unidades (uniformes pyme)",
+            "0,65 € - 0,85 €",
+            "2,00 € - 3,00 €",
+            "7,20 € - 9,80 € por bordado"
+          ],
+          [
+            "Más de 50 unidades (taller multiaguja)",
+            "0,40 € - 0,60 €",
+            "1,00 € - 1,50 €",
+            "4,20 € - 6,30 € por bordado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El coste oculto de los cambios de color en máquinas de una sola aguja",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con una bordadora doméstica de una aguja, el tiempo real no lo marca solo la velocidad en puntadas por minuto, sino cuántas veces tienes que detenerte a cambiar de carrete. Un diseño de 6.000 puntadas con 12 cambios de color te obliga a estar pegado a la máquina durante veinte minutos enhebrando y cortando.",
+        "Por el contrario, un diseño de 12.000 puntadas en un solo color te deja las manos libres para preparar el siguiente bastidor o responder mensajes. Añade un recargo de 0,50 € a 1,00 € por cada cambio de color extra a partir del tercer hilo si haces tiradas en máquina monoguja."
+      ],
+      "bullets": [
+        "Hilo consumido aproximado: 1.000 puntadas gastan unos 5 a 6 metros de hilo superior 40 Wt y unos 2 metros de bobina.",
+        "Estabilizadores especiales (hidrosoluble encima para toallas, cut-away para polos): añade al menos 0,60 € - 1,00 € de material por prenda.",
+        "Prenda aportada por el cliente: recuerda avisar que existe un margen mínimo de riesgo si el cliente trae una prenda única cara."
+      ]
+    },
+    {
+      "heading": "Cómo cobrar el picaje o digitalización del logotipo (.PES / .DST)",
+      "level": 2,
+      "paragraphs": [
+        "Si un cliente te envía un logotipo en JPG o PDF, la máquina no puede leerlo directamente: hay que convertirlo en un archivo de puntadas (picaje o digitalización). Ese trabajo intelectual lleva entre 30 minutos y 2 horas según la complejidad y no debe regalarse en pedidos de pocas unidades.",
+        "Lo estándar en el sector es cobrar una tarifa única de digitalización (entre 15 € y 35 € para escudos sencillos de pecho, o más para espaldares complejos) que el cliente paga solo en el primer pedido. Si vuelve meses después a pedir diez polos más, ya solo paga el bordado por puntadas."
+      ],
+      "callout": {
+        "label": "Regla del precio mínimo por pieza",
+        "text": "Establece un precio mínimo absoluto (por ejemplo, 10 € o 12 € por bordar un nombre corto aunque tenga solo 2.000 puntadas). Si cobras 3 € por un nombre, entre montar el bastidor, alinear, vigilar la máquina y embalar estarás perdiendo dinero por hora trabajada."
+      }
+    },
+    {
+      "heading": "Cómo calcular tu coste real por hora para no malvender",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar una tarifa definitiva, cronometra un pedido real completo desde que sacas la prenda de la caja hasta que la entregas planchada y limpia de estabilizador. Suma también la amortización de tu máquina, las agujas Titanium o cromadas que consumes y la electricidad.",
+        "Si tu tarifa resultante te deja menos de lo que consideras digno por hora neta de taller, sube el cargo fijo de montaje o descarta pedidos unitarios demasiado complejos en favor de packs de varias piezas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé cuántas puntadas tiene un diseño antes de bordarlo?",
+      "answer": "Cualquier programa de bordado gratuito (como Ink/Stitch, Embrilliance Express o Wilcom TrueSizer) y la propia pantalla de máquinas como la Brother PE900 o Innov-is F540E muestran el recuento exacto de puntadas, los cambios de color y el tiempo estimado al abrir el archivo .PES o .DST."
+    },
+    {
+      "question": "¿Se cobra igual bordar un nombre con fuentes de la máquina que un logotipo?",
+      "answer": "No. Los nombres con fuentes integradas en tu máquina o software no requieren coste de digitalización (picaje), así que solo cobras el montaje y las puntadas (respetando tu precio mínimo por prenda). Un logotipo nuevo sí lleva cargo de digitalización."
+    },
+    {
+      "question": "¿Debo cobrar más por bordar toallas gruesas o mochilas?",
+      "answer": "Sí. Las toallas de rizo exigen doble estabilizador (hidrosoluble arriba + arrancable abajo) y limpieza posterior, y las mochilas o bolsillos estrechos requieren bastidores especiales o flotado lento. Aplica un suplemento de dificultad del 20 % al 30 % sobre la tarifa base."
+    },
+    {
+      "question": "¿Cuánto hilo gasta realmente un bordado de 10.000 puntadas?",
+      "answer": "De media consume unos 50 a 60 metros de hilo superior 40 Wt, lo que equivale a menos de 0,30 € en hilo si compras conos de 500 o 1.000 metros. El verdadero coste de tu presupuesto es tu tiempo de preparación, los estabilizadores y la amortización del equipo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

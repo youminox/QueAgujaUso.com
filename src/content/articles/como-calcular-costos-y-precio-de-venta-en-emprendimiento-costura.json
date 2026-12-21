@@ -1,0 +1,167 @@
+{
+  "id": 253,
+  "slug": "como-calcular-costos-y-precio-de-venta-en-emprendimiento-costura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patronaje-entretelas-y-kits",
+  "title": "Cómo Calcular Costos, Merma y Precio en un Taller de Costura",
+  "metaDescription": "Guía práctica sobre como cobrar arreglos de costura calcular precios: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "como cobrar arreglos de costura calcular precios",
+  "secondaryKeywords": [
+    "como cobrar arreglos de costura calcular precios guia",
+    "como cobrar arreglos de costura calcular precios paso a paso",
+    "como cobrar arreglos de costura calcular precios costura",
+    "patronaje entretelas y kits consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como cobrar arreglos de costura calcular precios\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Brother 1034D",
+    "Singer Heavy Duty 4423"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Gestión de taller y precios",
+    "needleSize": "Fórmula: Materiales + Merma + Mano de obra + Margen",
+    "pointType": "Costes fijos, tiempo real y margen",
+    "fabricMatch": "Arreglos de ropa, confección a medida y handmade"
+  },
+  "directAnswer": "Para calcular el precio de venta o de un arreglo de costura sin perder dinero, suma el costo real de materiales (con un 10-15% de merma), los gastos fijos del taller (electricidad, agujas, desgaste de máquinas) y tu tarifa real por hora multiplicada por el tiempo completo de ejecución (incluyendo corte, hilván, planchado y prueba). Sobre ese costo total aplica un margen de beneficio del 30% al 50% para venta directa.",
+  "recommendedProduct": {
+    "badge": "Productividad en taller",
+    "title": "Remalladora Brother 1034D + Máquina Rápida",
+    "subtitle": "Reducir a la mitad el tiempo de acabado interior permite aumentar la rentabilidad por hora en arreglos y confección",
+    "features": [
+      "Corta y sobrehíla el margen en una sola pasada profesional",
+      "Transporte diferencial para evitar fruncidos en bajos de punto",
+      "Rentabiliza talleres domésticos reduciendo horas de mano de obra"
+    ],
+    "queryES": "Brother 1034D remalladora overlock",
+    "queryUS": "Brother 1034D serger overlock machine",
+    "ctaLabel": "Ver Brother 1034D en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El error de multiplicar el costo de la tela por tres",
+      "level": 2,
+      "paragraphs": [
+        "Quien empieza un pequeño taller de arreglos o una marca de bolsos y ropa artesanal suele cometer el mismo error de cálculo: sumar lo que costó la tela y la cremallera y multiplicarlo por dos o por tres. Esa fórmula falla por completo en costura, donde el mayor gasto real no es el metro de algodón, sino las horas de trabajo especializado.",
+        "Si un bolso lleva 8 euros de materiales y tardas 3 horas entre cortar, entretelar, coser y planchar, multiplicar por tres te daría 24 euros: descontando materiales, habrías trabajado a poco más de 5 euros la hora antes de pagar luz, agujas, hilo o impuestos. Calcular el precio desde el tiempo real evita trabajar a pérdidas."
+      ]
+    },
+    {
+      "heading": "Los cuatro bloques de costo que debes incluir siempre",
+      "level": 2,
+      "paragraphs": [
+        "Para fijar tarifas sostenibles tanto en confección propia como en arreglos de ropa, desglosa cada encargo en cuatro partidas concretas:"
+      ],
+      "bullets": [
+        "Materiales directos + merma (10-15%): tela principal, forro, entretela, cremallera, botones, hilo proporcional y un porcentaje extra por retales sobrantes o errores de corte.",
+        "Costos indirectos de taller: electricidad, plancha, desgaste y mantenimiento de máquinas (como una Singer Heavy Duty o una remalladora Brother 1034D), cambio de agujas y cuchillas, además de bolsas o etiquetas.",
+        "Mano de obra real: cronometra el tiempo total desde que atiendes al cliente o buscas el patrón hasta que planchas la prenda final, multiplicado por tu valor hora objetivo.",
+        "Margen de ganancia del negocio (25% - 45%): es el beneficio neto que queda para reinvertir en el taller, cubrir imprevistos y hacer crecer el proyecto (distinto de tu sueldo por hora)."
+      ],
+      "callout": {
+        "label": "Regla del tiempo invisible",
+        "text": "Cuando cronometres un arreglo (por ejemplo, estrechar un vestido o cambiar una cremallera), incluye también el tiempo de descoser la costura vieja y el planchado final. Descoser una cremallera invisible suele llevar más tiempo que coser la nueva."
+      }
+    },
+    {
+      "heading": "Tabla de tiempos medios y estructura de precios en arreglos comunes",
+      "level": 2,
+      "paragraphs": [
+        "En arreglos de ropa no suele haber gran gasto de tela, por lo que el precio depende casi al 100% de la complejidad técnica y del tiempo en máquina. Esta tabla sirve como referencia metodológica para estructurar tu propia lista de precios según el nivel de dificultad:"
+      ],
+      "table": {
+        "caption": "Estructura técnica de tiempos y factores de cobro en arreglos frecuentes",
+        "headers": [
+          "Tipo de arreglo",
+          "Tiempo real medio",
+          "Dificultad / Riesgo",
+          "Qué encarece el presupuesto"
+        ],
+        "rows": [
+          [
+            "Bajo de pantalón recto (máquina)",
+            "15 - 20 min",
+            "Baja",
+            "Hilo torzal en vaquero o mantener bajo original"
+          ],
+          [
+            "Bajo invisible a mano (pantalón vestir)",
+            "25 - 35 min",
+            "Media",
+            "Puntada escondida + cinta protectora de bajos"
+          ],
+          [
+            "Cambio de cremallera en pantalón / falda",
+            "35 - 50 min",
+            "Media-alta",
+            "Descoser presillas, tapeta y forro interior"
+          ],
+          [
+            "Cambio de cremallera en abrigo / cazadora",
+            "60 - 90 min",
+            "Alta",
+            "Capas gruesas, guata, broches y doble pespunte"
+          ],
+          [
+            "Estrechar cintura y caderas con forro",
+            "45 - 75 min",
+            "Alta",
+            "Desmontar cinturilla, pinzas y reajustar forro"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo calcular la merma textil y los consumibles pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Un error silencioso es no cobrar el hilo, la entretela, la canilla o el trozo de tela que se desperdicia alrededor de los moldes. Al cortar prendas con estampados que deben casar o telas con pelo (terciopelo, pana), el desperdicio de tela puede subir del 10% habitual hasta el 25%.",
+        "Para no perder tiempo midiendo metros de hilo por prenda, asigna un costo fijo de consumibles pequeños por proyecto (por ejemplo, entre 0,80 € y 2,50 € según tamaño) que cubra hilo, entretela proporcional, agujas y desgaste de cuchillas."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene invertir en maquinaria para bajar tu costo por prenda",
+      "level": 2,
+      "paragraphs": [
+        "Si cobras un precio cerrado de mercado por arreglos o prendas, tu única vía para ganar más sin encarecer el producto es reducir el tiempo de ejecución manteniendo la calidad. Pasar de sobrehilar en zigzag lento con una máquina básica a remallar y cortar en una sola pasada con una overlock como la Brother 1034D ahorra entre 10 y 20 minutos por prenda.",
+        "Del mismo modo, contar con una máquina mecánica rápida y robusta para telas pesadas (como la Singer Heavy Duty 4423) evita paradas por atascos en cremalleras de cazadora o bajos de vaquero, mejorando directamente tu rentabilidad por hora trabajada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo cobrar lo mismo por un bajo de pantalón vaquero que por uno de pantalón de vestir?",
+      "answer": "No. Un bajo recto sencillo a máquina lleva unos 15 minutos, mientras que un bajo invisible a mano o un bajo de vaquero manteniendo el desgaste original requiere más tiempo y precisión, por lo que debe tener una tarifa superior."
+    },
+    {
+      "question": "¿Cómo fijo mi precio por hora si estoy empezando y tardo más que una modista experta?",
+      "answer": "Calcula el precio usando el tiempo estándar razonable del trabajo (no tus horas de aprendizaje) para mantener precios competitivos, sabiendo que tu ganancia por hora subirá rápidamente conforme ganes velocidad con la práctica."
+    },
+    {
+      "question": "¿Qué porcentaje de merma debo añadir al comprar tela por metro para encargos?",
+      "answer": "Añade un 10% a 15% sobre el metraje teórico del patrón en telas lisas, y un 20% a 25% si la tela tiene cuadros que casar, estampados grandes o sentido del pelo."
+    },
+    {
+      "question": "¿Es buena idea incluir el costo de envío o embalaje dentro del precio del producto?",
+      "answer": "Si vendes online en Etsy o Instagram, sí: incluye el costo de la caja, papel de seda y etiqueta dentro de tus gastos indirectos antes de aplicar el margen final para no absorberlo de tu ganancia."
+    }
+  ],
+  "relatedSlugs": [
+    "prym-vario-creative-tool-alicates-snaps-ojales-analisis",
+    "mejores-kits-de-costura-completos-casa-y-principiantes",
+    "como-pegar-fusionar-entretela-termoadhesiva-sin-burbujas",
+    "que-entretela-elegir-para-cuellos-blusas-y-bolsos"
+  ]
+}

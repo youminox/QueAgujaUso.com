@@ -1,0 +1,159 @@
+{
+  "id": 207,
+  "slug": "como-colocar-la-aguja-en-maquina-de-coser-posicion-correcta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Cómo Colocar la Aguja en Singer, Brother, Alfa, Janome y Recta",
+  "metaDescription": "Guía práctica sobre como colocar aguja maquina de coser lado plano: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como colocar aguja maquina de coser lado plano",
+  "secondaryKeywords": [
+    "como colocar aguja maquina de coser lado plano guia",
+    "como colocar aguja maquina de coser lado plano paso a paso",
+    "como colocar aguja maquina de coser lado plano costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como colocar aguja maquina de coser lado plano\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ],
+  "needleBadge": {
+    "systemCode": "130/705 H vs DBx1",
+    "needleSize": "60/8 a 110/18",
+    "pointType": "Talón plano (doméstica) vs Cabo redondo (industrial)",
+    "fabricMatch": "Singer, Brother, Alfa, Janome, Juki domésticas y rectas industriales"
+  },
+  "directAnswer": "En prácticamente todas las máquinas domésticas actuales (Singer, Brother, Alfa, Janome, Juki domésticas y Lidl Silvercrest) la aguja de talón plano se coloca con la cara plana mirando hacia atrás (lejos de ti) y la cara redondeada con la ranura larga mirando hacia delante, empujándola hasta el tope superior. Solo en máquinas rectas industriales de cabo redondo (DBx1) o máquinas antiguas de canillero lateral la ranura va hacia la izquierda y el rebaje (chaflán) hacia el garfio.",
+  "recommendedProduct": {
+    "badge": "Repuesto universal",
+    "title": "Schmetz Universal 130/705 H Surtido (10 uds)",
+    "subtitle": "Agujas alemanas de talón plano con bandas de color para no equivocarte de calibre ni orientación en máquinas domésticas",
+    "features": [
+      "Talón plano estándar 130/705 H compatible con Singer, Brother, Alfa, Janome y Juki domésticas",
+      "Surtido de calibres 70/10, 80/12, 90/14 y 100/16 para todo tipo de tejidos",
+      "Ranura frontal profunda y pulido del ojo sin rebabas para evitar roturas de hilo"
+    ],
+    "queryES": "Schmetz Universal 130/705 H surtido",
+    "queryUS": "Schmetz Universal Sewing Machine Needles 130/705 H",
+    "ctaLabel": "Ver Schmetz Universal en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué importa tanto hacia dónde mira el lado plano de la aguja",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has montado la aguja al revés por descuido, habrás visto el resultado inmediato: la máquina salta todas las puntadas o parte el hilo a los dos centímetros. Esto ocurre porque la aguja no es simétrica; tiene una ranura larga vertical por un lado para proteger el hilo al atravesar la tela y un rebaje cóncavo (llamado chaflán o scarf) justo encima del ojo por el lado opuesto.",
+        "Ese chaflán debe quedar exactamente frente a la punta del garfio giratorio u oscilante para que el gancho pase a menos de medio milímetro del acero sin chocar y capture el bucle de hilo. En las máquinas domésticas modernas, el talón plano en la parte superior sirve como llave física para garantizar que el chaflán mire siempre hacia atrás."
+      ]
+    },
+    {
+      "heading": "Tabla de orientación exacta según tu marca y tipo de máquina",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el 95 % de las máquinas domésticas siguen la misma regla, existen excepciones importantes en máquinas antiguas, industriales rectas y de brazo cilíndrico. Comprueba tu modelo en esta tabla:"
+      ],
+      "table": {
+        "caption": "Posición correcta de la aguja y dirección de enhebrado según máquina",
+        "headers": [
+          "Marca / Tipo de máquina",
+          "Sistema de aguja",
+          "Posición del lado plano / chaflán",
+          "Dirección de enhebrado"
+        ],
+        "rows": [
+          [
+            "Singer, Brother, Alfa, Janome, Elna (actuales)",
+            "130/705 H (talón plano)",
+            "Lado plano hacia ATRÁS",
+            "De delante hacia atrás"
+          ],
+          [
+            "Remalladoras domésticas (Brother M343D, 1034D, Juki)",
+            "130/705 H o ELx705",
+            "Lado plano hacia ATRÁS",
+            "De delante hacia atrás"
+          ],
+          [
+            "Máquinas antiguas (Singer 15K, Alfa 109, Sigma)",
+            "130/705 H (talón plano)",
+            "Lado plano hacia la DERECHA (o izq. según garfio)",
+            "De izquierda a derecha (o viceversa)"
+          ],
+          [
+            "Recta industrial (Juki DDL-8700, Jack F4, Brother S)",
+            "DBx1 / 16x257 (cabo redondo)",
+            "Chaflán hacia la DERECHA (frente al garfio)",
+            "De izquierda a derecha"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso seguro para cambiar la aguja sin que caiga dentro del garfio",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar la aguja lleva treinta segundos, pero hacerlo con prisa suele terminar con la aguja vieja cayendo por el agujero de la placa hacia el interior de la máquina. Sigue este orden seguro:",
+        "1) Apaga el interruptor o desenchufa la máquina (o coloca un trozo de papel debajo del prensatelas cubriendo el hueco de la placa). 2) Sube la barra de aguja al punto más alto girando el volante hacia ti. 3) Sujeta la aguja vieja con la mano izquierda mientras aflojas el tornillo lateral de la abrazadera con la derecha (sin sacarlo del todo). 4) Introduce la aguja nueva con el lado plano hacia atrás empujándola hacia arriba hasta notar el tope firme. 5) Aprieta el tornillo firmemente con los dedos o un destornillador plano corto."
+      ],
+      "callout": {
+        "title": "El truco del papel bajo el prensatelas",
+        "text": "Antes de aflojar el tornillo de la aguja, baja el prensatelas sobre una hoja de papel doblada o un trozo de tela. Así, si la aguja se te escapa de los dedos, nunca se colará dentro del mecanismo inferior."
+      }
+    },
+    {
+      "heading": "Cómo comprobar que ha llegado al tope y no ha quedado caída",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo tan frecuente como poner el lado plano al revés es dejar la aguja un par de milímetros más baja de su tope superior antes de apretar el tornillo. Si la aguja queda demasiado baja, la punta llega antes de tiempo al garfio, choca contra la caja de bobina metálica o desincroniza la formación del bucle.",
+        "Muchas abrazaderas modernas tienen una pequeña mirilla o ranura en la parte superior para que veas con tus propios ojos que el extremo metálico de la aguja toca el techo del alojamiento. Si no hay mirilla, mantén la presión hacia arriba con tu dedo índice izquierdo mientras aprietas el tornillo con la mano derecha."
+      ],
+      "bullets": [
+        "Si escuchas un golpeteo metálico al girar el volante a mano tras cambiar la aguja, detente al instante: está mal metida, torcida o es demasiado larga.",
+        "Si usas enhebrador automático y el ganchito no entra en el ojo, casi siempre se debe a que la aguja no ha subido hasta el tope."
+      ]
+    },
+    {
+      "heading": "Colocación en máquinas rectas industriales de cabo redondo (DBx1)",
+      "level": 2,
+      "paragraphs": [
+        "En las máquinas planas industriales como la Juki DDL-8700 o la Jack F4 no existe lado plano en el talón, por lo que puedes girar la aguja 360 grados sin que ningún tope te avise. Para colocarla bien, pasa suavemente la uña por la caña de la aguja hasta identificar la ranura larga continua (que recorre todo el cuerpo hasta el ojo) y el pequeño rebaje cóncavo (chaflán) del lado contrario justo encima del ojo.",
+        "Sube la aguja hasta el tope dentro de la barra de aguja con la ranura larga mirando exactamente hacia la izquierda y el chaflán mirando exactamente hacia la derecha (donde gira el garfio rotativo). Enhebra siempre desde la izquierda hacia la derecha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado va la parte plana de la aguja en Singer, Brother y Alfa?",
+      "answer": "En todas las máquinas domésticas modernas de Singer, Brother, Alfa, Janome, Elna y Juki, la parte plana del talón va mirando hacia atrás (hacia la parte trasera de la máquina) y la parte redondeada hacia ti."
+    },
+    {
+      "question": "¿Qué pasa si pongo la aguja al revés con el lado plano hacia delante?",
+      "answer": "La máquina no podrá formar las puntadas correctamente: saltará puntadas de continuo, enredará el hilo por debajo o partirá el hilo superior porque el chaflán queda del lado contrario al garfio. En algunos casos también puede chocar el gancho contra la aguja."
+    },
+    {
+      "question": "¿Por qué no entra mi aguja hasta el fondo en la abrazadera?",
+      "answer": "Comprueba dos cosas: que no haya pelusa compactada dentro del agujero de la barra de aguja y que hayas aflojado lo suficiente el tornillo lateral. También verifica que no estés intentando meter una aguja industrial de cabo grueso (DPx5) en una máquina doméstica."
+    },
+    {
+      "question": "¿Hacia dónde se enhebra una máquina de coser doméstica?",
+      "answer": "Cuando el lado plano de la aguja mira hacia atrás, la ranura larga queda delante y debes enhebrar el ojo de la aguja siempre de delante hacia atrás."
+    }
+  ]
+}

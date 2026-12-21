@@ -1,0 +1,208 @@
+{
+  "id": 269,
+  "slug": "diccionario-costura-espana-latinoamerica-equivalencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patronaje-entretelas-y-kits",
+  "title": "Diccionario Técnico de Costura España vs Latinoamérica (Guía Total)",
+  "metaDescription": "Guía práctica sobre diccionario costura espana latinoamerica terminos: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "diccionario costura espana latinoamerica terminos",
+  "secondaryKeywords": [
+    "diccionario costura espana latinoamerica terminos guia",
+    "diccionario costura espana latinoamerica terminos paso a paso",
+    "diccionario costura espana latinoamerica terminos costura",
+    "patronaje entretelas y kits consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"diccionario costura espana latinoamerica terminos\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H / HAx1",
+    "needleSize": "70/10 a 100/16 (Cabo plano)",
+    "pointType": "España + LatAm + Inglés",
+    "fabricMatch": "Patrones, tutoriales y mercería"
+  },
+  "directAnswer": "Al seguir tutoriales, patrones o comprar repuestos en Amazon entre España y Latinoamérica, el mayor obstáculo no es la técnica sino el vocabulario: la misma pieza se llama canilla o bobina/carretel, la tela vaquera pasa a ser mezclilla, jean o denim, y la remalladora se conoce como overlock o fileteadora. Esta guía reúne las equivalencias exactas entre España, México, Colombia, Argentina y Chile junto a los términos en inglés.",
+  "recommendedProduct": {
+    "badge": "Estándar universal en ambos continentes",
+    "title": "Agujas Schmetz Universal 130/705 H (Surtido 70-100)",
+    "subtitle": "Compatible con todas las máquinas domésticas de talón/cabo plano tanto en Europa como en América",
+    "features": [
+      "Sistema universal equivalente a HAx1, 15x1 y Singer 2020",
+      "Calibres 70/10, 80/12, 90/14 y 100/16 para todo tipo de tejidos",
+      "Fácil identificación por doble banda de color en cualquier país"
+    ],
+    "queryES": "Schmetz Universal 130/705 H surtido",
+    "queryUS": "Schmetz Universal 130/705 H sewing needles",
+    "ctaLabel": "Ver agujas Schmetz en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué cambian tanto los nombres de costura entre países hispanohablantes",
+      "level": 2,
+      "paragraphs": [
+        "La terminología textil en español refleja décadas de historia industrial y mercería local. Mientras España conservó voces clásicas de sastrería francesa e italiana (como canilla, cremallera, entretela o bies), México y Centroamérica adoptaron numerosos términos técnicos estadounidenses (como zipper, bies, zíper o pie prensatelas), y Sudamérica desarrolló variantes propias muy extendidas en talleres de Colombia, Argentina o Chile (como fileteadora, carrete, cierre relámpago o cuerina).",
+        "Conocer estas equivalencias evita errores caros al pedir accesorios por Internet —por ejemplo, confundir un prensatelas de caña baja con uno de caña alta— y permite aprovechar cualquier patrón de costura o vídeo técnico sin importar el país de origen."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de equivalencias: España, Latinoamérica e inglés",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de equivalencias rápidas para traducir al instante piezas de máquina, fornituras, tejidos y técnicas entre España, México, Colombia, el Cono Sur y Estados Unidos:"
+      ],
+      "table": {
+        "caption": "Diccionario técnico comparado de costura (España, Latinoamérica e inglés)",
+        "headers": [
+          "España",
+          "México / Centroamérica",
+          "Colombia / Venezuela",
+          "Argentina / Chile / Cono Sur",
+          "Inglés (Patrones USA)"
+        ],
+        "rows": [
+          [
+            "Canilla",
+            "Bobina / Carrete inferior",
+            "Carretel / Bobina",
+            "Bobina / Carretel",
+            "Bobbin"
+          ],
+          [
+            "Remalladora",
+            "Overlock",
+            "Fileteadora",
+            "Overlock",
+            "Serger / Overlocker"
+          ],
+          [
+            "Cremallera",
+            "Cierre / Zíper",
+            "Cremallera / Cierre",
+            "Cierre / Cierre relámpago",
+            "Zipper"
+          ],
+          [
+            "Tela vaquera / Tejano",
+            "Mezclilla",
+            "Jean / Índigo",
+            "Jean / Denim",
+            "Denim"
+          ],
+          [
+            "Polipiel",
+            "Vinipiel / Tactopiel",
+            "Cuerina / Semicuero",
+            "Cuerina / Eco-cuero",
+            "Faux leather / Vinyl"
+          ],
+          [
+            "Talón plano (aguja)",
+            "Cabo plano",
+            "Cabo plano",
+            "Cabo plano / Talón chato",
+            "Flat shank"
+          ],
+          [
+            "Caña baja / alta (pie)",
+            "Caña baja / alta",
+            "Pie corto / alto",
+            "Pie bajo / alto",
+            "Low shank / High shank"
+          ],
+          [
+            "Dobladillo / Bajo",
+            "Bastilla / Dobladillo",
+            "Dobladillo / Ruedo",
+            "Ruedo / Dobladillo",
+            "Hem"
+          ],
+          [
+            "Descosedor",
+            "Descosedor / Abreojales",
+            "Desbaratador",
+            "Descosedor / Abreojales",
+            "Seam ripper"
+          ],
+          [
+            "Guata",
+            "Guata / Delcrón laminado",
+            "Guata",
+            "Guata",
+            "Batting / Wadding"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Piezas de la máquina y agujas que suelen generar confusión al comprar",
+      "level": 2,
+      "paragraphs": [
+        "El mayor foco de equivocaciones al comprar repuestos en Amazon ocurre con la bobina/canilla y con el sistema de la aguja. En España, la palabra 'canilla' designa siempre la bobina pequeña que va abajo en el garfio (mientras arriba va el carrete o cono), pero en muchos países de América a la pieza inferior se la llama 'bobina' o 'carretel' y al bloque metálico que la sujeta se le llama 'caja de bobina' o 'portacanillas'.",
+        "Con las agujas ocurre algo similar: en España se habla de 'talón plano' y sistema '130/705 H', mientras que en Latinoamérica es muy frecuente pedir agujas de 'cabo plano' o 'cabo grueso' bajo numeración Singer (2020/2045) u Organ (HAx1). Asimismo, la numeración de grosor suele expresarse combinada (por ejemplo 80/12 o 90/14): el primer número es métrico europeo (0,80 mm o 0,90 mm) y el segundo es el estándar americano Singer (12 o 14)."
+      ],
+      "callout": {
+        "label": "Atención a las medidas de patrones",
+        "text": "Si descargas un patrón en inglés estadounidense, las medidas vienen en pulgadas (1 inch = 2,54 cm) y el margen estándar de costura suele ser 5/8 de pulgada (1,5 cm) para ropa y 1/4 de pulgada (0,6 cm) para patchwork."
+      }
+    },
+    {
+      "heading": "Tejidos y mercería: cómo pedir la tela correcta en cada país",
+      "level": 2,
+      "paragraphs": [
+        "Cuando entras en una tienda de telas o buscas por Internet, el nombre comercial de un tejido cambia radicalmente según la región. Lo que en España se vende como 'loneta' o 'tela de saco fina' para bolsos, en México suele pedirse como 'lona' o 'gabardina gruesa' y en Argentina como 'lona' o 'tusor'.",
+        "Lo mismo sucede con el punto y las entretelas:"
+      ],
+      "bullets": [
+        "Punto de camiseta (ES) = Jersey / Tela de playera (MX) = Franelilla / Algodón licrado (CO/VE) = Modal o Jersey (AR).",
+        "Felpa de sudadera (ES) = Felpa / Polar afelpado (MX) = Frisa (AR/CL).",
+        "Fieltro (ES/MX) = Paño lency (CO/VE) = Pañolenci (AR/CL).",
+        "Alfileres de cabeza de vidrio (ES) = Alfileres cabeza de perla o cristal (LatAm)."
+      ]
+    },
+    {
+      "heading": "Términos de técnicas de costura en tutoriales y patrones",
+      "level": 2,
+      "paragraphs": [
+        "Por último, al leer instrucciones paso a paso verás verbos distintos para el mismo gesto técnico. En España se dice 'sobrehilar' al remate del borde para que no se deshilache, mientras que en Colombia se dice 'filetear' y en México o Argentina 'overlockear' o 'zigzaguiar'.",
+        "Del mismo modo, 'embastar' o 'hilvanar' (puntada larga provisional a mano) se conoce igual en casi todo el ámbito hispano, aunque en algunas zonas de Sudamérica se llama también 'bastar', y 'pespuntar' (costura vista de refuerzo o adorno por el derecho) equivale al 'pespunte' o 'sobrecostura' (topstitch en inglés)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es lo mismo una máquina remalladora que una overlock o fileteadora?",
+      "answer": "Sí, son exactamente la misma máquina. En España se la conoce mayoritariamente como remalladora (o remalladora overlock), en México y el Cono Sur como overlock, y en Colombia y parte de Centroamérica como fileteadora."
+    },
+    {
+      "question": "¿Qué diferencia hay entre aguja de talón plano y cabo plano?",
+      "answer": "Ninguna. Ambas expresiones describen exactamente el mismo diseño doméstico (sistema 130/705 H / HAx1) que tiene una cara plana en la parte superior para encajar siempre orientada hacia atrás en la barra de aguja."
+    },
+    {
+      "question": "¿Por qué algunos patrones hablan de entretela Pellon y otros de Vlieseline o fliselina?",
+      "answer": "Son marcas comerciales líderes en distintas regiones. Pellon domina en Estados Unidos y México, mientras que Vlieseline (antes Vilene) es el estándar europeo. En España y Argentina también se usa popularmente la palabra 'fliselina' para referirse a la entretela no tejida."
+    },
+    {
+      "question": "¿Qué significa que una aguja es 90/14?",
+      "answer": "Es la doble numeración internacional: '90' indica el diámetro de la caña en centésimas de milímetro según el sistema métrico europeo (0,90 mm) y '14' es la equivalencia tradicional del sistema numérico Singer/americano."
+    }
+  ],
+  "relatedSlugs": [
+    "prym-vario-creative-tool-alicates-snaps-ojales-analisis",
+    "mejores-kits-de-costura-completos-casa-y-principiantes",
+    "como-pegar-fusionar-entretela-termoadhesiva-sin-burbujas",
+    "que-entretela-elegir-para-cuellos-blusas-y-bolsos"
+  ]
+}

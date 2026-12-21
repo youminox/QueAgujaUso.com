@@ -1,0 +1,160 @@
+{
+  "id": 203,
+  "slug": "ergonomia-al-coser-altura-silla-mesa-y-posicion-pedal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "planchado-merceria-y-taller",
+  "title": "Ergonomía al Coser: Altura de Silla, Mesa y Posición del Pedal",
+  "metaDescription": "Guía práctica sobre ergonomia postura correcta maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "ergonomia postura correcta maquina de coser",
+  "secondaryKeywords": [
+    "ergonomia postura correcta maquina de coser guia",
+    "ergonomia postura correcta maquina de coser paso a paso",
+    "ergonomia postura correcta maquina de coser costura",
+    "planchado merceria y taller consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"ergonomia postura correcta maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Lámpara LED Brazo Articulado"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-planchas-de-vapor-para-costura-y-patchwork",
+    "clover-wonder-clips-pinzas-costura-analisis-opiniones",
+    "diferencia-planchar-en-casa-vs-planchado-de-costura-presionar",
+    "como-usar-almohadilla-sastre-tailors-ham-y-clapper-madera"
+  ],
+  "needleBadge": {
+    "systemCode": "Ergonomía de taller",
+    "needleSize": "Mesa 72–75 cm / Corte 90 cm",
+    "pointType": "Ángulo codos 90° y luz LED fría",
+    "fabricMatch": "Sesiones largas de confección, acolchado y patronaje sin fatiga"
+  },
+  "directAnswer": "La postura ergonómica correcta frente a la máquina de coser exige sentarse con la aguja alineada frente al centro del pecho (no desplazada a un lado), los antebrazos paralelos al suelo formando 90° en los codos sin encoger los hombros, los pies apoyados planos y el pedal colocado justo debajo del pie derecho ligeramente adelantado. Si la mesa es alta (75 cm), sube la silla y usa un reposapiés para el pie izquierdo y el pedal.",
+  "recommendedProduct": {
+    "badge": "Mejora visual inmediata",
+    "title": "Lámpara LED de Brazo Articulado con Pinza (Luz Neutra 4000K-5000K)",
+    "subtitle": "Flexo orientable sin sombras para iluminar la zona de aguja y evitar inclinar el cuello hacia delante al coser",
+    "features": [
+      "Elimina la fatiga ocular y la postura encorvada al enhebrar o coser telas oscuras",
+      "Brazo articulado largo con pinza metálica adaptable a cualquier mesa de costura",
+      "Luz LED fría de alto CRI que respeta los colores reales de telas e hilos"
+    ],
+    "queryES": "lampara LED brazo articulado pinza costura",
+    "queryUS": "LED Clamp Desk Lamp Adjustable Swing Arm Sewing",
+    "ctaLabel": "Ver lámpara LED articulada en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El error invisible de la mesa de comedor: por qué te duelen cuello y hombros",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo empieza a coser sobre una mesa de comedor estándar (75 a 78 cm de altura) usando una silla normal. El problema mecánico es inmediato: la base de la máquina añade otros 7 u 8 centímetros sobre el tablero, elevando la placa de aguja por encima de tus codos. Sin darte cuenta, pasas dos horas con los hombros encogidos hacia las orejas para sostener la tela.",
+        "A esa tensión en el trapecio se suma la inclinación cervical: como las máquinas básicas tienen una luz LED pequeña, adelantamos la cabeza diez centímetros sobre el volante para ver por dónde pasa la aguja. Corregir la altura relativa de silla, mesa e iluminación elimina el 80 % de las molestias tras una tarde de costura."
+      ]
+    },
+    {
+      "heading": "Tabla de medidas ergonómicas para tu rincón de costura",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas comprar un mueble de sastrería de mil euros para trabajar cómodo. Basta con ajustar tres referencias físicas básicas según tu estatura:",
+        "Revisa esta tabla técnica para calibrar tu silla, mesa principal y superficie de corte:"
+      ],
+      "table": {
+        "caption": "Medidas ergonómicas recomendadas según zona de trabajo en el taller",
+        "headers": [
+          "Elemento del taller",
+          "Altura / Posición ideal",
+          "Síntoma si está mal ajustado",
+          "Solución rápida en casa"
+        ],
+        "rows": [
+          [
+            "Superficie de la máquina",
+            "Codos a 90° con hombros relajados",
+            "Dolor de trapecios y muñecas dobladas",
+            "Subir la silla o usar mesa de 70–72 cm"
+          ],
+          [
+            "Alineación corporal",
+            "Aguja centrada frente al esternón",
+            "Torsión lumbar y dolor en un costado",
+            "Desplazar la silla a la izquierda, no a la derecha"
+          ],
+          [
+            "Posición del pedal",
+            "Pie derecho plano, rodilla a 95–105°",
+            "Calambres en gemelo y tobillo",
+            "Base antideslizante o cuña bajo el talón"
+          ],
+          [
+            "Mesa de corte de patrones",
+            "A la altura de la cadera (88–95 cm)",
+            "Lumbalgia aguda tras 30 min cortando",
+            "Usar encimera de cocina o elevadores de pata"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Alineación correcta frente a la aguja (no frente al centro de la máquina)",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que casi nadie explica al empezar es que una máquina de coser es asimétrica: el cuerpo pesado y el motor están a la derecha, mientras que la aguja y el prensatelas están desplazados hacia la izquierda. Si colocas tu silla frente al centro geométrico de la máquina, tendrás que girar el torso hacia la izquierda o estirar el brazo izquierdo todo el tiempo.",
+        "Mueve tu silla unos diez centímetros hacia la izquierda de modo que tu ombligo y tu nariz queden alineados en línea recta con la barra de aguja. De ese modo tus dos manos trabajan simétricas guiando la tela y la columna vertebral permanece recta."
+      ],
+      "bullets": [
+        "Si coses mucho patchwork o piezas grandes, una mesa extensible acoplada al brazo libre nivela la tela y evita que el peso tire de tus muñecas.",
+        "Elige siempre una silla sin reposabrazos o con brazos bajos que no choquen contra el borde de la mesa al acercarte."
+      ]
+    },
+    {
+      "heading": "Cómo colocar el pedal para evitar tendinitis en el tobillo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pedales domésticos tienen una inclinación pronunciada y una base lisa que se escurre por el suelo de tarima o baldosa, obligándote a mantener la punta del pie levantada en tensión constante o a perseguir el pedal con los dedos.",
+        "Coloca el pedal sobre un trozo de alfombrilla antideslizante de silicona o goma EVA, con el talón firmemente apoyado en el suelo y la parte delantera del pie descansando sobre el pedal sin apretarlo. Si has tenido que subir mucho la silla para igualar la altura de la mesa, pon un reposapiés ancho o un libro grueso bajo ambos pies para que los muslos no cuelguen."
+      ],
+      "callout": {
+        "title": "Regla 30-30 en sesiones largas",
+        "text": "Cada 30 minutos sentado cosiendo, levántate al menos un minuto para planchar una costura o estirar cuello y muñecas. Alternar entre coser sentado y presionar costuras de pie mantiene la espalda descargada y mejora el acabado de la prenda."
+      }
+    },
+    {
+      "heading": "Iluminación sin reflejos y altura de la mesa de corte",
+      "level": 2,
+      "paragraphs": [
+        "Coser telas negras o azul marino con poca luz obliga a encorvar la espalda hacia la aguja. Añadir una lámpara LED de brazo articulado (de 4000K a 5000K, luz neutra o día) orientada desde la izquierda superior elimina las sombras de tu propia mano derecha y te permite mantener la cabeza erguida.",
+        "Por último, nunca cortes patrones largos durante una hora sobre una mesa baja de café o en el suelo de rodillas: utiliza la encimera de la cocina o coloca unos elevadores de goma bajo las patas de tu mesa auxiliar para llevarla cerca de los 90 cm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura ideal de una mesa para coser a máquina?",
+      "answer": "Lo ideal es entre 68 y 72 cm si usas una máquina sobre el tablero (ya que la cama de la máquina suma otros 7 cm), o de 74 a 76 cm si la máquina va empotrada al ras de la mesa. Si tu mesa mide 75 cm, compensa subiendo la silla y añadiendo reposapiés."
+    },
+    {
+      "question": "¿Con qué pie se pisa el pedal de la máquina de coser?",
+      "answer": "Lo más habitual es usar el pie derecho ligeramente adelantado con el talón apoyado en el suelo, mientras el pie izquierdo descansa firme para equilibrar la pelvis. Algunas personas prefieren invertirlo si han sufrido lesiones en el tobillo derecho; lo importante es no dejar el talón en el aire."
+    },
+    {
+      "question": "¿Por qué me duele la parte baja de la espalda al cortar tela?",
+      "answer": "Porque una mesa estándar de 75 cm obliga a flexionar la cintura hacia delante mientras sostienes las tijeras o el cúter rotativo. Cortar de pie sobre una superficie elevada de 88 a 95 cm (como la encimera de la cocina) protege la zona lumbar."
+    },
+    {
+      "question": "¿Sirve el botón Start/Stop de las máquinas electrónicas para descansar el pie?",
+      "answer": "Sí. Si tienes problemas de rodilla, tobillo o ciática, las máquinas electrónicas como Brother FS40s o CS7000X permiten desconectar el pedal y coser controlando la velocidad desde el deslizador frontal con las manos."
+    }
+  ]
+}

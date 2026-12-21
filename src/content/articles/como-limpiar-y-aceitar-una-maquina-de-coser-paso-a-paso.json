@@ -1,0 +1,161 @@
+{
+  "id": 40,
+  "slug": "como-limpiar-y-aceitar-una-maquina-de-coser-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Limpiar y Aceitar una Máquina de Coser Doméstica (Sin Dañarla)",
+  "metaDescription": "Guía práctica sobre como limpiar y aceitar maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como limpiar y aceitar maquina de coser",
+  "secondaryKeywords": [
+    "como limpiar y aceitar maquina de coser guia",
+    "como limpiar y aceitar maquina de coser paso a paso",
+    "como limpiar y aceitar maquina de coser costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como limpiar y aceitar maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Aceite Singer Máquina de Coser"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1169,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Mantenimiento preventivo",
+    "needleSize": "Desmontar aguja antes de limpiar",
+    "pointType": "Aceite mineral blanco parafínico",
+    "fabricMatch": "Garfio vertical metálico, horizontal y barra de aguja"
+  },
+  "directAnswer": "Para limpiar y aceitar una máquina de coser sin dañarla, desenchúfala primero, retira la aguja, el prensatelas y la placa metálica, y barre la pelusa con un pincel seco (nunca soples aire comprimido dentro del chasis). Aplica únicamente una gota de aceite mineral transparente especial para máquinas de coser en el carril del garfio metálico; las máquinas electrónicas con garfio plástico autolubricado no deben aceitarse sin indicación del manual.",
+  "recommendedProduct": {
+    "badge": "Lubricación segura",
+    "title": "Aceite Singer Original para Máquina de Coser",
+    "subtitle": "Aceite mineral blanco refinado sin resinas ni ácidos que protege piezas metálicas sin manchar la tela",
+    "features": [
+      "Fórmula transparente pura que no se vuelve pegajosa con el tiempo",
+      "Boquilla dosificadora fina para aplicar una sola gota exacta",
+      "Compatible con máquinas mecánicas domésticas, remalladoras y ejes metálicos"
+    ],
+    "queryES": "aceite Singer maquina de coser original",
+    "queryUS": "Singer all purpose sewing machine oil",
+    "ctaLabel": "Ver aceite Singer en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Antes de empezar: qué herramientas usar y qué está prohibido",
+      "level": 2,
+      "paragraphs": [
+        "El mantenimiento casero de una máquina de coser requiere apenas cuatro elementos: un destornillador corto (como el que viene en el cajetín de accesorios), un pincel limpio de cerdas firmes o cepillo de máscara limpio, un paño de microfibra que no suelte pelo y aceite específico transparente para máquinas de coser.",
+        "Igual de importante es saber qué no debes usar jamás. Están totalmente prohibidos el aceite de cocina, la vaselina, la grasa de bicicleta y los espráis multiusos tipo WD-40 (son desengrasantes y disolventes que resecan plásticos y dejan un residuo gomoso que bloquea el garfio). Tampoco uses botes de aire comprimido en espray: la presión empuja la pelusa hacia las placas electrónicas y los engranajes internos inaccesibles, además de poder condensar humedad."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica y física",
+        "text": "Desenchufa siempre la máquina de la corriente antes de acercar un destornillador a la placa de aguja y retira la aguja instalada para no pincharte ni doblarla mientras limpias el garfio."
+      }
+    },
+    {
+      "heading": "Limpieza profunda paso a paso de los dientes y la zona de la canilla",
+      "level": 2,
+      "paragraphs": [
+        "La pelusa de algodón, lana o polar se mezcla con restos microscópicos de aceite formando un fieltro compacto entre los dientes de arrastre y debajo de la caja de bobina. Sigue este orden para dejar la zona inferior impecable:"
+      ],
+      "bullets": [
+        "Quita el prensatelas, retira la aguja y desatornilla los dos tornillos de la placa metálica de aguja.",
+        "Extrae la canilla y saca el portacanillas (en máquinas horizontales levanta la cápsula plástica negra; en máquinas verticales abre las dos pestañas laterales del aro de retención para sacar el garfio).",
+        "Usa el pincel seco (y unas pinzas finas si hay hebras enrolladas) para retirar toda la pelusa entre las hileras de los dientes de arrastre y alrededor del eje inferior.",
+        "Pasa un bastoncillo o paño ligeramente seco para limpiar los restos oscuros de grasa vieja en las pistas metálicas antes de volver a montar todo."
+      ]
+    },
+    {
+      "heading": "Dónde aceitar y dónde NO aceitar según el tipo de máquina",
+      "level": 2,
+      "paragraphs": [
+        "No todas las máquinas de coser se lubrican igual. Las máquinas mecánicas tradicionales con lanzadera vertical metálica necesitan aceite periódico para funcionar suaves y silenciosas, mientras que muchas máquinas electrónicas modernas llevan casquillos sinterizados autolubricados y portacanillas de polímero técnico que no admiten aceite en exceso.",
+        "Consulta esta tabla para saber exactamente cómo actuar según la arquitectura de tu máquina:"
+      ],
+      "table": {
+        "caption": "Guía de lubricación según tipo de máquina de coser doméstica",
+        "headers": [
+          "Tipo de máquina",
+          "Zona que SÍ lleva 1 gota de aceite",
+          "Zona que NO debes aceitar",
+          "Frecuencia recomendada"
+        ],
+        "rows": [
+          [
+            "Mecánica de canilla vertical metálica (Singer Promise, Alfa clásica)",
+            "Carril circular donde gira la media luna del garfio metálico",
+            "Discos de tensión, correa del motor y carcasa plástica",
+            "Cada 8-10 horas de costura o tras limpiar pelusa"
+          ],
+          [
+            "Canilla horizontal rotativa moderna (Brother CS, Singer Heavy Duty)",
+            "Solo punto central bajo el portacanillas si lo indica el manual",
+            "Nunca sobre la cápsula plástica negra ni en los dientes",
+            "Muy espaciado (solo si el manual lo pide)"
+          ],
+          [
+            "Electrónica computarizada (Brother FS/NV, Janome DC)",
+            "Únicamente barra de aguja o garfio si el manual especifica punto",
+            "Placas electrónicas, sensores ópticos y engranajes de nylon",
+            "Según manual (suele ser autolubricada)"
+          ],
+          [
+            "Remalladora (Overlock)",
+            "Barras de áncoras inferiores y barra de aguja metálica",
+            "Cuchillas de corte (solo limpiar) y tensores de hilo",
+            "Cada 10-15 horas de uso intensivo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La regla de la gota única y la prueba en retal",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al aceitar una máquina de coser es echar demasiado aceite pensando que así irá más suave. El exceso de lubricante no mejora la mecánica: escurre hacia la chapa, atrapa el doble de pelusa en media hora y termina manchando de grasa tus próximas prendas claras.",
+        "Aplica literalmente una sola gota en el punto de fricción metálica y gira el volante lateral a mano cinco o seis vueltas completas para que se reparta una película microscópica. Después, vuelve a montar la canilla y la placa, enhebra con un hilo de prueba y cose en zigzag durante veinte segundos sobre un retal viejo de algodón doblado para absorber cualquier residuo antes de tocar tu proyecto real."
+      ]
+    },
+    {
+      "heading": "Señales de que tu máquina necesita limpieza urgente o revisión técnica",
+      "level": 2,
+      "paragraphs": [
+        "Acostúmbrate a limpiar la zona de la canilla cada vez que termines un proyecto grande o tras coser telas muy peludas como franela, borreguito, terciopelo o fieltro. Cuando una máquina empieza a sonar más seca, con un golpeteo metálico agudo en la zona inferior o notas que el arrastre pierde fuerza al avanzar, casi siempre pide una limpieza de dientes y una gota de aceite en el garfio.",
+        "Si tras limpiar y aceitar notas que la máquina sigue haciendo ruido fuerte de rozamiento, salta puntadas de forma constante o el volante va duro incluso sin hilo, no intentes desmontar la carcasa exterior para lubricar engranajes internos por tu cuenta: en ese punto conviene llevarla a un servicio técnico para un ajuste de sincronización."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite 3 en 1 o WD-40 en mi máquina de coser?",
+      "answer": "No. El WD-40 es un disolvente aflojatodo, no un lubricante duradero para precisión textil; al evaporarse deja las piezas secas y puede dañar piezas plásticas internas. Usa exclusivamente aceite mineral blanco transparente etiquetado para máquinas de coser."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar la pelusa de la canilla?",
+      "answer": "Lo ideal es pasar el pincel cada 3 o 4 bobinas consumidas, o inmediatamente después de coser tejidos que sueltan mucha fibra como franela, toalla, polar o lino rústico. Tardarás dos minutos y evitarás la mayoría de atascos."
+    },
+    {
+      "question": "¿Por qué no debo soplar con la boca ni usar aire comprimido?",
+      "answer": "Soplar con la boca introduce humedad de la saliva sobre piezas metálicas propensas a oxidarse, y el aire comprimido en aerosol empuja la pelusa hacia el interior del chasis donde se mezcla con la grasa de los engranajes."
+    },
+    {
+      "question": "¿Las máquinas Singer Heavy Duty o Brother modernas se aceitan?",
+      "answer": "Llevan casquillos autolubricados en su interior, por lo que no necesitan aceite frecuente en todo el chasis. Solo debes limpiar a fondo la pelusa bajo la cápsula de la canilla y aplicar una gota ocasional únicamente en los puntos exactos que marque su manual de usuario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

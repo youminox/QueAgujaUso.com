@@ -1,0 +1,157 @@
+{
+  "id": 79,
+  "slug": "diferencia-overlock-3-hilos-4-hilos-y-repulgo-enrollado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Overlock de 3 Hilos, 4 Hilos y Repulgo Enrollado: Cuándo Usar Cada Uno",
+  "metaDescription": "Guía práctica sobre diferencia overlock 3 hilos 4 hilos repulgo: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "diferencia overlock 3 hilos 4 hilos repulgo",
+  "secondaryKeywords": [
+    "diferencia overlock 3 hilos 4 hilos repulgo guia",
+    "diferencia overlock 3 hilos 4 hilos repulgo paso a paso",
+    "diferencia overlock 3 hilos 4 hilos repulgo costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"diferencia overlock 3 hilos 4 hilos repulgo\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Brother M343D"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H / ELx705",
+    "needleSize": "75/11 a 90/14",
+    "pointType": "Universal, Stretch o Jersey",
+    "fabricMatch": "Camisetas, sobrehilado plano, volantes y gasas"
+  },
+  "directAnswer": "En una remalladora overlock doméstica, usa 4 hilos (2 agujas y 2 áncoras) para unir y rematar a la vez prendas de punto o tejidos que soportan tensión; usa 3 hilos (1 aguja y 2 áncoras) únicamente para sobrehilar bordes individuales de telas planas sin deshilacharse; y usa el repulgo enrollado de 3 hilos (con aguja derecha y sin dedo de puntada) para acabados finos en volantes, pañuelos y gasas.",
+  "recommendedProduct": {
+    "badge": "Remalladora ideal",
+    "title": "Brother M343D (3 y 4 hilos con repulgo rápido)",
+    "subtitle": "Remalladora compacta con brazo libre y cambio a repulgo sin cambiar la placa",
+    "features": [
+      "Permite pasar de 4 hilos a 3 hilos y repulgo en un par de minutos",
+      "Usa agujas domésticas estándar 130/705 H",
+      "Transporte diferencial regulable para punto y gasa"
+    ],
+    "queryES": "Brother M343D remalladora overlock",
+    "queryUS": "Brother 1034D serger",
+    "ctaLabel": "Ver Brother M343D en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Overlock de 4 hilos: la costura de seguridad para confeccionar ropa",
+      "level": 2,
+      "paragraphs": [
+        "La configuración de 4 hilos utiliza las dos agujas (izquierda y derecha) junto con el áncora superior y el áncora inferior. La aguja izquierda aporta una línea recta de refuerzo paralela al borde mientras el resto de hilos envuelve el margen cortado por la cuchilla.",
+        "Es la puntada protagonista para unir directamente piezas de camiseta, sudadera, mallas deportivas, ropa de bebé o pijamas sin necesidad de pasar primero por la máquina de coser plana. Al estirarse el tejido, las cuatro hebras ceden juntas sin reventar."
+      ]
+    },
+    {
+      "heading": "Overlock de 3 hilos: sobrehilado limpio sin añadir volumen",
+      "level": 2,
+      "paragraphs": [
+        "Cuando quitas una de las dos agujas pasas a trabajar con 3 hilos (1 aguja + 2 áncoras). Esta puntada no tiene línea de refuerzo paralela y no debe usarse para unir costuras principales que vayan a soportar tirantez (como el tiro de un pantalón o la sisa de una chaqueta), porque al abrir la costura se verían los hilos entre las capas.",
+        "Su función exacta es sobrehilar bordes individuales de tejidos planos (algodón, lino, sarga, tela de chaqueta) que luego vas a unir con puntada recta en tu máquina normal, logrando márgenes abiertos y planchados con poco grosor. Según qué aguja dejes puesta, obtienes un sobrehilado ancho (solo aguja izquierda, ideal para lino o telas que se deshilachan mucho) o estrecho (solo aguja derecha, ideal para telas finas)."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa de configuraciones overlock y tensiones orientativas",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar entre 4 hilos, 3 hilos ancho, 3 hilos estrecho y repulgo enrollado lleva apenas dos minutos una vez sabes qué aguja retirar y cómo ajustar el largo de puntada.",
+        "Ten a mano esta tabla de configuración rápida:"
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre overlock de 4 hilos, 3 hilos y repulgo enrollado",
+        "headers": [
+          "Puntada overlock",
+          "Agujas montadas",
+          "Largo / Dedo puntada",
+          "Aplicación principal"
+        ],
+        "rows": [
+          [
+            "4 hilos (seguridad elástica)",
+            "Izquierda + Derecha",
+            "2,5 - 3,0 mm / Con dedo",
+            "Unir y rematar punto, licra y sudadera"
+          ],
+          [
+            "3 hilos ancho (~5-6 mm)",
+            "Solo Izquierda",
+            "2,5 - 3,0 mm / Con dedo",
+            "Sobrehilar telas medias o que deshilachan mucho"
+          ],
+          [
+            "3 hilos estrecho (~3-4 mm)",
+            "Solo Derecha",
+            "2,0 - 2,5 mm / Con dedo",
+            "Sobrehilar telas finas y hacer falsos repulgos"
+          ],
+          [
+            "Repulgo enrollado (3 hilos)",
+            "Solo Derecha",
+            "1,0 - 1,5 mm / Sin dedo (R)",
+            "Volantes, gasas, pañuelos y servilletas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué es el repulgo enrollado y cómo configurarlo sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "El repulgo enrollado (rolled hem) transforma el borde de una tela fina en un cordoncillo redondeado y pulido, muy habitual en bajos de vestidos de fiesta, volantes de flamenco, bufandas de gasa y servilletas de lino. Para conseguirlo, la remalladora dobla ligeramente el borde cortado hacia el revés mientras el áncora superior envuelve por completo ese borde.",
+        "Para pasar de overlock normal a repulgo enrollado sigue estos cuatro pasos:"
+      ],
+      "bullets": [
+        "Retira la aguja izquierda (y su hilo) dejando únicamente la aguja derecha montada.",
+        "Extrae el dedo de puntada de la placa de aguja (o desliza la palanca hacia la letra 'R', según el modelo de tu máquina).",
+        "Acorta el largo de puntada al mínimo (entre 1,0 y 1,5 mm) para que las lazadas queden tupidas cubriendo la tela.",
+        "Sube la tensión del áncora inferior (por ejemplo de 4 a 6 o 7) y baja ligeramente la del áncora superior si hace falta, para que el hilo tire del borde y lo enrolle hacia abajo."
+      ],
+      "callout": {
+        "label": "Truco para un repulgo con efecto volante (lechuga)",
+        "text": "Si quieres un bajo ondulado decorativo en tul, gasa o punto fino de camiseta, ajusta el repulgo enrollado pero baja el transporte diferencial a 0,7 mientras estiras suavemente la tela por delante y por detrás del prensatelas."
+      }
+    },
+    {
+      "heading": "Consejo rápido al quitar una aguja de la remalladora",
+      "level": 2,
+      "paragraphs": [
+        "Cuando retires la aguja izquierda para hacer 3 hilos o repulgo, vuelve a apretar suavemente su tornillo de sujeción aunque no haya aguja dentro. Con la vibración de la máquina a 1.300 puntadas por minuto, un tornillo dejado flojo puede soltarse y perderse dentro del compartimento de las áncoras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo unir las costuras de una camiseta usando solo 3 hilos?",
+      "answer": "No es recomendable para costuras que soporten tensión. La puntada de 3 hilos no lleva línea recta de seguridad paralela y tiende a abrirse un poco mostrando el hilo cuando la tela se estira; para unir prendas de punto usa siempre 4 hilos."
+    },
+    {
+      "question": "¿Qué hilo queda mejor para hacer un repulgo enrollado tupido?",
+      "answer": "Si buscas un cordoncillo muy cubriente donde no se vea el borde de la tela, monta hilo texturizado (espumado) en el áncora superior y poliéster normal en la aguja derecha y el áncora inferior."
+    },
+    {
+      "question": "¿Por qué al quitar una aguja se me suelta la cadena de hilo?",
+      "answer": "Asegúrate de haber retirado también el hilo correspondiente a esa aguja desde el cono hasta arriba; si dejas el hilo suelto colgando por las guías puede enredarse con el otro hilo y bloquear la formación de la cadeneta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

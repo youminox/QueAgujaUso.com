@@ -1,0 +1,162 @@
+{
+  "id": 65,
+  "slug": "por-que-la-maquina-de-coser-no-arrastra-o-avanza-la-tela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Por Qué la Máquina de Coser No Arrastra la Tela y Cómo Arreglarlo",
+  "metaDescription": "Guía práctica sobre maquina de coser no avanza la tela solucion: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "maquina de coser no avanza la tela solucion",
+  "secondaryKeywords": [
+    "maquina de coser no avanza la tela solucion guia",
+    "maquina de coser no avanza la tela solucion paso a paso",
+    "maquina de coser no avanza la tela solucion costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"maquina de coser no avanza la tela solucion\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Even Feed Walking Foot"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1325,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (HAx1)",
+    "needleSize": "70/10 a 100/16 según tejido",
+    "pointType": "Universal, Stretch, Microtex o Jeans según material",
+    "fabricMatch": "Telas finas, punto elástico, polipiel, guata y costuras gruesas"
+  },
+  "directAnswer": "Cuando la máquina de coser no avanza la tela, el problema suele deberse a cuatro causas inmediatas: el selector de longitud de puntada está en cero, los dientes de arrastre están bajados (modo bordado libre), hay pelusa compactada bajo la placa de aguja que impide subir los dientes, o la presión y fricción del prensatelas frenan tejidos complicados como polipiel, gasa o múltiples capas.",
+  "recommendedProduct": {
+    "badge": "Solución mecánica para telas difíciles",
+    "title": "Prensatelas de Doble Arrastre (Singer Even Feed / Walking Foot)",
+    "subtitle": "Añade dientes superiores sincronizados con la barra de aguja para arrastrar sin patinar capas gruesas, terciopelo, polipiel o acolchados",
+    "features": [
+      "Compatible con la mayoría de máquinas de caña baja (Singer, Brother, Janome, Alfa, Elna)",
+      "Evita que la capa superior se desplace o forme arrugas respecto a la inferior",
+      "Imprescindible para guata, telas resbaladizas, cuadros casados y costuras gruesas"
+    ],
+    "queryES": "prensatelas doble arrastre caña baja maquina de coser",
+    "queryUS": "Singer Even Feed Walking Foot low shank",
+    "ctaLabel": "Ver prensatelas de doble arrastre en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Comprobaciones rápidas: los 3 despistes que bloquean el arrastre",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar nada ni llevar la máquina al servicio técnico, revisa los controles básicos que se mueven sin darnos cuenta al limpiar o guardar la máquina. Más de la mitad de las consultas por falta de avance se resuelven en treinta segundos mirando el dial de puntada y la palanca trasera de los dientes.",
+        "Si acabas de hacer un remate, un ojal o costura libre de acolchado, es muy frecuente dejar el largo de puntada en 0 o haber bajado los dientes de arrastre (feed dogs). En ambos casos la aguja sube y baja clavándose siempre en el mismo agujero, lo que además forma un nudo de hilo enorme en la canilla/bobina."
+      ],
+      "bullets": [
+        "Selector de largo de puntada en 0: gíralo entre 2,5 mm y 3 mm para costura estándar.",
+        "Dientes de arrastre bajados: localiza la palanca en la parte trasera o lateral del brazo libre y vuelve a subirlos; después gira el volante hacia ti una vuelta completa para que engranen.",
+        "Modo ojal o botón activo: verifica que no tienes seleccionado el paso de remate o el símbolo de ojal sin haber bajado la palanca de tope.",
+        "Prensatelas mal bajado: si la palanca trasera del pie está arriba, los discos de tensión quedan abiertos y la tela no tiene presión contra los dientes."
+      ]
+    },
+    {
+      "heading": "Pelusa compactada bajo la placa de aguja: el enemigo silencioso",
+      "level": 2,
+      "paragraphs": [
+        "Si los dientes están arriba y el largo de puntada en 3 mm, pero al tocarlos con el dedo apenas sobresalen medio milímetro de la placa metálica, el culpable casi seguro es la suciedad acumulada. Cada vez que coses algodón, polar, toalla o pana, las microfibras se mezclan con el aceite del garfio y forman una masa dura justo debajo de las ranuras de los dientes.",
+        "Esa capa compacta impide que el mecanismo alcance su altura máxima en cada ciclo de avance. Para solucionarlo, apaga y desenchufa la máquina, retira la aguja y el prensatelas, desatornilla la placa de aguja y limpia entre los dientes con un pincel seco y unas pinzas finas. Nunca soples con aire comprimido hacia dentro porque empujarás la pelusa hacia los engranajes internos."
+      ],
+      "callout": {
+        "label": "Prueba táctil de altura",
+        "text": "Gira el volante manualmente hacia ti y observa los dientes de arrastre de perfil. En su punto más alto deben sobresalir aproximadamente 1 mm por encima de la placa metálica y moverse hacia atrás con firmeza. Si quedan al ras, limpia las ranuras o revisa si el mecanismo de descenso está atascado."
+      }
+    },
+    {
+      "heading": "Diagnóstico técnico según el síntoma y tipo de tejido",
+      "level": 2,
+      "paragraphs": [
+        "No todas las faltas de avance tienen origen mecánico dentro de la máquina; muchas veces el sistema de arrastre funciona bien, pero la fricción del material o el grosor de la costura superan la capacidad del prensatelas estándar.",
+        "La siguiente tabla resume cómo identificar el problema exacto según lo que ocurre bajo el pie y qué ajuste aplicar de inmediato en tu taller."
+      ],
+      "table": {
+        "caption": "Tabla de diagnóstico y solución cuando la máquina de coser no avanza la tela",
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "La aguja cose siempre en el mismo sitio y hace bola abajo",
+            "Largo de puntada en 0 o dientes de arrastre bajados",
+            "Pon el largo entre 2,5 y 3,5 mm, sube los dientes y gira el volante una vuelta"
+          ],
+          [
+            "La tela fina (seda, gasa) se hunde dentro del agujero de la placa",
+            "Agujero de placa ancho, aguja gruesa o poca sujeción inicial",
+            "Usa aguja Microtex 60/8 o 70/10, placa de puntada recta y papel de seda debajo"
+          ],
+          [
+            "El pie metálico se queda pegado y no desliza sobre polipiel o vinilo",
+            "Alta fricción entre el metal del prensatelas y el recubrimiento plástico",
+            "Cambia a prensatelas de teflón/rodillo o pega cinta mate bajo el pie"
+          ],
+          [
+            "Se frena justo al subir un bajo grueso de vaquero o jean",
+            "Prensatelas inclinado hacia atrás, los dientes traseros pierden contacto",
+            "Coloca un nivelador de altura o cartón doblado detrás del pie para nivelarlo"
+          ],
+          [
+            "La capa superior avanza más lento que la inferior en polar o acolchado",
+            "Arrastre único inferior sin tracción arriba",
+            "Monta un prensatelas de doble arrastre (walking foot) y alivia la presión"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo ajustar la presión del prensatelas y evitar atascos en telas difíciles",
+      "level": 2,
+      "paragraphs": [
+        "La presión del prensatelas determina cuánta fuerza ejerce el pie metálico contra los dientes de arrastre. Si coses tejidos muy elásticos o esponjosos (licra, punto, polar o minky) con demasiada presión, el pie estira y aplasta la tela contra las ranuras de la placa hasta bloquear el avance.",
+        "En máquinas que disponen de dial de presión superior (habitualmente numerado del 1 al 5 o con un tornillo regulador), reduce la presión al coser telas gruesas, elásticas o con pelo, y auméntala ligeramente en popelín fino o lino plano para que los dientes muerdan con seguridad. Si tu máquina no tiene regulador de presión, compensa alargando la puntada a 3,2 mm y usando un prensatelas de doble arrastre."
+      ]
+    },
+    {
+      "heading": "Cuándo hay una avería interna de transmisión o engranajes",
+      "level": 2,
+      "paragraphs": [
+        "Si tras comprobar el largo de puntada, subir la palanca, limpiar la placa y probar con una tela normal de algodón los dientes siguen sin moverse hacia adelante y atrás (o solo suben pero no retroceden), existe un problema mecánico interno. En máquinas antiguas puede haberse soltado la correa de transmisión inferior o aflojado el tornillo de la leva de arrastre.",
+        "En máquinas domésticas modernas con engranajes de nylon, forzar una tela tirando de ella con la mano mientras la aguja está clavada puede partir un diente del piñón que sincroniza los dientes de arrastre. En ese caso, evita tirar del tejido al coser y acude a un técnico para sustituir el engranaje y recalibrar el sincronismo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la máquina cose en el mismo sitio sin mover la tela?",
+      "answer": "En la gran mayoría de ocasiones se debe a que el selector de longitud de puntada está en 0 o a que los dientes de arrastre quedaron bajados tras hacer un ojal o bordado libre. Súbelos con la palanca trasera y gira el volante una vuelta completa hacia ti."
+    },
+    {
+      "question": "¿Es bueno tirar de la tela con la mano cuando no avanza?",
+      "answer": "No. Tirar con fuerza desde atrás mientras la aguja está dentro del tejido dobla la barra de aguja, rompe la punta contra la placa metálica y puede desajustar o partir los engranajes internos del sistema de arrastre."
+    },
+    {
+      "question": "¿Cómo coser el inicio de una tela muy fina para que no se la trague la máquina?",
+      "answer": "Empieza a coser a un centímetro del borde con puntada corta o coloca un trozo pequeño de papel de seda o estabilizador hidrosoluble debajo del inicio de la costura; una vez terminada la costura, retiras el papel rasgándolo con suavidad."
+    },
+    {
+      "question": "¿Qué hago si los dientes de arrastre no suben al mover la palanca?",
+      "answer": "Después de mover la palanca a la posición de dientes arriba, muchas máquinas necesitan completar un giro completo del volante hacia ti para que el muelle vuelva a engranar el bloque de arrastre. Si aun así no suben, limpia la pelusa acumulada debajo de la placa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

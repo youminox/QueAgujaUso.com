@@ -1,0 +1,158 @@
+{
+  "id": 34,
+  "slug": "que-aguja-usar-para-coser-jean-mezclilla-y-vaqueros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Qué Aguja Usar para Coser Jean, Mezclilla y Dobladillos Gruesos",
+  "metaDescription": "Guía práctica sobre que aguja usar para coser jean mezclilla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "que aguja usar para coser jean mezclilla",
+  "secondaryKeywords": [
+    "que aguja usar para coser jean mezclilla guia",
+    "que aguja usar para coser jean mezclilla paso a paso",
+    "que aguja usar para coser jean mezclilla costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"que aguja usar para coser jean mezclilla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Jeans 130/705 H-J 100/16"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-J (Jeans/Denim)",
+    "needleSize": "90/14, 100/16 o 110/18",
+    "pointType": "Punta aguda media + caña reforzada",
+    "fabricMatch": "Mezclilla, vaquero rígido, vaquero elástico y loneta"
+  },
+  "directAnswer": "Para coser jean o mezclilla en máquina doméstica debes usar una aguja específica Jeans / Denim (sistema 130/705 H-J) en calibre 90/14 para vaquero fino o elástico, 100/16 para pantalón vaquero estándar y 110/18 para dobladillos gruesos y costuras triples. Su caña reforzada evita que la aguja se doble al penetrar la sarga tupida y previene saltos de puntada y roturas.",
+  "recommendedProduct": {
+    "badge": "Aguja recomendada",
+    "title": "Schmetz Jeans 130/705 H-J (Surtido 90/14 - 110/18)",
+    "subtitle": "Blíster con caña reforzada y banda azul para mezclilla, sarga y loneta gruesa",
+    "features": [
+      "Vástago reforzado que reduce la flexión en cruces de costura",
+      "Punta aguda de penetración limpia entre hilos de sarga",
+      "Compatible con cualquier máquina doméstica Singer, Brother, Alfa o Janome"
+    ],
+    "queryES": "Schmetz Jeans 130 705 H-J 100 16 agujas",
+    "queryUS": "Schmetz Jeans Denim 130 705 H-J needles",
+    "ctaLabel": "Ver agujas Schmetz Jeans en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué una aguja Universal se rompe o salta puntadas al coser vaqueros",
+      "level": 2,
+      "paragraphs": [
+        "La mezclilla o tela vaquera se teje en ligamento de sarga muy apretado con hilos de algodón gruesos y retorcidos. Cuando intentas perforarla con una aguja Universal 80/12 estándar, el vástago fino se flexiona ligeramente al encontrar resistencia. Esa desviación de apenas unas décimas de milímetro hace que la punta golpee la placa de aguja —partiéndose de inmediato— o que el garfio inferior no atrape el lazo del hilo superior.",
+        "Las agujas Jeans (130/705 H-J, identificadas con banda azul en Schmetz) incorporan una caña cónica más rígida, un ojo ligeramente más ancho para alojar hilo grueso y una punta aguda modificada que separa la trama densa sin desviar la trayectoria vertical."
+      ]
+    },
+    {
+      "heading": "Tabla de calibres exactos según el peso del jean y número de capas",
+      "level": 2,
+      "paragraphs": [
+        "No todos los pantalones vaqueros tienen el mismo grosor. Un vaquero ligero de verano o con alto porcentaje de elastano exige un calibre distinto al de un jean clásico de 14 onzas o una cazadora con costuras sobrecargadas.",
+        "Utiliza esta tabla de referencia para combinar el grosor de aguja 130/705 H-J con el largo de puntada y el hilo adecuados:"
+      ],
+      "table": {
+        "caption": "Guía de agujas, hilos y largo de puntada para coser mezclilla y vaqueros",
+        "headers": [
+          "Tipo de proyecto vaquero",
+          "Calibre aguja H-J",
+          "Largo de puntada",
+          "Hilo recomendado"
+        ],
+        "rows": [
+          [
+            "Camisa vaquera o denim fino (6-8 oz)",
+            "90/14",
+            "2,8 - 3,0 mm",
+            "Poliéster estándar 50 o 40"
+          ],
+          [
+            "Vaquero elástico (con 2-5 % elastano)",
+            "90/14 Jeans o Stretch",
+            "2,8 - 3,2 mm",
+            "Poliéster estándar en aguja y canilla"
+          ],
+          [
+            "Pantalón vaquero medio (10-12 oz)",
+            "100/16",
+            "3,0 - 3,5 mm",
+            "Poliéster resistente 30-40 arriba / 50 abajo"
+          ],
+          [
+            "Dobladillo doblado y cruces gruesos (14 oz)",
+            "100/16 o 110/18",
+            "3,5 - 4,0 mm",
+            "Hilo de pespunte (Topstitch) arriba / 50 abajo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué aguja usar si el pantalón es vaquero elástico (stretch)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos vaqueros actuales combinan algodón con un 2 % a 5 % de elastano o lycra. Si usas una aguja Jeans 100/16 muy gruesa en un denim elástico fino, puedes cortar las fibras de goma y provocar que aparezcan pequeños hilos blancos elásticos asomando junto a la costura tras el primer lavado.",
+        "En vaqueros elásticos finos o medios funciona mejor una aguja Jeans 90/14 nueva o, si notas saltos de puntada por la elasticidad del tejido, una aguja Stretch 90/14 (punta de bola media) combinada con un largo de puntada de 3 mm para que la costura acompañe el movimiento sin reventar."
+      ]
+    },
+    {
+      "heading": "Ajustes clave de máquina y trucos para cruzar los bajos gruesos",
+      "level": 2,
+      "paragraphs": [
+        "El momento crítico al coger el bajo de un pantalón vaquero no es la parte plana de la pernera, sino el cruce lateral donde se juntan hasta seis u ocho capas de tela doblada. Cuando el prensatelas sube ese escalón, queda inclinado hacia atrás, pierde tracción sobre los dientes y la aguja entra en ángulo.",
+        "Para superar esos resaltes sin partir ni una aguja, aplica estos cuatro pasos en tu máquina:"
+      ],
+      "bullets": [
+        "Alarga la puntada a 3,5 o 4,0 mm para que la tela avance con menos resistencia y el pespunte luzca profesional.",
+        "Aplana el cruce lateral golpeando suavemente el doblez con un martillo de madera o maza antes de coser.",
+        "Coloca una cuña niveladora (o un trozo de cartón doblado del mismo grosor) detrás del talón del prensatelas al llegar al bulto para mantener el pie horizontal.",
+        "Gira el volante lateral manualmente durante las tres o cuatro puntadas del cruce más grueso en lugar de pisar el pedal a fondo."
+      ],
+      "callout": {
+        "label": "Consejo de taller sobre hilo grueso",
+        "text": "Si quieres hacer pespuntes vistos en color tabaco o mostaza con hilo grueso de torzal (Topstitch), pon ese hilo únicamente en la aguja superior y deja poliéster normal de grosor 50 en la canilla inferior. Las máquinas domésticas no están diseñadas para pasar hilo grueso por el muelle del portacanillas."
+      }
+    },
+    {
+      "heading": "Cuándo cambiar la aguja al trabajar con mezclilla",
+      "level": 2,
+      "paragraphs": [
+        "La mezclilla desgasta la punta de la aguja mucho más rápido que el popelín o el lino debido a la densidad del algodón teñido con índigo. Una aguja desgastada produce un sonido sordo y seco (como un golpe en cartón) al perforar la tela y puede empezar a deshilachar el hilo superior en el ojo.",
+        "Como norma práctica, sustituye la aguja Jeans después de confeccionar un pantalón completo o tras realizar tres o cuatro arreglos de bajos con cruces gruesos. Desechar una aguja gastada a tiempo es mucho más barato que reajustar el garfio de tu máquina tras un choque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo coser un vaquero con aguja Universal 90/14 si no tengo aguja Jeans?",
+      "answer": "En mezclilla fina o media de dos capas puede sacarte de un apuro si avanzas despacio, pero en dobladillos doblados de 6 capas una Universal 90/14 tiende a doblarse y partirse. La aguja Jeans 100/16 tiene una caña reforzada pensada justo para esa presión."
+    },
+    {
+      "question": "¿Qué diferencia hay entre aguja Jeans 100/16 y 110/18?",
+      "answer": "La 100/16 mide 1,00 mm de diámetro y sirve para la mayoría de pantalones vaqueros estándar e hilo medio o grueso. La 110/18 mide 1,10 mm, ofrece mayor rigidez en vaqueros de 14 onzas o múltiples capas y tiene un ojo más amplio para hilo de pespunte grueso."
+    },
+    {
+      "question": "¿Qué tensión superior pongo para coser jean en mi máquina?",
+      "answer": "Parte de tu tensión estándar (habitualmente entre 4 y 5). Si usas hilo grueso de pespunte en la aguja superior con hilo normal en la canilla, probablemente debas subir la tensión superior medio punto o un punto (hacia 5,5 o 6) para que el nudo quede centrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

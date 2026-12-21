@@ -1,0 +1,162 @@
+{
+  "id": 121,
+  "slug": "por-que-nunca-cortar-papel-con-tijeras-de-tela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Por Qué Cortar Papel o Entretela Arruina el Filo de tus Tijeras",
+  "metaDescription": "Guía práctica sobre por que no cortar papel con tijeras de tela: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "por que no cortar papel con tijeras de tela",
+  "secondaryKeywords": [
+    "por que no cortar papel con tijeras de tela guia",
+    "por que no cortar papel con tijeras de tela paso a paso",
+    "por que no cortar papel con tijeras de tela costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"por que no cortar papel con tijeras de tela\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Fiskars Classic 21 cm"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1062,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Tijeras de sastre 21 - 25 cm",
+    "needleSize": "Ángulo de bisel fino 30 - 35°",
+    "pointType": "Acero forjado / inoxidable textil",
+    "fabricMatch": "Uso exclusivo tela (separar tijera de papel)"
+  },
+  "directAnswer": "Cortar papel, cartulina o entretela con tus tijeras de tela arruina el filo porque la pulpa de papel contiene fibras minerales abrasivas (sílice y cargas de caolín) que crean microdientes en el bisel fino del acero textil. Aunque el papel parezca blando, redondea el ángulo de corte en pocas pasadas, haciendo que la tijera luego mastique o resbale sobre gasa, seda y punto fino.",
+  "recommendedProduct": {
+    "badge": "Separación de taller",
+    "title": "Tijeras de Costura Fiskars Classic 21 cm (Mango Naranja)",
+    "subtitle": "Tijeras textiles ergonómicas de acero inoxidable para reservar exclusivamente al corte de tela",
+    "features": [
+      "Hojas largas y afiladas de acero sueco inoxidable para cortes limpios hasta la punta",
+      "Tornillo central regulable que permite ajustar la tensión entre ambas hojas",
+      "Mango naranja inconfundible para identificarlas al instante y prohibir su uso en papel"
+    ],
+    "queryES": "Fiskars Classic 21 cm tijeras costura",
+    "queryUS": "Fiskars Classic 8 inch sewing scissors",
+    "ctaLabel": "Ver tijeras Fiskars Classic en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué ocurre realmente en el metal cuando cortas papel",
+      "level": 2,
+      "paragraphs": [
+        "La advertencia clásica de cualquier modista —no toques mis tijeras de tela para cortar papel— no es una manía estética, sino metalurgia pura. Las tijeras de costura están afiladas con un bisel mucho más agudo y delicado que unas tijeras de oficina, pensado para seccionar hilos flexibles de algodón, lana o poliéster sin empujarlos hacia delante.",
+        "El papel moderno (incluidos folios de impresora, cartulinas de patrón y papel kraft) se fabrica con celulosa prensada mezclada con blanqueadores y cargas minerales microscópicas como carbonato cálcico, caolín y trazas de sílice. Al cerrar las hojas sobre ese material denso, esas partículas actúan como una lija fina que aplana la cresta del filo y abre diminutas muescas invisibles al ojo."
+      ]
+    },
+    {
+      "heading": "Por qué la entretela y los plásticos también castigan el filo",
+      "level": 2,
+      "paragraphs": [
+        "No solo el papel daña unas buenas tijeras de sastre. En el taller hay otros materiales cotidianos que desgastan el acero mucho más rápido que el algodón o el lino:",
+        "Identifica qué materiales conviene cortar con unas tijeras secundarias de batalla:"
+      ],
+      "bullets": [
+        "Papel de patrón, papel manila y cartulina de moldes: provocan desgaste abrasivo inmediato.",
+        "Entretelas rígidas de papel o estabilizadores con cola (Tear-Away / Decovil): el adhesivo termofusible ensucia el filo y las fibras sintéticas densas desafilan la punta.",
+        "Cremalleras de nailon, cintas reflectantes y velcro rígido: pueden mellar el acero si muerdes un diente o una zona dura.",
+        "Lanas muy gruesas con fibra sintética y fieltro acrílico: aceleran el desgaste normal, por lo que conviene limpiar las hojas tras usarlas."
+      ]
+    },
+    {
+      "heading": "Tabla de separación de tijeras recomendada en el taller",
+      "level": 2,
+      "paragraphs": [
+        "La forma más sencilla de alargar diez años el filo de tus tijeras principales es asignar una herramienta distinta a cada familia de materiales con un código visual claro.",
+        "Organiza tu mesa siguiendo este esquema:"
+      ],
+      "table": {
+        "caption": "Guía de uso de tijeras por material para proteger el filo textil",
+        "headers": [
+          "Material a cortar",
+          "Tijera recomendada",
+          "Motivo técnico",
+          "Frecuencia de limpieza"
+        ],
+        "rows": [
+          [
+            "Algodón, lino, seda, gasa y punto",
+            "Tijera de sastre / costura exclusiva",
+            "Exige bisel fino intacto hasta la punta",
+            "Pasar paño seco tras cada proyecto"
+          ],
+          [
+            "Papel de patrón y cartulina",
+            "Tijera escolar o de oficina",
+            "Soporta cargas minerales sin remordimientos",
+            "Mínima"
+          ],
+          [
+            "Entretela termoadhesiva y estabilizador",
+            "Tijera multiusos secundaria",
+            "Evita restos de pegamento en hoja buena",
+            "Limpiar con alcohol si acumula cola"
+          ],
+          [
+            "Cremalleras, gomas gruesas y plástico",
+            "Tijera robusta de taller / cocina",
+            "Evita mellas por impacto en dientes duros",
+            "Revisar tornillo central"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo comprobar si tus tijeras ya están dañadas y qué hacer",
+      "level": 2,
+      "paragraphs": [
+        "¿Sospechas que alguien usó tus tijeras buenas para abrir un paquete o recortar un patrón? Haz la prueba de la seda o el retal húmedo: intenta cortar una tira de gasa, forro de acetato o algodón fino usando únicamente el último centímetro de la punta sin apretar las hojas lateralmente. Si la tela se dobla entre las hojas en lugar de cortarse limpia, el filo está redondeado.",
+        "En ese caso, no uses nunca esos afiladores baratos en forma de V con piedras de carburo de tungsteno que venden para cuchillos de cocina: arrancan metal de forma irregular y destrozan la geometría de una tijera de sastre. Si son tijeras forjadas de calidad (como Kai, Gingher, 3 Claveles o Fiskars), llévalas a un afilador profesional de cuchillería indicando que son tijeras textiles."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Ata un lazo de tela llamativo en el mango de tus tijeras exclusivas de tela y guarda unas tijeras baratas de papel justo al lado del rollo de papel manila. Cuando la tijera de papel está más a mano, nadie coge la buena por descuido."
+      }
+    },
+    {
+      "heading": "Mantenimiento básico semanal para tijeras de costura",
+      "level": 2,
+      "paragraphs": [
+        "Además de no cortar papel, dos gestos sencillos mantienen la suavidad de corte durante años. Primero, retira con un paño seco la pelusa que se acumula junto al tornillo central después de cortar franela, felpa o polar; la pelusa seca separa ligeramente las hojas y provoca que mastiquen en la punta.",
+        "Segundo, aplica una vez al trimestre una gota mínima de aceite de máquina de coser en el eje del tornillo, abre y cierra diez veces y limpia el exceso con papel absorbente para no manchar las telas claras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De verdad se estropean unas tijeras de tela por cortar papel una sola vez?",
+      "answer": "Un par de cortes puntuales en folio no las inutilizan al instante en algodón grueso, pero sí crean microdesgaste en la zona central del filo que notarás enseguida si intentas cortar seda, gasa o licra fina. Si ocurre de forma repetida, perderán el filo por completo."
+    },
+    {
+      "question": "¿Sirve el truco de cortar papel de aluminio para afilar las tijeras?",
+      "answer": "No. Cortar papel de aluminio no afila el bisel de acero; en el mejor de los casos limpia algo de óxido superficial o rebaba suelta, pero en tijeras de costura de precisión puede rayar el pulido interior y empeorar el corte en telas delicadas."
+    },
+    {
+      "question": "¿Puedo cortar papel y tela a la vez cuando recorto un patrón con alfileres?",
+      "answer": "Lo recomendable es recortar primero el patrón de papel con tijeras de oficina, fijarlo sobre la tela con pesas o alfileres y cortar únicamente la tela con tus tijeras textiles rodeando el borde del papel sin morderlo."
+    },
+    {
+      "question": "¿Qué hago si corté entretela termoadhesiva y la hoja quedó pegajosa?",
+      "answer": "Limpia las hojas de acero con un algodón humedecido en alcohol isopropílico o un poco de quitaesmalte sin acetona hasta eliminar por completo el residuo de cola, seca bien con un paño limpio y no intentes raspar el metal con cuchillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 77,
+  "slug": "tabla-largo-y-ancho-de-puntada-segun-grosor-de-tela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Qué Largo y Ancho de Puntada Usar Según Cada Tela (Tabla mm)",
+  "metaDescription": "Guía práctica sobre largo y ancho de puntada segun tela tabla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "largo y ancho de puntada segun tela tabla",
+  "secondaryKeywords": [
+    "largo y ancho de puntada segun tela tabla guia",
+    "largo y ancho de puntada segun tela tabla paso a paso",
+    "largo y ancho de puntada segun tela tabla costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"largo y ancho de puntada segun tela tabla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 80/12"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 948,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "60/8 a 110/18",
+    "pointType": "Ajuste en milímetros (mm)",
+    "fabricMatch": "Desde gasa y punto hasta vaquero y polipiel"
+  },
+  "directAnswer": "El largo estándar de puntada recta para tejidos medios (algodón, lino, popelín) es de 2,5 mm. Usa puntadas más cortas (1,5 a 2,0 mm) en telas muy finas como gasa o seda y al coser curvas cerradas; sube a 3,0 o 3,5 mm en vaquero, loneta, polipiel y pespuntes vistos, y a 4,0 mm o más para hilvanar o fruncir. El ancho en puntada recta debe estar en 0 mm.",
+  "recommendedProduct": {
+    "badge": "Complemento básico",
+    "title": "Schmetz Universal 130/705 H Surtido (70/10 - 100/16)",
+    "subtitle": "El largo de puntada correcto siempre va de la mano con el calibre de aguja adecuado",
+    "features": [
+      "Incluye calibres 70/10, 80/12, 90/14 y 100/16 para cada grosor de tela",
+      "Bandas de color para identificar la aguja al instante",
+      "Compatible con todas las máquinas de coser domésticas"
+    ],
+    "queryES": "Schmetz Universal 130 705 H surtido agujas",
+    "queryUS": "Schmetz Universal 130 705H assorted needles",
+    "ctaLabel": "Ver surtido Schmetz Universal en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué mide exactamente el largo y el ancho de puntada en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de máquinas de coser modernas, los diales o pantallas muestran las medidas directamente en milímetros (mm). El largo de puntada indica cuánto avanza la tela entre una bajada de la aguja y la siguiente: un ajuste de 2,5 mm significa que cada puntada mide dos milímetros y medio de longitud.",
+        "El ancho de puntada, por su parte, controla cuánto se desplaza la aguja lateralmente de izquierda a derecha. En puntada recta normal el ancho debe quedar en 0 mm (algunas máquinas usan este mismo dial para colocar la aguja a la izquierda, centro o derecha). Cuando seleccionas zigzag o puntadas decorativas, el ancho suele ajustarse entre 1,5 mm y 5 o 7 mm según el modelo."
+      ]
+    },
+    {
+      "heading": "Tabla completa de largo y ancho de puntada según el tejido y la técnica",
+      "level": 2,
+      "paragraphs": [
+        "Dejar siempre la máquina fija en 2,5 mm es cómodo para empezar, pero provoca costuras fruncidas en gasa, líneas débiles en vaquero y roturas en tela elástica. Ajustar este parámetro lleva dos segundos y cambia por completo el acabado de la prenda.",
+        "Guarda esta tabla de referencia rápida junto a tu máquina:"
+      ],
+      "table": {
+        "caption": "Guía de largo y ancho de puntada en milímetros según tejido y uso",
+        "headers": [
+          "Tejido o técnica",
+          "Tipo de puntada",
+          "Largo (mm)",
+          "Ancho (mm)"
+        ],
+        "rows": [
+          [
+            "Gasa, seda, chifón y organza",
+            "Recta",
+            "1,5 - 2,0 mm",
+            "0 mm"
+          ],
+          [
+            "Algodón medio, popelín, lino, patchwork",
+            "Recta",
+            "2,4 - 2,5 mm",
+            "0 mm"
+          ],
+          [
+            "Vaquero, loneta, polipiel y tapicería",
+            "Recta",
+            "3,0 - 3,5 mm",
+            "0 mm"
+          ],
+          [
+            "Camiseta de punto y licra (en máquina normal)",
+            "Zigzag estrecho",
+            "2,5 mm",
+            "0,5 - 1,0 mm"
+          ],
+          [
+            "Sobrehilado de bordes sin remalladora",
+            "Zigzag estándar",
+            "2,0 - 2,5 mm",
+            "3,5 - 5,0 mm"
+          ],
+          [
+            "Fruncido o hilván temporal a máquina",
+            "Recta larga",
+            "4,0 - 5,0 mm",
+            "0 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo acortar la puntada (1,5 - 2,0 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Las puntadas cortas aportan resistencia extra y precisión en giros cerrados, pero consumen más hilo y son más difíciles de descoser si te equivocas. Por eso conviene reservarlas para situaciones concretas:",
+        "Utiliza largos de 1,5 a 2,0 mm en estos casos:"
+      ],
+      "bullets": [
+        "Telas finas y vaporosas (seda, batista, gasa), donde una puntada larga deja huecos visibles entre puntadas.",
+        "Curvas pronunciadas en cuellos, sisas o piezas pequeñas de muñecos y patchwork, para que el contorno quede redondo al dar la vuelta.",
+        "Remates de refuerzo al principio y al final de costuras o en esquinas que luego vas a piquetear."
+      ],
+      "callout": {
+        "label": "Precaución en polipiel y vinilo",
+        "text": "Nunca uses puntadas cortas (1,5 - 2,0 mm) en polipiel, cuero o tela impermeable plastificada. Tantas perforaciones seguidas actúan como una línea de puntos perforados y hacen que el material se rasgue al tirar."
+      }
+    },
+    {
+      "heading": "Cuándo alargar la puntada (3,0 - 5,0 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Aumentar el largo de puntada permite que la tela gruesa avance sin atascarse bajo el prensatelas y hace que el hilo quede más estirado y vistoso en acabados exteriores. Usa 3,0 a 3,5 mm para pespuntes vistos en bolsillos, cuellos de camisa, dobladillos de vaquero, acolchado recto con pie de doble arrastre y costuras sobre cuero o polipiel.",
+        "Reserva el largo máximo de tu máquina (4,0 a 5,0 mm) para hilvanar piezas antes de probar una prenda o para pasar dos líneas paralelas sin rematar y tirar del hilo inferior para fruncir faldas y volantes."
+      ]
+    },
+    {
+      "heading": "Cómo ajustar el ancho de puntada en zigzag y sobrehilados",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sobrehilas el borde de una tela plana con zigzag para que no se deshilache, el ancho ideal depende del peso del tejido: en telas ligeras basta con 3,0 a 3,5 mm de ancho para que no se forme un cordón abultado, mientras que en lino grueso o sarga conviene subir a 4,5 o 5,0 mm.",
+        "En cambio, si estás cosiendo una costura de unión en tela elástica (camiseta o malla) con zigzag estrecho, mantén el ancho muy bajo (entre 0,5 y 1,0 mm) y el largo en 2,5 mm: así la costura queda casi recta por fuera pero conserva elasticidad suficiente para no reventar al estirarse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué número de puntada pongo para coser algodón normal?",
+      "answer": "Para algodón medio, popelín, sábana o patchwork, el ajuste estándar universal es 2,5 mm de largo y 0 mm de ancho en puntada recta."
+    },
+    {
+      "question": "¿Qué pasa si pongo la puntada demasiado corta en tela gruesa?",
+      "answer": "En vaquero, lona o tapicería, una puntada de 1,5 o 2,0 mm hace que la tela avance muy poco en cada bajada, sobrecarga los dientes de arrastre, puede amontonar hilo debajo y debilita el tejido."
+    },
+    {
+      "question": "¿Cómo sé qué ancho usar para coser un botón a máquina?",
+      "answer": "Baja los dientes de arrastre, selecciona zigzag con largo en 0 mm y ajusta el ancho de puntada (normalmente entre 3,0 y 4,5 mm) girando el volante a mano para comprobar que la aguja entra limpia en ambos agujeros del botón sin golpear el plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

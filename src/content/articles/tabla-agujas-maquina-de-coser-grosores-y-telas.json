@@ -1,0 +1,179 @@
+{
+  "id": 32,
+  "slug": "tabla-agujas-maquina-de-coser-grosores-y-telas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Tabla de Agujas para Máquina de Coser: Grosores 60/8 a 110/18",
+  "metaDescription": "Guía práctica sobre tabla agujas maquina de coser grosores telas: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "tabla agujas maquina de coser grosores telas",
+  "secondaryKeywords": [
+    "tabla agujas maquina de coser grosores telas guia",
+    "tabla agujas maquina de coser grosores telas paso a paso",
+    "tabla agujas maquina de coser grosores telas costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"tabla agujas maquina de coser grosores telas\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H Surtido"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (HAx1 / 15x1)",
+    "needleSize": "60/8 a 110/18",
+    "pointType": "Universal, Microtex, Stretch y Jeans",
+    "fabricMatch": "Desde seda y gasa hasta lona y mezclilla"
+  },
+  "directAnswer": "El grosor de la aguja de máquina de coser se elige según el peso del tejido: usa 60/8 o 70/10 para telas finas (gasa, seda, batista), 80/12 para algodón medio y camisería, 90/14 para sarga, lino grueso o punto estable, y 100/16 o 110/18 para vaquero, lona y tapicería. El primer número indica el diámetro métrico (0,60 a 1,10 mm) y el segundo la escala americana.",
+  "recommendedProduct": {
+    "badge": "Básico de taller",
+    "title": "Schmetz Universal 130/705 H Surtido",
+    "subtitle": "Estuche con calibres 70/10, 80/12, 90/14 y 100/16 con código de color en el talón",
+    "features": [
+      "Cubre el 90% de tejidos domésticos desde batista hasta loneta",
+      "Bandas de color impresas para identificar el calibre sin lupa",
+      "Compatible con Singer, Brother, Alfa, Janome, Juki y Bernina"
+    ],
+    "queryES": "Schmetz Universal 130 705 H surtido",
+    "queryUS": "Schmetz Universal 130 705H assorted needles",
+    "ctaLabel": "Ver surtido Schmetz en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo leer los números de las agujas (sistema europeo y americano)",
+      "level": 2,
+      "paragraphs": [
+        "En todos los blísteres de agujas domésticas verás dos cifras separadas por una barra, como 70/10, 80/12 o 100/16. La primera cifra corresponde a la escala métrica europea (NM) y expresa el diámetro exacto de la caña en centésimas de milímetro: una aguja 80 mide 0,80 mm de grosor y una 100 mide 1,00 mm.",
+        "La segunda cifra pertenece a la numeración histórica estadounidense (Singer/US), que va del 8 al 18 o 21. Ambas escalas suben en paralelo: cuanto mayor es el número, más grueso y rígido es el vástago, más grande es el ojo para alojar hilo grueso y mayor es la fuerza necesaria para perforar capas densas sin doblarse."
+      ]
+    },
+    {
+      "heading": "Tabla completa de grosores de aguja, telas, puntada e hilo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el grosor correcto no solo evita que la aguja se parta; también protege la estructura del tejido. Una aguja demasiado gruesa en popelín o seda corta los hilos de la trama y deja agujeros permanentes, mientras que una aguja demasiado fina en mezclilla se flexiona al entrar en la tela y roza el garfio.",
+        "La siguiente tabla reúne la equivalencia exacta de calibre, tipo de punta recomendado, largo de puntada orientativo y calibre de hilo compatible para máquinas domésticas 130/705 H."
+      ],
+      "table": {
+        "caption": "Tabla técnica de grosores de aguja 60/8 a 110/18 según tipo de tejido",
+        "headers": [
+          "Grosor (EU/US)",
+          "Telas recomendadas",
+          "Punta ideal",
+          "Hilo / Largo puntada"
+        ],
+        "rows": [
+          [
+            "60/8",
+            "Gasa, organza, tul fino, seda natural",
+            "Microtex o Universal",
+            "Hilo fino 60-80 / 1,5 - 2,0 mm"
+          ],
+          [
+            "70/10",
+            "Batista, voile, viscosa ligera, forro de acetato",
+            "Universal o Microtex",
+            "Poliéster 50 / 2,0 - 2,2 mm"
+          ],
+          [
+            "75/11",
+            "Licra, spandex, punto fino de camiseta, ropa interior",
+            "Stretch o Jersey",
+            "Poliéster 50 / 2,5 mm (zigzag o elástica)"
+          ],
+          [
+            "80/12",
+            "Algodón de patchwork, popelín, sábana, lino fino",
+            "Universal",
+            "Coselotodo 40-50 / 2,5 mm"
+          ],
+          [
+            "90/14",
+            "Sarga, gabardina, lino medio, franela, punto grueso",
+            "Universal, Jersey o Jeans",
+            "Poliéster 40 / 2,5 - 3,0 mm"
+          ],
+          [
+            "100/16",
+            "Vaquero (jean/mezclilla), loneta, pana, polipiel media",
+            "Jeans o Cuero (según material)",
+            "Hilo 30-40 / 3,0 - 3,5 mm"
+          ],
+          [
+            "110/18",
+            "Lona gruesa, tapicería, mochilas, dobladillo múltiple de jean",
+            "Jeans o Topstitch",
+            "Hilo torzal 20-30 / 3,5 - 4,0 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué importa la punta tanto como el grosor",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran únicamente agujas Universal 80/12 y 90/14 y se sorprenden cuando la máquina salta puntadas al coser una camiseta elástica o un bañador. El problema no está en el grosor, sino en la forma de la punta. La aguja Universal funciona bien en tejidos planos, pero en tejidos de punto con elastano puede perforar la goma y provocar que el bucle del hilo no se forme a tiempo.",
+        "Para tejidos elásticos necesitas punta de bola (Jersey para punto de algodón, Stretch para licra y spandex), que aparta las mallas sin romperlas. En cambio, para microfibras tupidas, seda o pespuntes rectos de cuello de camisa, la punta aguda Microtex ofrece una línea mucho más recta y limpia. Para polipiel o cuero fino conviene usar punta de lanza (Leather), que abre un microcorte limpio en lugar de desgarrar el material."
+      ],
+      "callout": {
+        "label": "Regla de oro del ojo de aguja",
+        "text": "Si pasas el hilo por el ojo de la aguja suelta y al inclinarla 45 grados el hilo se desliza con facilidad sin frenarse, el ojo tiene el tamaño correcto para ese hilo. Si queda atascado, sube un calibre de aguja."
+      }
+    },
+    {
+      "heading": "Código de colores en el talón: cómo identificar agujas sueltas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sacas una aguja de su estuche para usar otra distinta, es fácil olvidar de qué grosor era al cabo de unas semanas. Marcas como Schmetz y Klasse utilizan un sistema de dos bandas de color pintadas en la parte superior de la caña, justo debajo del talón plano.",
+        "La banda superior indica el tipo de punta y la banda inferior indica el grosor exacto. Aprender los colores básicos te ahorra tiempo y evita montar por error una 100/16 en una blusa de seda."
+      ],
+      "bullets": [
+        "Banda superior: sin banda = Universal, amarillo = Stretch, azul = Jeans, morado = Microtex, rojo = Bordado, marrón = Cuero.",
+        "Banda inferior (grosor): verde claro = 70/10, naranja = 80/12, azul = 90/14, morado = 100/16, amarillo = 110/18.",
+        "Truco de organización: haz un alfiletero de fieltro dividido en sectores rotulados con rotulador textil (70, 80, 90, 100 y Stretch) para clavar siempre la aguja usada en su casilla."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al elegir calibre de aguja y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido es mantener una aguja 80/12 para coser un dobladillo de pantalón vaquero. Al subir el escalón de cuatro o seis capas de tela, la aguja fina se dobla ligeramente hacia atrás, golpea la placa de aguja y puede partirse proyectando un fragmento metálico. Siempre que trabajes con capas superpuestas de mezclilla o lona, cambia a 100/16 Jeans y reduce la velocidad del pedal.",
+        "El error opuesto ocurre al coser hilo grueso de pespunte (torzal) con una aguja estándar 80/12 o 90/14: el ojo estrecho raspa el recubrimiento del hilo en cada bajada hasta romperlo. Para pespuntes visibles con hilo grueso, utiliza una aguja Topstitch 90/14 o 100/16, cuyo ojo alargado y ranura profunda protegen el hilo durante todo el recorrido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la aguja más versátil si solo quiero tener un grosor en casa?",
+      "answer": "La aguja Universal 80/12 es la más polivalente para costura doméstica diaria en algodón, popelín, sábanas, lino ligero y arreglos generales. Aun así, conviene acompañarla de un paquete de 90/14 para telas algo más recias y 100/16 si vas a coger bajos de vaquero."
+    },
+    {
+      "question": "¿Puedo usar una aguja 90/14 para todo?",
+      "answer": "No es recomendable en telas finas como gasa, seda, batista o viscosa ligera, ya que una 90/14 dejará perforaciones visibles y puede tirar de los hilos de la trama creando fruncidos. Resérvala para tejidos medios como sarga, gabardina, lino medio o algodón grueso."
+    },
+    {
+      "question": "¿Qué número de aguja necesito para coser licra o tela de camiseta?",
+      "answer": "Para punto de camiseta fino y licra o spandex lo ideal es una aguja 75/11 con punta Stretch o Jersey. Si el punto es más grueso, como felpa de sudadera o punto roma, sube a una 80/12 o 90/14 también con punta redondeada."
+    },
+    {
+      "question": "¿Qué significa que una aguja ponga HAx1 o 15x1 en lugar de 130/705 H?",
+      "answer": "Son denominaciones equivalentes del mismo estándar de aguja doméstica con talón plano. 130/705 H es el código europeo, HAx1 el japonés y 15x1 o 2020 el estadounidense; todas son intercambiables entre sí en máquinas domésticas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas",
+    "que-aguja-usar-para-coser-jean-mezclilla-y-vaqueros"
+  ]
+}

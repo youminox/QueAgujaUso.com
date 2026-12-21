@@ -1,0 +1,160 @@
+{
+  "id": 91,
+  "slug": "como-asegurar-rematar-cadenetas-overlock-sin-descoser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Rematar y Esconder las Cadenetas de la Remalladora Overlock",
+  "metaDescription": "Guía práctica sobre como rematar cadeneta remalladora overlock: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como rematar cadeneta remalladora overlock",
+  "secondaryKeywords": [
+    "como rematar cadeneta remalladora overlock guia",
+    "como rematar cadeneta remalladora overlock paso a paso",
+    "como rematar cadeneta remalladora overlock costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como rematar cadeneta remalladora overlock\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Clover Aguja Lanera Ojo Grande"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1103,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "ELx705 / 130/705 H + Aguja lanera",
+    "needleSize": "80/12 (máquina) / Ojo grande (mano)",
+    "pointType": "Punta roma para esconder cadeneta",
+    "fabricMatch": "Remates finales en puños, sisas, bajos y costuras abiertas"
+  },
+  "directAnswer": "Las remalladoras overlock no tienen botón de marcha atrás, por lo que nunca debes cortar la cadeneta sobrante a ras de la tela o la costura se deshará en el primer lavado. El método más limpio y resistente consiste en dejar 6-8 cm de cadeneta, enhebrarla en una aguja lanera de ojo grande y punta roma e introducirla 4 cm por dentro del propio cordón remallado antes de cortar el sobrante.",
+  "recommendedProduct": {
+    "badge": "Accesorio clave de remate",
+    "title": "Agujas Laneras Clover de Ojo Grande (Punta Roma)",
+    "subtitle": "Agujas manuales con ojo amplio y punta redondeada diseñadas para esconder cadenetas overlock en segundos",
+    "features": [
+      "Ojo suficientemente amplio para pasar de una vez la cadeneta completa de 4 hilos",
+      "Punta roma que desliza por dentro del remallado sin enganchar ni romper las fibras",
+      "Acero pulido cómodo y resistente en estuche portátil"
+    ],
+    "queryES": "Clover agujas laneras ojo grande punta roma",
+    "queryUS": "Clover jumbo darning needles bent tip",
+    "ctaLabel": "Ver agujas Clover en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué se deshace una cadeneta overlock si la cortas a ras",
+      "level": 2,
+      "paragraphs": [
+        "En una máquina plana, cada puntada se bloquea individualmente y puedes dar tres puntadas hacia atrás para rematar. En una remalladora overlock de 3 o 4 hilos, los bucles de las áncoras se encadenan unos sobre otros en sentido continuo. Si tiras de los hilos adecuados o cortas la cola justo en el borde del tejido, la tensión del lavado o del uso empieza a soltar los bucles uno tras otro como un jersey deshilachado.",
+        "Por eso, cada vez que terminas una costura en la overlock debes seguir cosiendo unos 6 a 8 centímetros en el aire después de que salga la tela, formando una cola de cadeneta trenzada antes de cortarla con las tijeras o la cuchilla lateral."
+      ],
+      "callout": {
+        "label": "Cuándo NO hace falta rematar la cadeneta",
+        "text": "Si esa costura remallada va a quedar cruzada y encerrada dentro de otra costura perpendicular (por ejemplo, la costura del hombro que luego queda atrapada al unir la manga, o los costados que luego quedan dentro del dobladillo), puedes cortar la cadeneta a ras porque la segunda costura la bloqueará."
+      }
+    },
+    {
+      "heading": "Método 1 (Profesional): esconder la cadeneta con aguja lanera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el extremo de la costura queda visto y suelto —como en el bajo de una costura circular de puño, cintura o cuello— el acabado más limpio e invisible se consigue metiendo la cadeneta dentro de sí misma:"
+      ],
+      "bullets": [
+        "Deja una cola de cadeneta de unos 7 a 8 cm al terminar de remallar la pieza.",
+        "Enhebra la cadeneta completa por el ojo grande de una aguja lanera de punta roma.",
+        "Introduce la aguja por debajo de los bucles del propio cordón overlock en sentido contrario, avanzando unos 3 a 4 cm por el interior del remallado.",
+        "Saca la aguja, estira suavemente la tela para que no quede fruncida y corta el hilo sobrante a ras de donde salió la aguja."
+      ]
+    },
+    {
+      "heading": "Comparativa de los 4 métodos para rematar cadenetas overlock",
+      "level": 2,
+      "paragraphs": [
+        "Según el tipo de prenda y el tiempo disponible, puedes elegir entre cuatro técnicas distintas de remate. Esta tabla resume cuándo conviene cada una:"
+      ],
+      "table": {
+        "caption": "Métodos para asegurar y rematar cadenetas de remalladora overlock",
+        "headers": [
+          "Método de remate",
+          "Acabado visual",
+          "Resistencia al lavado",
+          "Mejor aplicación"
+        ],
+        "rows": [
+          [
+            "Esconder con aguja lanera",
+            "Invisible y plano",
+            "Muy alta",
+            "Puños, bajos circulares, cuellos y prendas vistas"
+          ],
+          [
+            "Remate en máquina (giro 180° al empezar/acabar)",
+            "Algo más grueso en la punta",
+            "Alta",
+            "Costuras rectas rápidas y ropa de trabajo o hogar"
+          ],
+          [
+            "Nudo manual + gota mínima de sellador Fray Check",
+            "Discreto (pequeño nudo)",
+            "Muy alta",
+            "Esquinas sueltas y telas que deshilachan mucho"
+          ],
+          [
+            "Cruzar con otra costura perpendicular",
+            "Limpio (encerrado)",
+            "Total",
+            "Hombros, sisas y uniones internas antes de dobladillos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Método 2: rematar en la propia remalladora sin aguja de mano",
+      "level": 2,
+      "paragraphs": [
+        "Si estás remallando muchas piezas seguidas y no quieres coger la aguja lanera en cada extremo, puedes asegurar tanto el inicio como el final directamente bajo el prensatelas de la overlock. Al empezar, da solo 2 o 3 puntadas sobre el borde de la tela, levanta el prensatelas con las agujas arriba, pasa la cadeneta sobrante por debajo del pie hacia la izquierda sobre la tela y sigue cosiendo encima de ella durante un par de centímetros.",
+        "Para rematar el final sin aguja, cose hasta que las agujas salgan justo 1 milímetro fuera del borde de la tela, levanta el pie, gira la prenda 180 grados sin cortar los hilos (con cuidado de no tocar la cuchilla: puedes desactivarla o mantener el borde a la izquierda de la hoja) y cose 2 cm hacia atrás sobre el mismo cordón antes de salir."
+      ]
+    },
+    {
+      "heading": "Cómo rematar costuras circulares (cuellos, puños y cinturas)",
+      "level": 2,
+      "paragraphs": [
+        "Al colocar un puño o un cuello de canalé en redondo, no puedes girar la prenda al llegar al final porque ya estás cosiendo sobre el inicio del círculo. Lo ideal es solapar unos 2 centímetros sobre las primeras puntadas que diste al empezar y luego desviar suavemente la tela hacia la izquierda para salir de la cuchilla sin cortar la costura anterior.",
+        "Después, tira con suavidad de la cadeneta sobrante para asentar el cruce, haz un pequeño nudo plano si lo deseas o escóndela 3 cm por dentro del remallado con la aguja lanera de punta roma. El empalme queda prácticamente imperceptible por el derecho y no se soltará nunca en la lavadora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un enhebrador o aguja normal en vez de aguja lanera?",
+      "answer": "Una aguja normal de coser a mano tiene el ojo demasiado pequeño para meter la cadeneta de 4 hilos y la punta afilada tiende a pinchar las fibras. Una aguja lanera de ojo grande y punta roma (o un pasacintas fino) desliza por dentro de los bucles sin enganchar nada."
+    },
+    {
+      "question": "¿Qué hago si solo corto la cadeneta y le pongo una gota de pegamento textil?",
+      "answer": "En tejidos planos puede aguantar unos lavados si usas sellador específico tipo Fray Check, pero en prendas de punto que estiran o ropa que va a la lavadora con frecuencia, el pegamento endurece el borde y puede rascar la piel o soltarse. Es mucho mejor esconder la cadeneta."
+    },
+    {
+      "question": "¿Por qué se deshace mi cadeneta justo cuando tiro de ella para hacer un nudo?",
+      "answer": "Si tiras con fuerza de los hilos de las agujas en sentido contrario, el cordón se frunce o se desarma. Para anudar sin deshacer, sujeta primero el borde de la tela, separa los hilos con suavidad y haz el nudo pegado al tejido sin dar tirones bruscos."
+    },
+    {
+      "question": "¿Es obligatorio dejar 7 cm de cadeneta al acabar?",
+      "answer": "Sí, si vas a esconderla con aguja lanera necesitas al menos 6 o 7 cm para poder enhebrar cómodamente la aguja y pasarla por dentro del cordón antes de cortar el sobrante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

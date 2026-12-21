@@ -1,0 +1,157 @@
+{
+  "id": 195,
+  "slug": "dobladillos-deportivos-recubridora-sin-saltar-puntadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Evitar Saltos de Puntada en Recubridora al Cruzar Costuras",
+  "metaDescription": "Guía práctica sobre recubridora salta puntadas en costuras solucion: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "recubridora salta puntadas en costuras solucion",
+  "secondaryKeywords": [
+    "recubridora salta puntadas en costuras solucion guia",
+    "recubridora salta puntadas en costuras solucion paso a paso",
+    "recubridora salta puntadas en costuras solucion costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"recubridora salta puntadas en costuras solucion\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz ELx705 SUK 80/12"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 948,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "ELx705 SUK (Ballpoint)",
+    "needleSize": "80/12 o 90/14",
+    "pointType": "Doble ranura + punta de bola media",
+    "fabricMatch": "Dobladillos en licra, camisetas, mallas y sudaderas"
+  },
+  "directAnswer": "Los saltos de puntada en una recubridora (coverstitch) al cruzar costuras laterales se producen porque el prensatelas queda inclinado hacia arriba al subir el escalón, dejando un hueco donde el tejido rebota e impide que el áncora atrape los lazos. Para solucionarlo, monta agujas ELx705 SUK nuevas, reparte los márgenes laterales en sentidos opuestos, usa una cuña niveladora y avanza despacio al cruzar el bulto.",
+  "recommendedProduct": {
+    "badge": "Aguja imprescindible",
+    "title": "Schmetz ELx705 SUK (80/12 y 90/14)",
+    "subtitle": "Agujas específicas de doble ranura y punta de bola para recubridoras en telas elásticas",
+    "features": [
+      "Doble ranura optimizada para cadeneta y puntada recubridora sin saltos",
+      "Punta de bola (SUK) que no corta el elastano en licra y punto",
+      "Compatible con Janome CoverPro, Juki MCS-1500N y Bernette"
+    ],
+    "queryES": "Schmetz ELx705 SUK 80 12 90 14 agujas",
+    "queryUS": "Schmetz ELx705 SUK 80/12 90/14 needles",
+    "ctaLabel": "Ver agujas Schmetz ELx705 SUK en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué la recubridora salta puntadas justo en las costuras laterales",
+      "level": 2,
+      "paragraphs": [
+        "Una recubridora funciona sin placa de puntada estrecha y sin garfio rotativo cerrado: forma la cadeneta en el aire justo debajo de la tela mediante un áncora única que enlaza los hilos de dos o tres agujas. En zonas planas suele ir como la seda, pero cuando llegas al cruce lateral de una camiseta o sudadera —donde se suman cuatro o seis capas de tela remallada— la parte delantera del prensatelas sube el escalón y queda en rampa.",
+        "Al quedar inclinada, la suela deja de sujetar la tela plana contra la placa, el punto elástico rebota ligeramente hacia arriba acompañando a la aguja (efecto bandera) y el áncora pasa sin atrapar el lazo. Resultado: una puntada larga suelta justo encima del cruce."
+      ]
+    },
+    {
+      "heading": "Tabla de soluciones rápidas según el tipo de salto en recubridora",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar las tensiones del áncora o llevar la máquina al taller, identifica en qué momento salta la puntada.",
+        "Aplica el ajuste correspondiente de esta tabla:"
+      ],
+      "table": {
+        "caption": "Diagnóstico y solución de saltos de puntada en máquinas recubridoras",
+        "headers": [
+          "Momento del salto",
+          "Causa principal",
+          "Solución inmediata",
+          "Ajuste preventivo"
+        ],
+        "rows": [
+          [
+            "Solo al subir/bajar un cruce lateral",
+            "Prensatelas inclinado y tela rebotando",
+            "Usar cuña niveladora detrás del pie",
+            "Aplanar costura repartiendo márgenes"
+          ],
+          [
+            "Saltos aleatorios en licra o baño",
+            "Aguja normal 130/705 H o despuntada",
+            "Cambiar a aguja ELx705 SUK 80/12 nueva",
+            "Subir presión del pie ligeramente"
+          ],
+          [
+            "Salta solo la aguja izquierda en sudadera",
+            "Diferencia de altura o hilo tenso en aguja",
+            "Montar calibre 90/14 y bajar tensión aguja",
+            "Alargar puntada a 3,5 mm"
+          ],
+          [
+            "Salta continuamente en todo el bajo",
+            "Hilo fuera del disco o áncora mal enhebrada",
+            "Reenhebrar con pie arriba desde cero",
+            "Limpiar pelusa bajo la placa"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo preparar el cruce lateral antes de pasar la recubridora",
+      "level": 2,
+      "paragraphs": [
+        "El mejor truco para que una recubridora doméstica cruce sin saltar ni una puntada empieza antes de sentarte frente a ella, preparando los márgenes de la overlock:",
+        "Sigue estos cuatro pasos en cada dobladillo:"
+      ],
+      "bullets": [
+        "Haz un pequeño piquete en el margen de costura lateral justo en la línea donde doblarás el bajo, y dobla la pestaña superior hacia un lado y la inferior hacia el lado contrario (así reduces el grosor a la mitad).",
+        "Aplana el cruce con plancha de vapor o golpéalo suavemente con un clapper/maza de madera antes de coser.",
+        "Sujeta una cuña niveladora (o un cartón doblado del mismo grosor que la costura) detrás del talón del prensatelas justo cuando la punta del pie empiece a subir el resalte.",
+        "Baja la velocidad al mínimo al cruzar esos dos centímetros y no tires nunca de la tela hacia atrás."
+      ],
+      "callout": {
+        "label": "Truco del prensatelas transparente o articulado",
+        "text": "Si haces mucha ropa deportiva gruesa, comprueba si tu recubridora admite un prensatelas transparente o un pie articulado con muelle (como el de Juki MCS-1500N). Ver el cruce exactamente y permitir que la suela bascule reduce muchísimo los saltos."
+      }
+    },
+    {
+      "heading": "Agujas, hilo y largo de puntada ideales para dobladillos sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Nunca montes agujas convencionales 130/705 H en una recubridora Janome CoverPro o Juki MCS-1500N: su diseño de una sola ranura no forma el lazo igual y provoca saltos constantes. Usa siempre agujas ELx705 SUK (punta de bola) en calibre 80/12 para camisetas y licra, o 90/14 para felpa de sudadera.",
+        "Alarga también la puntada entre 3,0 y 3,5 mm al coser bajos gruesos (una puntada corta de 2 mm acumula demasiado hilo en el escalón) y asegúrate de que los conos de poliéster corren libres por la antena telescópica sin engancharse."
+      ]
+    },
+    {
+      "heading": "Qué hacer si ya te ha saltado una puntada en mitad del bajo",
+      "level": 2,
+      "paragraphs": [
+        "Si ves un salto en mitad de la costura, no sigas cosiendo encima sin más porque el cabo suelto puede deshacerse en la lavadora. Corta con cuidado los hilos en la zona del salto, deshaz dos o tres centímetros hacia atrás, asegura los cabos anteriores haciéndoles un nudo por el revés y vuelve a empezar solapando dos centímetros sobre la costura sana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi recubridora salta puntadas si las agujas son nuevas?",
+      "answer": "Verifica dos cosas: primero, que sean sistema ELx705 (no 130/705 H normales) y estén subidas hasta el tope superior; segundo, que el prensatelas no esté quedando inclinado en un escalón de costura sin cuña niveladora."
+    },
+    {
+      "question": "¿El hilo texturizado en el áncora ayuda o empeora los saltos?",
+      "answer": "El hilo texturizado (espumado) da un revés muy suave en ropa deportiva, pero si está demasiado tenso o se engancha en el cono puede favorecer saltos al cruzar bultos. Para empezar a dominar los cruces, usa poliéster hilado normal en todos los conos."
+    },
+    {
+      "question": "¿Debo subir o bajar la presión del prensatelas en la recubridora?",
+      "answer": "En licra fina y tejidos muy elásticos suele funcionar mejor una presión media o algo reducida para no ondular; en sudaderas gruesas con cruces altos, subir ligeramente la presión ayuda a que los dientes mantengan la tela plana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": 67,
+  "slug": "que-aguja-usar-para-coser-polar-minky-terciopelo-y-pana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Qué Aguja Usar para Coser Tela Polar, Minky, Terciopelo y Pana",
+  "metaDescription": "Guía práctica sobre que aguja usar para coser tela polar terciopelo: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "que aguja usar para coser tela polar terciopelo",
+  "secondaryKeywords": [
+    "que aguja usar para coser tela polar terciopelo guia",
+    "que aguja usar para coser tela polar terciopelo paso a paso",
+    "que aguja usar para coser tela polar terciopelo costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"que aguja usar para coser tela polar terciopelo\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Stretch 90/14",
+    "Singer Walking Foot"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-S (Stretch) / H-SUK / H",
+    "needleSize": "80/12 a 100/16 según base del tejido",
+    "pointType": "Punta de bola media (Stretch/Jersey) o Universal/Microtex según el soporte",
+    "fabricMatch": "Forro polar, tela minky, terciopelo elástico, terciopelo de seda y pana"
+  },
+  "directAnswer": "No todos los tejidos con pelo usan la misma aguja: el secreto está en mirar el revés de la tela. Para polar, tela minky y terciopelo elástico (con base de punto), debes usar una aguja Stretch 90/14 o Jersey/Ballpoint 80/12-90/14 para evitar saltos de puntada. En cambio, para pana de algodón y terciopelo rígido (base de tejido plano), necesitas una aguja Universal o Microtex 80/12 a 100/16.",
+  "recommendedProduct": {
+    "badge": "Aguja clave para pelo sintético elástico",
+    "title": "Agujas Schmetz Stretch 90/14 (Sistema 130/705 H-S)",
+    "subtitle": "Su punta de bola media y el rebaje especial en la caña evitan puntadas saltadas en minky, polar grueso y terciopelo elástico",
+    "features": [
+      "Ojo ligeramente desplazado y ranura especial que forma el bucle de hilo incluso en tejidos esponjosos",
+      "Calibre 90/14 con rigidez suficiente para atravesar dos capas de polar o minky con guata",
+      "Compatible con todas las máquinas de coser domésticas de caña plana"
+    ],
+    "queryES": "Schmetz Stretch 90/14 130/705 H-S agujas",
+    "queryUS": "Schmetz Stretch 90/14 sewing machine needles",
+    "ctaLabel": "Ver Schmetz Stretch 90/14 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "La regla del revés: distingue base de punto frente a tejido plano",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al enfrentarse a tejidos con pelo o textura aterciopelada es agruparlos todos bajo la misma configuración. Aunque por el derecho parezcan suaves o voluminosos, su comportamiento bajo la aguja depende exclusivamente de la estructura del revés.",
+        "El forro polar, el tejido minky (o coralina) y el terciopelo elástico están fabricados sobre una base de punto o tricot con elastano. Cuando estiras la tela en sentido transversal, cede con facilidad. En cambio, la pana tradicional de algodón y el terciopelo de sastrería o de seda tienen urdimbre y trama tejidas en telar plano, por lo que no ceden ni un milímetro."
+      ],
+      "callout": {
+        "label": "Truco rápido antes de enhebrar",
+        "text": "Da la vuelta a un retal y tira de él en horizontal. Si cede o ves pequeños bucles de punto, monta aguja Stretch o Jersey. Si está rígido y ves hilos entrecruzados en ángulo recto, monta aguja Universal o Microtex."
+      }
+    },
+    {
+      "heading": "Tabla técnica de agujas y ajustes para polar, minky, terciopelo y pana",
+      "level": 2,
+      "paragraphs": [
+        "Una vez identificada la estructura base, el calibre depende del espesor total de las capas que vayas a unir. En mantas de minky dobles o chaquetas de pana gruesa, una aguja 80/12 flexará y provocará saltos de puntada o roturas al pasar por las costuras.",
+        "Consulta esta tabla de taller para elegir la combinación exacta de aguja, longitud de puntada e hilo:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada por tipo de tejido con pelo o canalé",
+        "headers": [
+          "Tejido",
+          "Aguja recomendada",
+          "Calibre",
+          "Largo de puntada",
+          "Prensatelas ideal"
+        ],
+        "rows": [
+          [
+            "Forro polar (fleece) medio o grueso",
+            "Stretch (130/705 H-S) o Jersey (H-SUK)",
+            "90/14",
+            "3,0 - 3,5 mm (recta o zigzag estrecho)",
+            "Doble arrastre (walking foot) o estándar con presión baja"
+          ],
+          [
+            "Minky / Coralina / Pelo sintético corto",
+            "Stretch (130/705 H-S)",
+            "90/14",
+            "3,0 - 3,5 mm",
+            "Doble arrastre obligatorio para que no resbale"
+          ],
+          [
+            "Terciopelo elástico (lycra/punto)",
+            "Stretch (130/705 H-S) o Super Stretch",
+            "75/11 o 80/12",
+            "2,8 - 3,0 mm (zigzag suave o puntada elástica)",
+            "Doble arrastre o teflón + presión reducida"
+          ],
+          [
+            "Terciopelo rígido / Terciopelo de seda",
+            "Microtex (130/705 H-M)",
+            "70/10 u 80/12",
+            "2,5 - 3,0 mm",
+            "Doble arrastre o pie de rodillo (protege el pelo)"
+          ],
+          [
+            "Pana fina o pana ancha (100 % algodón)",
+            "Universal (130/705 H) o Jeans en pana gruesa",
+            "90/14 o 100/16",
+            "3,0 - 3,5 mm",
+            "Estándar o doble arrastre para casar costuras"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué la aguja Stretch supera a la Universal en minky y polar",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas prueban primero con una aguja Universal 90/14 para coser tela minky o forro polar grueso y se encuentran con que la máquina deja huecos sin coser cada cinco o seis puntadas. Esto ocurre porque las fibras sintéticas esponjosas y el elastano se adhieren ligeramente a la aguja al subir, impidiendo que el hilo forme el bucle correcto para que lo atrape el garfio.",
+        "La aguja Stretch (130/705 H-S) incorpora un rebaje específico encima del ojo y una punta de bola media que aparta las fibras sintéticas sin cortarlas. Ese diseño mantiene el hilo separado del cuerpo de la aguja durante la subida, garantizando que la canilla/bobina enlace cada puntada sin fallos."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que las capas de terciopelo y minky se desplacen al coser",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la aguja perfecta, el minky y el terciopelo tienen una característica física traicionera: al poner derecho con derecho, los pelos de ambas capas se enganchan entre sí como un velcro direccional, haciendo que la capa superior avance más despacio que la inferior arrastrada por los dientes.",
+        "Si intentas coserlos con un prensatelas metálico estándar a presión alta, terminarás con una pieza tres centímetros más larga que la otra al final de la costura. Para dominarlos sin frustración, aplica estas prácticas de taller:"
+      ],
+      "bullets": [
+        "Cose siempre en la dirección del pelo (de arriba hacia abajo): pasa la mano por el tejido; donde se siente suave es el sentido en el que debe avanzar bajo el prensatelas.",
+        "Usa un prensatelas de doble arrastre (walking foot): sincroniza el avance superior con los dientes inferiores para que ambas capas caminen juntas.",
+        "Hilvana o sujeta con pinzas cada pocos centímetros: en minky y terciopelo, los alfileres normales suelen resbalar o dejar marcas; usa pinzas de costura (Wonder Clips) o cinta de hilvanado hidrosoluble.",
+        "Alivia la presión del prensatelas: reduce la presión si tu máquina tiene dial superior para no aplastar ni marcar el pelo de la pana o el terciopelo."
+      ]
+    },
+    {
+      "heading": "Consejos de planchado y acabado para no aplastar el pelo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez cosida la prenda con la aguja adecuada, el mayor riesgo está en la plancha. El forro polar y el minky están hechos de poliéster termoplástico: si apoyas la plancha caliente directamente sobre ellos, fundirás las fibras y dejarás un brillo plástico irreversible.",
+        "En terciopelo de seda o pana de algodón, presionar con la plancha plana aplasta el pelo y deja marcada la huella de la suela sobre las costuras abiertas. Para abrir costuras en pana o terciopelo, coloca un retal sobrante del mismo tejido boca arriba debajo de la pieza (pelo contra pelo) y aplica vapor suave sin apoyar el peso de la plancha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aguja Jersey (Ballpoint) en lugar de Stretch para coser forro polar?",
+      "answer": "Sí, en forro polar de poliéster sin elastano una aguja Jersey 90/14 suele funcionar bien. Sin embargo, si el polar tiene algo de lycra o es muy esponjoso (como el minky), la aguja Stretch 90/14 reduce mucho mejor los saltos de puntada."
+    },
+    {
+      "question": "¿Qué calibre de aguja necesito para coser pana gruesa de pantalón?",
+      "answer": "Para pana ancha o pana gruesa de algodón usa una aguja Universal o Jeans de calibre 90/14 en costuras rectas normales y sube a 100/16 al hacer dobladillos o cruzar costuras abultadas en bolsillos y tiros."
+    },
+    {
+      "question": "¿Se puede usar la remalladora (overlock) con tela polar y minky?",
+      "answer": "Sí, la remalladora funciona muy bien en polar y minky porque su arrastre diferencial compensa el deslizamiento del pelo. Monta agujas Stretch o ELx705 en calibre 90/14, ajusta el diferencial ligeramente hacia el recogido (1,1 o 1,2) si estira el borde y limpia bien las cuchillas al terminar."
+    },
+    {
+      "question": "¿Qué hilo es mejor para terciopelo y telas con pelo?",
+      "answer": "Usa hilo de poliéster 100 % de grosor estándar (calibre 100 / 50 Wt, como Gütermann Coselotodo). Es resistente, tiene una mínima elasticidad natural que acompaña al tejido y resbala mejor entre el pelo denso que el hilo de algodón puro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

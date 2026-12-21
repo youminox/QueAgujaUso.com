@@ -1,0 +1,159 @@
+{
+  "id": 81,
+  "slug": "que-aguja-usar-para-coser-tela-impermeable-softshell-y-pvc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Qué Aguja Usar para Coser Tela Impermeable, Softshell y PVC",
+  "metaDescription": "Guía práctica sobre que aguja usar para coser tela impermeable softshell: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "que aguja usar para coser tela impermeable softshell",
+  "secondaryKeywords": [
+    "que aguja usar para coser tela impermeable softshell guia",
+    "que aguja usar para coser tela impermeable softshell paso a paso",
+    "que aguja usar para coser tela impermeable softshell costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"que aguja usar para coser tela impermeable softshell\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Microtex 80/12",
+    "Schmetz Super Nonstick"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 890,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-M / H-SU",
+    "needleSize": "70/10, 80/12 o 90/14",
+    "pointType": "Microtex (punta aguda) / Super Nonstick (antiadherente)",
+    "fabricMatch": "Softshell, PUL, chubasquero, hule, ripstop y PVC"
+  },
+  "directAnswer": "Para telas impermeables finas (PUL, chubasquero, ripstop) usa una aguja Microtex (130/705 H-M) en calibre 70/10 u 80/12, ya que hace perforaciones diminutas que reducen la entrada de agua y no rasgan la membrana. En softshell grueso usa Stretch 80/12 o Microtex 90/14, y en hule, PVC o materiales con adhesivo usa agujas Schmetz Super Nonstick (antiadherentes) acompañadas de prensatelas de teflón.",
+  "recommendedProduct": {
+    "badge": "Aguja recomendada",
+    "title": "Schmetz Microtex 130/705 H-M (Surtido 70/10 - 90/14)",
+    "subtitle": "Punta aguda extrafina para perforar membranas impermeables y softshell sin desgarrar",
+    "features": [
+      "Orificios pequeños y limpios que minimizan las filtraciones por la costura",
+      "Atraviesa sin desviarse tejidos técnicos tupidos como ripstop o softshell",
+      "Compatible con todas las máquinas de coser domésticas 130/705 H"
+    ],
+    "queryES": "Schmetz Microtex 80 12 surtido agujas",
+    "queryUS": "Schmetz Microtex 80/12 needles",
+    "ctaLabel": "Ver Schmetz Microtex en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El reto de coser tejidos impermeables sin arruinar la membrana",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que la aguja baja sobre una tela impermeable, un chubasquero o un pañal de PUL, perfora literalmente la barrera que impide el paso del agua. A diferencia del algodón, donde los hilos vuelven a cerrarse un poco tras el lavado, en el PVC, el hule y los laminados técnicos el agujero queda abierto para siempre.",
+        "Por eso necesitas una aguja lo más fina y afilada posible que atraviese el tejido con limpieza sin hacer un orificio grande ni rasgar el laminado: ese es exactamente el trabajo de la aguja Microtex (130/705 H-M)."
+      ]
+    },
+    {
+      "heading": "Tabla técnica de agujas, puntada y prensatelas para impermeables",
+      "level": 2,
+      "paragraphs": [
+        "No es lo mismo coser un tejido ripstop ultraligero de cortavientos que un softshell de tres capas con forro polar interior o un mantel de hule plastificado.",
+        "Consulta esta tabla para ajustar tu máquina según el material:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada para tela impermeable, softshell, PUL y PVC",
+        "headers": [
+          "Material técnico",
+          "Aguja ideal",
+          "Largo puntada",
+          "Prensatelas y sujeción"
+        ],
+        "rows": [
+          [
+            "Chubasquero, ripstop, tafetán impermeable",
+            "Microtex 70/10 o 80/12",
+            "2,8 - 3,0 mm",
+            "Normal o doble arrastre / pinzas"
+          ],
+          [
+            "Tela PUL (pañales, bolsas húmedas)",
+            "Microtex 70/10 o Stretch 75/11",
+            "2,5 - 3,0 mm",
+            "Teflón o rodillo / pinzas"
+          ],
+          [
+            "Softshell (exterior liso + polar interior)",
+            "Microtex 90/14 o Stretch 90/14",
+            "3,0 - 3,5 mm",
+            "Doble arrastre o teflón"
+          ],
+          [
+            "Hule, mantel plastificado y PVC transparente",
+            "Super Nonstick 80/12-90/14 o Microtex 90/14",
+            "3,5 - 4,0 mm",
+            "Teflón + papel seda si pega abajo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo conviene usar agujas Super Nonstick (antiadherentes)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando coses PVC transparente, hule grueso, cintas termoselladas o velcros autoadhesivos sobre prendas impermeables, la fricción calienta la aguja y hace que el plástico o el pegamento se derritan ligeramente sobre el metal. En pocas puntadas el hilo empieza a pegarse en el ojo y se rompe o salta.",
+        "Las agujas Schmetz Super Nonstick llevan un recubrimiento especial antiadherente (similar al teflón) y un ojo ampliado que impiden que los residuos plásticos o adhesivos se fijen a la caña."
+      ],
+      "callout": {
+        "label": "Consejo de taller: prohibido usar alfileres",
+        "text": "Nunca sujetes tela impermeable, PUL o PVC con alfileres dentro de la prenda, porque cada pinchazo crea una microgotera permanente. Utiliza pinzas de costura (Wonder Clips) en el borde o sujeta con alfileres únicamente dentro del margen de costura exterior."
+      }
+    },
+    {
+      "heading": "Ajustes de costura para que el PVC y el softshell no se frenen",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el hule como el PVC y algunas caras internas del PUL tienen una superficie adherente que se frena contra el prensatelas metálico estándar o contra la placa base de la máquina. Además, el softshell combina una cara exterior rígida con un interior de forro polar elástico que tiende a desplazarse.",
+        "Aplica estos cuatro ajustes prácticos para lograr costuras rectas y sin atascos:"
+      ],
+      "bullets": [
+        "Monta un prensatelas de teflón o rodillo cuando la cara superior sea plástica o brillante (PVC, hule, PUL al revés).",
+        "Usa prensatelas de doble arrastre en chaquetas de softshell para que el forro polar interior no se estire respecto al exterior.",
+        "Alarga la puntada a 3,0 - 3,5 mm (o 4,0 mm en PVC) para no debilitar la lámina plástica con perforaciones demasiado juntas.",
+        "Usa siempre hilo 100 % poliéster (nunca algodón), porque el algodón absorbe agua por capilaridad y la mete dentro de la prenda."
+      ]
+    },
+    {
+      "heading": "Cómo sellar las costuras si necesitas impermeabilidad total",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando una aguja Microtex 70/10 e hilo de poliéster, si vas a confeccionar una chaqueta de lluvia para montaña o una bolsa estanca, por los diminutos orificios de la aguja puede filtrarse agua bajo lluvia intensa.",
+        "Para lograr estanqueidad completa, plancha por el revés una cinta termoselladora de costuras (seam sealing tape) usando un paño protector y calor suave según las indicaciones del tejido, o aplica sellador líquido de poliuretano sobre la línea de costura interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué aguja es mejor para coser softshell en máquina doméstica?",
+      "answer": "Una aguja Microtex 90/14 funciona excelente en la mayoría de softshell medios y gruesos. Si el softshell tiene mucha elasticidad transversal y notas algún salto de puntada, cambia a una aguja Stretch 90/14."
+    },
+    {
+      "question": "¿Puedo coser hule o PVC sin prensatelas de teflón?",
+      "answer": "Sí, puedes salir del paso pegando un trozo de cinta adhesiva mate (celo opaco) en la base metálica de tu prensatelas normal y colocando papel de seda debajo si el PVC se pega a la placa metálica de la máquina."
+    },
+    {
+      "question": "¿Qué hilo debo usar en prendas impermeables?",
+      "answer": "Usa siempre hilo 100 % poliéster de buena calidad. El hilo de algodón actúa como una mecha que absorbe la lluvia hacia el interior de la costura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 41,
+  "slug": "como-funciona-transporte-diferencial-remalladora-overlock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Funciona el Transporte Diferencial en Overlock (0.7 a 2.0)",
+  "metaDescription": "Guía práctica sobre transporte diferencial remalladora overlock ajuste: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "transporte diferencial remalladora overlock ajuste",
+  "secondaryKeywords": [
+    "transporte diferencial remalladora overlock ajuste guia",
+    "transporte diferencial remalladora overlock ajuste paso a paso",
+    "transporte diferencial remalladora overlock ajuste costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"transporte diferencial remalladora overlock ajuste\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Brother 1034D / M343D"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1053,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "ELx705 / 130/705 H (según overlock)",
+    "needleSize": "80/12 a 90/14",
+    "pointType": "Stretch / Ball Point (punto) o Universal",
+    "fabricMatch": "Punto elástico, licra, gasa, seda y algodón plano"
+  },
+  "directAnswer": "El transporte diferencial de una remalladora overlock controla la velocidad relativa de sus dos juegos de dientes inferiores (delantero y trasero) para evitar que la tela se estire o se frunza. En posición 1.0 ambos avanzan igual; al subir entre 1.3 y 2.0 el diente delantero empuja más tela evitando ondas en punto y licra; al bajar entre 0.7 y 0.9 estira suavemente tejidos finos como gasa o seda para eliminar arrugas.",
+  "recommendedProduct": {
+    "badge": "Overlock con diferencial preciso",
+    "title": "Remalladora Brother 1034D / M343D",
+    "subtitle": "Overlock doméstica de 3 y 4 hilos con dial de transporte diferencial regulable de 0.7 a 2.0 y brazo libre",
+    "features": [
+      "Ajuste lateral accesible de transporte diferencial entre 0.7 y 2.0",
+      "Enhebrado codificado por colores y áncora inferior de acceso rápido",
+      "Perfecta para coser punto de camiseta, sudadera, lencería y gasas sin ondas"
+    ],
+    "queryES": "Brother M343D 1034D remalladora overlock",
+    "queryUS": "Brother 1034D serger differential feed",
+    "ctaLabel": "Ver remalladora Brother en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué ocurre debajo de la chapa: los dos dientes de arrastre",
+      "level": 2,
+      "paragraphs": [
+        "Si levantas el prensatelas de tu remalladora (overlock) y miras la placa metálica, verás que no tiene un solo bloque de dientes como una máquina plana, sino dos juegos separados en línea: unos dientes delanteros (antes de la aguja) y unos dientes traseros (detrás de la aguja).",
+        "El dial del transporte diferencial modifica cuánto avanza el juego delantero respecto al trasero en cada puntada. Cuando la ruleta está en 1.0 (o N de neutro), ambos dientes recorren exactamente la misma distancia. Ese ajuste funciona perfecto en tejidos planos estables como algodón, popelín o lino, pero resulta insuficiente en telas muy elásticas o ultrafinas."
+      ],
+      "callout": {
+        "label": "Regla mnemotécnica infalible",
+        "text": "Si tu costura queda ondulada como una hoja de lechuga (tela estirada), SUBE el diferencial (1.3 a 2.0). Si tu costura queda fruncida o encogida (tela arrugada), BAJA el diferencial (0.7 a 0.9)."
+      }
+    },
+    {
+      "heading": "Posición neutra (1.0), recogido (1.3 - 2.0) y estirado (0.7 - 0.9)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando subes el selector hacia 1.5 o 2.0, los dientes delanteros dan una zancada más larga que los traseros. Eso significa que alimentan más cantidad de tela debajo del prensatelas de la que sale por detrás, compensando el estiramiento natural que sufre el punto de camiseta, la licra o el canalé al ser presionados por el pie.",
+        "Por el contrario, cuando bajas el selector a 0.7 o 0.8, los dientes delanteros avanzan menos que los traseros. El juego trasero tira con suavidad del tejido ya cosido, manteniéndolo tenso y plano para que costuras largas en gasa, organza, raso o popelín muy fino no se arruguen ni formen micropliegues."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de ajuste del transporte diferencial por tejido",
+      "level": 2,
+      "paragraphs": [
+        "Cada tejido reacciona de forma distinta según su elasticidad y gramaje. Usa esta tabla como punto de partida en tu retal de prueba antes de remallar la prenda definitiva:"
+      ],
+      "table": {
+        "caption": "Valores recomendados de transporte diferencial en remalladora overlock",
+        "headers": [
+          "Tipo de tejido",
+          "Valor diferencial recomendado",
+          "Efecto conseguido",
+          "Consejo adicional"
+        ],
+        "rows": [
+          [
+            "Algodón plano, lino, sarga y vaquero",
+            "1.0 (Neutro)",
+            "Avance parejo sin alterar el largo de la pieza",
+            "Usa largo de puntada 2,5 - 3 mm"
+          ],
+          [
+            "Punto de camiseta (jersey algodón/elastano)",
+            "1.3 a 1.5",
+            "Costura plana sin ondas ni efecto lechuga",
+            "No tires de la tela por detrás al coser"
+          ],
+          [
+            "Licra deportiva, baño, canalé muy elástico",
+            "1.6 a 1.8",
+            "Compensa el estiramiento extremo del elastano",
+            "Combina con aguja Stretch o Ball Point"
+          ],
+          [
+            "Fruncido decorativo rápido en volantes",
+            "2.0 (Máximo)",
+            "Recoge la tela formando un frunce uniforme",
+            "Aumenta también el largo de puntada a 4 mm"
+          ],
+          [
+            "Seda, gasa, organza, viscosa ultrafina",
+            "0.7 a 0.8",
+            "Estira levemente el tejido para evitar arrugas",
+            "Reduce un poco la presión del prensatelas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo hacer frunces rápidos usando el diferencial al 2.0",
+      "level": 2,
+      "paragraphs": [
+        "Además de corregir defectos, el transporte diferencial al 2.0 es una herramienta creativa estupenda para fruncir volantes de faldas, mangas o cojines en una sola pasada sin tener que pasar dos pespuntes largos y tirar de los hilos a mano.",
+        "Para lograr un frunce marcado en telas ligeras como algodón fino, tul o batista, sigue estos pasos:"
+      ],
+      "bullets": [
+        "Coloca el dial del transporte diferencial en el máximo (2.0).",
+        "Aumenta el largo de puntada al máximo (habitualmente 4 mm) para que la máquina recoja más tela por cada ciclo.",
+        "Si quieres todavía más frunce en una sola capa, sube ligeramente la tensión de las dos agujas (de 4 a 6) y cose sin sujetar ni frenar la tela por delante."
+      ]
+    },
+    {
+      "heading": "Errores comunes que arruinan el efecto del transporte diferencial",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente cuando alguien estrena una remalladora es tirar de la tela por detrás con la mano izquierda o frenarla por delante con la derecha. Si tiras de una camiseta de punto mientras coses, anulas por completo el trabajo del diferencial en 1.5 y provocas ondas igual.",
+        "Deja que los dientes guíen la prenda por sí solos: tus manos solo deben acompañar y alinear los bordes antes de llegar a la cuchilla. También conviene revisar el tornillo superior de presión del prensatelas si coses telas muy esponjosas como sudadera gruesa o polar: aliviar ligeramente esa presión junto con un diferencial en 1.3-1.5 evita que el pie aplaste y estire el tejido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué número debe estar el transporte diferencial para costura normal?",
+      "answer": "El valor estándar neutro es 1.0 (en algunas máquinas marcado también con una letra N). En esa posición ambos dientes avanzan exactamente igual, lo cual es ideal para tejidos planos sin elasticidad como algodón, lino o loneta."
+    },
+    {
+      "question": "¿Por qué me salen ondas en el bajo de una camiseta aunque tenga el diferencial en 1.3?",
+      "answer": "En tejidos con alto porcentaje de elastano (como licra o punto fino viscosa), 1.3 puede quedarse corto: sube el diferencial a 1.5 o 1.7. Además, comprueba que no estás estirando la tela con tus manos al guiarla ni usando demasiada presión en el prensatelas."
+    },
+    {
+      "question": "¿Se puede cambiar el transporte diferencial mientras la máquina está cosiendo?",
+      "answer": "Es mejor detener el pedal durante un segundo antes de girar la ruleta lateral del diferencial, especialmente si vas a dar un salto grande (por ejemplo de 1.0 a 2.0), para no forzar el mecanismo interno de levas mientras los dientes están en movimiento."
+    },
+    {
+      "question": "¿Todas las remalladoras tienen transporte diferencial?",
+      "answer": "Prácticamente todas las remalladoras domésticas modernas (como Brother 1034D, Singer 14SH754, Juki MO-654DE o Janome) incluyen transporte diferencial regulable de 0.7 a 2.0. Solo modelos industriales antiguos o máquinas muy viejas de los años 80 carecen de este ajuste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto",
+    "que-aguja-lleva-una-remalladora-overlock-elx705"
+  ]
+}

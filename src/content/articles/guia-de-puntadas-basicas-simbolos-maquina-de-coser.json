@@ -1,0 +1,174 @@
+{
+  "id": 177,
+  "slug": "guia-de-puntadas-basicas-simbolos-maquina-de-coser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Guía de Puntadas Básicas de una Máquina de Coser y sus Símbolos",
+  "metaDescription": "Guía práctica sobre para que sirve cada puntada maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "para que sirve cada puntada maquina de coser",
+  "secondaryKeywords": [
+    "para que sirve cada puntada maquina de coser guia",
+    "para que sirve cada puntada maquina de coser paso a paso",
+    "para que sirve cada puntada maquina de coser costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"para que sirve cada puntada maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Promise 1409"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1343,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (Universal / Stretch)",
+    "needleSize": "70/10 a 90/14",
+    "pointType": "Universal (planos) / Stretch o Jersey (elásticas)",
+    "fabricMatch": "Algodón, lino, punto de camiseta, licra y sarga"
+  },
+  "directAnswer": "Los símbolos del selector de tu máquina de coser representan cinco familias funcionales: puntada recta (unir piezas y pespuntes), zigzag (sobrehilar bordes y coser elásticos), zigzag en tres pasos (gomas y lencería), puntada invisible (bajos ocultos) y puntadas elásticas reforzadas (bloque S1/S2 o triple recta para punto sin que parta el hilo). Aprender sus longitudes ideales evita frunces y roturas.",
+  "recommendedProduct": {
+    "badge": "Selector claro e intuitivo",
+    "title": "Singer Promise 1409 Máquina de Coser Mecánica",
+    "subtitle": "Modelo básico con 9 puntadas esenciales bien identificadas y dial independiente de largo de puntada",
+    "features": [
+      "Iconos gráficos claros en la ruleta para recta, zigzag, invisible y festón",
+      "Regulación de longitud de puntada de 0 a 4 mm para hilvanar o reforzar",
+      "Incluye ojalador en 4 pasos y prensatelas básicos para empezar sin líos"
+    ],
+    "queryES": "Singer Promise 1409 maquina de coser",
+    "queryUS": "Singer Promise 1409 sewing machine",
+    "ctaLabel": "Ver Singer Promise 1409 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo leer el dial de puntadas: iconos negros, azules o rojos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando te sientas por primera vez frente a una máquina de coser doméstica, la ruleta llena de rayitas inclinadas, triángulos y ondas puede resultar intimidante. Sin embargo, todas las marcas (Singer, Brother, Alfa, Janome) utilizan prácticamente los mismos símbolos estandarizados porque la geometría de cada puntada responde a una necesidad concreta de la tela.",
+        "Fíjate en los colores de tu selector. Si el dial muestra dos filas de dibujos por número —por ejemplo, iconos negros arriba e iconos azules o rojos abajo—, significa que el selector de largo de puntada tiene una posición especial marcada como 'S1', 'S2' o 'SS' (Stretch Stitch). Al girar la ruleta de largo hasta esa zona, la máquina activa un movimiento hacia delante y hacia atrás que dibuja las puntadas elásticas de color."
+      ]
+    },
+    {
+      "heading": "Puntada recta: centrada, a la izquierda y triple puntada reforzada",
+      "level": 2,
+      "paragraphs": [
+        "La puntada recta es el símbolo de una línea vertical discontinua y resuelve el 80 % de las costuras en tejidos planos (algodón, lino, popelín, sarga o loneta). Muchas máquinas ofrecen dos símbolos de puntada recta: uno con el trazo centrado y otro desplazado a la izquierda. La posición izquierda resulta muy útil para acercarse al borde de una cremallera o para que una tela fina no se hunda por el agujero ancho de la placa de aguja.",
+        "El ajuste de longitud cambia por completo su función: usa 2,0 mm en telas finas como gasa o batista, 2,5 mm como estándar universal para camisas y patchwork, 3,0 a 3,5 mm para pespuntes vistos en vaqueros y 4,0 mm para hilvanar a máquina o pasar hilos de fruncido."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Si ves un símbolo de tres rayitas paralelas juntas (triple puntada recta), úsalo en tiros de pantalón, asas de mochila o costuras de punto elástico: la máquina da dos pasos adelante y uno atrás, triplicando la resistencia sin romper al estirar."
+      }
+    },
+    {
+      "heading": "Zigzag clásico y zigzag en tres pasos: cuándo usar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "El icono de picos en forma de 'W' es la puntada en zigzag. Su función principal sin remalladora (overlock) es sobrehilar los bordes vivos de las telas planas para que no se deshilachen al lavarlas, ajustando un ancho de 4 a 5 mm y un largo de 2 a 2,5 mm justo en el canto de la tela.",
+        "Justo al lado suele aparecer un zigzag formado por tres puntaditas cortas en cada diagonal: es el zigzag tricot o en tres pasos. A diferencia del zigzag normal, que tiende a arrugar los bordes finos formando un cordón, el tricot mantiene la tela completamente plana. Es el recurso profesional en máquinas domésticas para coser gomas elásticas en ropa interior, reparar rasgones invisibles y rematar bordes de licra o bañadores."
+      ]
+    },
+    {
+      "heading": "Tabla guía de símbolos, uso exacto y ajuste recomendado",
+      "level": 2,
+      "paragraphs": [
+        "Consulta esta tabla rápida para saber qué dibujo seleccionar en tu máquina y qué longitud de puntada configurar según el tejido:"
+      ],
+      "table": {
+        "caption": "Guía de puntadas básicas de máquina de coser, símbolos y parámetros de ajuste",
+        "headers": [
+          "Símbolo / Nombre",
+          "Para qué sirve exactamente",
+          "Largo / Ancho ideal",
+          "Aguja recomendada"
+        ],
+        "rows": [
+          [
+            "Recta (línea vertical)",
+            "Unir telas planas, pespuntes y cremalleras",
+            "Largo 2,5 mm (3,5 mm en vaquero) / Ancho 0",
+            "Universal 80/12 o Jeans 90/14"
+          ],
+          [
+            "Zigzag estándar (picos)",
+            "Sobrehilar bordes, apliques y coser punto básico",
+            "Largo 2,0-2,5 mm / Ancho 4,0-5,0 mm",
+            "Universal 80/12 o Stretch 75/11"
+          ],
+          [
+            "Zigzag 3 pasos (tricot)",
+            "Pegar elásticos, lencería, licra y zurcidos",
+            "Largo 1,5-2,0 mm / Ancho 5,0 mm",
+            "Stretch 75/11 o Jersey 80/12"
+          ],
+          [
+            "Puntada invisible (rectas + pico)",
+            "Dobladillos ocultos en pantalones y faldas de vestir",
+            "Largo 2,5-3,0 mm / Ancho 3,0-4,0 mm",
+            "Universal 70/10 u 80/12"
+          ],
+          [
+            "Triple recta / Overlock falsa",
+            "Costuras de punto elástico y tiros reforzados",
+            "Dial en S1/SS (fijo) / Ancho 0 o 5 mm",
+            "Stretch 75/11 o Jersey 80/12"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Puntada invisible y puntada de ojal (los iconos más incomprendidos)",
+      "level": 2,
+      "paragraphs": [
+        "El dibujo de varias puntadas rectas seguidas de un pico hacia la izquierda representa la puntada invisible para dobladillos. Para que funcione, la tela debe doblarse con una técnica específica en 'S' (normalmente ayudada por el prensatelas de puntada invisible) de modo que los trazos rectos caigan sobre el margen interior y únicamente la punta del pico pellizque un hilo del derecho de la prenda.",
+        "Por su parte, los iconos rectangulares numerados del 1 al 4 (o un rectángulo entero con presillas arriba y abajo) corresponden al ojal para botones. En máquinas de 4 pasos seleccionas sucesivamente cada tramo del dibujo; en las de 1 paso colocas el botón en el prensatelas ojalador y la máquina completa todo el rectángulo sin que toques el dial."
+      ],
+      "bullets": [
+        "Haz siempre una prueba de 10 cm en un retal doble de la misma tela antes de coser el proyecto final.",
+        "Nunca gires el selector de puntadas mientras la aguja esté clavada en la tela; súbela siempre al punto más alto con el volante hacia ti.",
+        "Si el zigzag forma un cordón abultado en tela fina, afloja ligeramente la tensión superior (de 4 a 3) o pasa a zigzag en 3 pasos."
+      ]
+    },
+    {
+      "heading": "Qué puntadas elásticas usar si no tienes remalladora (overlock)",
+      "level": 2,
+      "paragraphs": [
+        "Confeccionar camisetas, mallas o ropa infantil en una máquina de coser convencional es perfectamente posible si eliges los símbolos adecuados. La regla básica es evitar la puntada recta normal en costuras que vayan a estirarse al ponerse la prenda, porque el hilo no acompaña la elasticidad del tejido y acaba reventando con un chasquido.",
+        "En su lugar, selecciona la puntada triple recta para costuras longitudinales que necesiten mucha firmeza, un zigzag estrecho y alargado (ancho 1,5 mm, largo 2,5 mm) para unir hombros y costados, o la puntada falsa overlock (una línea vertical con picos horizontales hacia un lado) para coser y rematar el borde del género de punto en una sola pasada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué puntada debo usar si no tengo remalladora para que la tela no se deshilache?",
+      "answer": "La más práctica es el zigzag estándar con ancho entre 4 y 5 mm y largo entre 2 y 2,5 mm cosiendo justo al borde de la tela, o bien la puntada falsa overlock (icono de línea recta con picos hacia un lado) si tu máquina incluye el bloque S1/SS."
+    },
+    {
+      "question": "¿Para qué sirve el símbolo S1 o SS en la ruleta de largo de puntada?",
+      "answer": "Indica el modo de puntadas elásticas (Stretch Stitch). Al alinear el dial de largo en S1 o SS, la máquina cose automáticamente los símbolos secundarios (generalmente en azul o rojo) dibujados en el selector principal, como la triple puntada recta o la falsa overlock."
+    },
+    {
+      "question": "¿Cuál es la longitud estándar de puntada recta para coser ropa?",
+      "answer": "El estándar general para telas medias como algodón, popelín o lino es de 2,5 mm. En telas muy finas como gasa conviene bajar a 1,8 o 2,0 mm, mientras que en mezclilla (vaquero) o pespuntes decorativos se sube a 3,0 o 3,5 mm."
+    },
+    {
+      "question": "¿Por qué se arruga la tela cuando hago un zigzag en el borde?",
+      "answer": "Ocurre por exceso de tensión en el hilo superior sobre un tejido ligero. Prueba a bajar la tensión de 4 a 2,5 o 3, utiliza una aguja más fina (70/10) o cambia al símbolo de zigzag en tres pasos (tricot), que mantiene el borde plano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 46,
+  "slug": "como-instalar-y-usar-prensatelas-doble-arrastre-walking-foot",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensatelas-y-accesorios-maquina",
+  "title": "Cómo Instalar y Usar el Prensatelas de Doble Arrastre Paso a Paso",
+  "metaDescription": "Guía práctica sobre como instalar usar prensatelas doble arrastre: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como instalar usar prensatelas doble arrastre",
+  "secondaryKeywords": [
+    "como instalar usar prensatelas doble arrastre guia",
+    "como instalar usar prensatelas doble arrastre paso a paso",
+    "como instalar usar prensatelas doble arrastre costura",
+    "prensatelas y accesorios maquina consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como instalar usar prensatelas doble arrastre\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Even Feed Walking Foot"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Prensatelas Walking Foot (Caña baja/alta)",
+    "needleSize": "80/12 a 100/16 según tejido",
+    "pointType": "Arrastre sincronizado superior e inferior",
+    "fabricMatch": "Acolchado, polipiel, rayas, cuadros, minky y licra"
+  },
+  "directAnswer": "Para instalar correctamente el prensatelas de doble arrastre (walking foot), desenrosca y retira por completo el adaptador Snap-On de la barra de prensatelas, sitúa el brazo en forma de horquilla (U) montado justo encima del tornillo de la aguja y atornilla el cuerpo del accesorio a la barra. Antes de coser, gira el volante a mano para verificar que el mecanismo sube y baja sincronizado sin rozar.",
+  "recommendedProduct": {
+    "badge": "Accesorio esencial",
+    "title": "Prensatelas de Doble Arrastre Singer Even Feed (Caña Baja)",
+    "subtitle": "Pie de arrastre sincronizado con guía de acolchado para evitar desplazamientos en múltiples capas",
+    "features": [
+      "Dientes superiores que avanzan la tela al mismo ritmo que los dientes inferiores",
+      "Compatible con máquinas de caña baja Singer, Brother, Alfa, Janome y Juki domésticas",
+      "Incluye varilla guía metálica ajustable para coser líneas paralelas de acolchado"
+    ],
+    "queryES": "Singer prensatelas doble arrastre caña baja",
+    "queryUS": "Singer Even Feed Walking Foot low shank",
+    "ctaLabel": "Ver prensatelas doble arrastre en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Para qué sirve el doble arrastre y cuándo marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "En una máquina doméstica convencional, los dientes metálicos inferiores empujan la capa de tela que toca la placa, mientras que el prensatelas liso presiona desde arriba por simple fricción. Cuando coses varias capas con relleno (como un sándwich de patchwork con guata), telas resbaladizas, terciopelo o polipiel, la capa superior se frena y acaba sobrando varios centímetros al final de la costura.",
+        "El prensatelas de doble arrastre (walking foot) incorpora unos pequeños dientes internos que bajan y avanzan cada vez que sube la aguja. De ese modo, ambas caras del tejido avanzan exactamente a la misma velocidad, manteniendo cuadros, rayas y costuras largas perfectamente alineados."
+      ]
+    },
+    {
+      "heading": "Instalación paso a paso sin dañar la barra de aguja",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al estrenar un walking foot es olvidar retirar la caña corta del adaptador rápido o dejar la horquilla metálica por debajo del tornillo de la aguja, lo que impide que el mecanismo se mueva o dobla la barra.",
+        "Sigue este orden exacto con la máquina apagada por seguridad:"
+      ],
+      "bullets": [
+        "Apaga la máquina, sube la aguja al punto más alto y retira el prensatelas actual junto con su adaptador metálico desatornillando el tornillo lateral de la barra.",
+        "Coloca la horquilla (brazo en forma de C o U) del prensatelas de doble arrastre abrazando por encima y por debajo el tornillo o vástago lateral que sujeta la aguja.",
+        "Encaja la ranura trasera del prensatelas en la barra vertical de presión y vuelve a apretar firmemente el tornillo de sujeción (usa un destornillador corto si hace falta).",
+        "Gira el volante lateral hacia ti al menos dos vueltas completas a mano para confirmar que el brazo sube y baja con suavidad y que la aguja cae centrada en la abertura."
+      ]
+    },
+    {
+      "heading": "Ajustes recomendados según el material que vas a coser",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el prensatelas de doble arrastre facilita enormemente el avance, la longitud de puntada, el tipo de aguja y la velocidad deben adaptarse al grosor y la elasticidad del proyecto.",
+        "Usa esta tabla de referencia rápida para configurar tu máquina:"
+      ],
+      "table": {
+        "caption": "Configuración de máquina recomendada con prensatelas de doble arrastre",
+        "headers": [
+          "Proyecto o tejido",
+          "Aguja recomendada",
+          "Largo de puntada",
+          "Velocidad y notas clave"
+        ],
+        "rows": [
+          [
+            "Acolchado recto (patchwork + guata)",
+            "Quilting 80/12 o 90/14",
+            "3,0 - 3,5 mm",
+            "Velocidad media; usa la varilla guía lateral"
+          ],
+          [
+            "Polipiel, vinilo y tela encerada",
+            "Microtex o Jeans 90/14",
+            "3,0 - 3,5 mm",
+            "Puntada larga para no perforar en exceso"
+          ],
+          [
+            "Minky, terciopelo y pelo largo",
+            "Stretch 75/11 o Universal 80/12",
+            "2,8 - 3,2 mm",
+            "Sujeta con pinzas; cose en dirección del pelo"
+          ],
+          [
+            "Licra, punto elástico y sudadera",
+            "Stretch 75/11 o Jersey 80/12",
+            "2,5 - 3,0 mm",
+            "Puntada rayo o zigzag estrecho (máx. 3 mm)"
+          ],
+          [
+            "Casado de rayas y cuadros",
+            "Universal 80/12",
+            "2,5 - 3,0 mm",
+            "Cose de arriba abajo sin tirar de la tela"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo usar la varilla guía para acolchar líneas paralelas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de prensatelas de doble arrastre incluyen una barra metálica doblada en ángulo recto que se introduce por un orificio trasero o lateral del cuerpo plástico. Esta guía de acolchado (quilting bar) permite coser costuras rectas equidistantes sin tener que marcar toda la colcha con rotulador o tiza.",
+        "Para usarla, cose primero una línea maestra siguiendo una costura o marca central. Después inserta la varilla, ajústala a la distancia deseada (por ejemplo, 2,5 cm o 5 cm) y apóyala visualmente sobre la costura anterior mientras avanzas. Recuerda que puedes insertarla tanto por el lado derecho como por el izquierdo según cómo manejes el volumen del quilt."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Con el prensatelas de doble arrastre montado, evita coser a máxima velocidad y no utilices la palanca de marcha atrás de forma brusca. La mayoría de mecanismos domésticos están diseñados para avanzar hacia delante; para rematar, da dos puntadas cortas al principio o saca los hilos hacia atrás y anuda."
+      }
+    },
+    {
+      "heading": "Errores frecuentes que dañan el mecanismo y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El prensatelas de doble arrastre contiene piezas internas pequeñas y muelles de retorno que pueden romperse si se fuerzan. El primer fallo grave es seleccionar puntadas decorativas complejas que mueven la tela hacia atrás y hacia delante de forma continua: el diente superior del walking foot choca contra ese movimiento inverso y puede doblar la horquilla.",
+        "El segundo fallo es girar la tela en una esquina con la aguja arriba o con el prensatelas bajado sin levantar la palanca lo suficiente. Para girar 90 grados en un acolchado, deja siempre la aguja clavada dentro de la tela, sube la palanca del prensatelas, gira suavemente la pieza y vuelve a bajar antes de coser. Por último, no dejes el tornillo flojo: la vibración continua acabará soltando el pie en plena costura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer zigzag con el prensatelas de doble arrastre?",
+      "answer": "Sí, pero únicamente si tu modelo tiene abertura horizontal ancha y siempre comprobando el ancho máximo en vacío con el volante. En la mayoría de walking foot estándar se puede usar zigzag estrecho (hasta 3 o 4 mm) o puntada elástica de tres pasos, pero nunca puntadas decorativas anchas ni ojales."
+    },
+    {
+      "question": "¿Por qué hace un ruido rítmico de golpeteo al coser?",
+      "answer": "Un leve sonido de clic mecánico en cada puntada es completamente normal: es la horquilla subiendo y bajando los dientes superiores al ritmo de la barra de aguja. Si el ruido es metálico seco o notas golpes fuertes, detente de inmediato porque algo roza o está mal atornillado."
+    },
+    {
+      "question": "¿Sirve el prensatelas de doble arrastre para coser polipiel?",
+      "answer": "Sí, es una de las mejores soluciones junto al prensatelas de teflón. Si la polipiel es muy pegajosa en la cara superior, puedes pegar un trocito de cinta adhesiva mate (washi tape o cinta de carrocero) en la base del pie para combinar doble arrastre con deslizamiento suave."
+    },
+    {
+      "question": "¿Hay que bajar los dientes de arrastre de la máquina para usarlo?",
+      "answer": "No. Al contrario: los dientes inferiores de la máquina deben estar siempre subidos. El prensatelas de doble arrastre trabaja en equipo con los dientes inferiores para sujetar la tela como un sándwich desde arriba y desde abajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-prensatelas-universales-maquina-de-coser",
+    "mejores-prensatelas-doble-arrastre-walking-foot",
+    "como-saber-si-mi-maquina-es-cana-baja-alta-o-inclinada",
+    "como-coser-cremallera-invisible-perfecta-con-prensatelas"
+  ]
+}

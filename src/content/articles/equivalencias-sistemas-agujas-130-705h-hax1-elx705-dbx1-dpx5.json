@@ -1,0 +1,175 @@
+{
+  "id": 175,
+  "slug": "equivalencias-sistemas-agujas-130-705h-hax1-elx705-dbx1-dpx5",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Equivalencias de Sistemas de Agujas: 130/705 H, HAx1, ELx705 y DBx1",
+  "metaDescription": "Guía práctica sobre equivalencias sistemas agujas 130 705 h hax1 dbx1: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "equivalencias sistemas agujas 130 705 h hax1 dbx1",
+  "secondaryKeywords": [
+    "equivalencias sistemas agujas 130 705 h hax1 dbx1 guia",
+    "equivalencias sistemas agujas 130 705 h hax1 dbx1 paso a paso",
+    "equivalencias sistemas agujas 130 705 h hax1 dbx1 costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"equivalencias sistemas agujas 130 705 h hax1 dbx1\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz 130/705 H",
+    "Groz-Beckert DBx1"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1278,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H · HAx1 · ELx705 · DBx1 · DPx5",
+    "needleSize": "60/8 a 120/19 según sistema",
+    "pointType": "Talón plano (doméstico) vs Talón redondo (industrial)",
+    "fabricMatch": "Máquinas domésticas, remalladoras, recubridoras e industriales planas"
+  },
+  "directAnswer": "El sistema 130/705 H y el HAx1 (o 15x1) son equivalentes directos de talón plano para máquinas de coser domésticas convencionales. En cambio, ELx705 es exclusivo para remalladoras y recubridoras con doble ranura para evitar saltos de puntada, mientras que DBx1 (16x231) y DPx5 (135x5) son agujas industriales de talón completamente redondo que nunca deben montarse en máquinas caseras.",
+  "recommendedProduct": {
+    "badge": "Estándar doméstico fiable",
+    "title": "Schmetz Surtido Universal 130/705 H (70/10 a 100/16)",
+    "subtitle": "Estuche de agujas de talón plano compatibles con Singer, Brother, Alfa, Janome y Juki domésticas",
+    "features": [
+      "Sistema 130/705 H / HAx1 universal con código de color en el cuello",
+      "Incluye calibres finos, medios y gruesos para cubrir del popelín al vaquero",
+      "Ojo pulido de alta precisión que reduce roturas de hilo y saltos de puntada"
+    ],
+    "queryES": "Schmetz 130/705 H surtido agujas",
+    "queryUS": "Schmetz 130/705 H needles assortment",
+    "ctaLabel": "Ver estuche Schmetz en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué existen tantos códigos para una misma aguja de coser",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar agujas de repuesto es habitual encontrar cajas que indican 130/705 H, otras marcadas como HAx1, paquetes antiguos de Singer etiquetados como 2020 y blísteres japoneses con el código 15x1. Aunque parezcan referencias distintas, todas describen prácticamente la misma geometría básica de aguja doméstica.",
+        "La confusión nace porque cada región y fabricante histórico bautizó su propio estándar de medición. En Europa se impuso la nomenclatura métrica 130/705 H (donde 130 indica la longitud desde el talón hasta la parte superior del ojo y 705 la forma del talón plano), mientras que en Asia y el estándar industrial se utilizó HAx1 o 15x1. Conocer estas equivalencias evita comprar cajas erróneas o pensar que tu máquina requiere una aguja exclusiva imposible de encontrar."
+      ]
+    },
+    {
+      "heading": "Diferencia real entre 130/705 H, HAx1 y 2020 en máquinas domésticas",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una máquina de coser doméstica moderna (Brother, Singer, Alfa, Janome, Bernina, Elna o Juki casera), puedes usar indistintamente agujas marcadas como 130/705 H, HAx1, 15x1 o Singer 2020. Todas comparten un talón con una cara plana trasera que garantiza que el ojo quede alineado exactamente frente al garfio al apretar el tornillo.",
+        "La única letra adicional que sí cambia la funcionalidad es el sufijo después del código: una 'S' o 'SUK' indica punta de bola para punto, 'J' señala punta aguda reforzada para vaquero (Jeans) y 'E' o 'Emb' identifica agujas de bordado con ojo alargado. En el caso de Singer, el código 2020 corresponde a punta universal, 2045 a punta de bola (Jersey/Stretch) y 2026 a punta Jeans."
+      ],
+      "callout": {
+        "label": "Regla del taller",
+        "text": "Si dudas al mirar una aguja suelta en el costurero, pasa el dedo por la parte superior (el talón): si tiene una cara plana y otra redondeada, es doméstica (130/705 H / HAx1 / ELx705). Si el cilindro es 100 % redondo de arriba abajo, pertenece a una máquina industrial."
+      }
+    },
+    {
+      "heading": "Cuándo es obligatorio usar ELx705 en lugar de HAx1",
+      "level": 2,
+      "paragraphs": [
+        "Muchas remalladoras domésticas básicas aceptan agujas 130/705 H o HAx1 en su manual, pero las máquinas overlock modernas de alta velocidad y prácticamente todas las recubridoras (coverstitch) exigen el sistema ELx705. Aunque a simple vista parece idéntica a una aguja doméstica normal porque también tiene talón plano, su diseño interno es distinto.",
+        "La aguja ELx705 incorpora una segunda ranura longitudinal en la parte posterior y un rebaje (rebajo o scarf) ligeramente más largo y profundo. Esto facilita que los áncoras (loopers) de la remalladora o recubridora capturen el bucle de hilo inferior a gran velocidad sin rozar la aguja ni provocar puntadas saltadas en licra o costuras gruesas. Además, la versión ELx705 CR lleva recubrimiento de cromo para disipar el calor y durar más."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de equivalencias entre sistemas domésticos e industriales",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla de referencia rápida para cruzar códigos europeos, americanos y japoneses antes de pedir recambios:"
+      ],
+      "table": {
+        "caption": "Equivalencias exactas de los principales sistemas de agujas para máquina de coser",
+        "headers": [
+          "Sistema principal",
+          "Códigos equivalentes",
+          "Forma del talón",
+          "Máquinas compatibles"
+        ],
+        "rows": [
+          [
+            "130/705 H",
+            "HAx1, 15x1, SY 2020, HAx1SP (Stretch)",
+            "Talón plano (2,02 mm)",
+            "Máquinas de coser domésticas planas y zigzag"
+          ],
+          [
+            "ELx705",
+            "SY 2922, 2022 (con doble ranura)",
+            "Talón plano (2,02 mm)",
+            "Remalladoras overlock y recubridoras domésticas"
+          ],
+          [
+            "DBx1",
+            "16x231, 16x257, 1738, 287 WH",
+            "Talón redondo fino (1,62 mm)",
+            "Máquinas industriales de pespunte recto ligeras/medias"
+          ],
+          [
+            "DPx5",
+            "135x5, 135x7, SY 1955",
+            "Talón redondo grueso (2,00 mm)",
+            "Industriales de arrastre medio/pesado, ojaladoras y presilladoras"
+          ],
+          [
+            "DCx27",
+            "B27, 1886, MY 1023",
+            "Talón redondo corto (2,02 mm)",
+            "Remalladoras overlock industriales de 3, 4 y 5 hilos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "DBx1 frente a DPx5: por qué no se pueden intercambiar en taller industrial",
+      "level": 2,
+      "paragraphs": [
+        "En costura industrial es muy frecuente confundir las agujas DBx1 (16x231) con las DPx5 (135x5), ya que ambas tienen talón redondo y una longitud total muy parecida. Sin embargo, el diámetro del talón cambia por completo: las DBx1 miden 1,62 mm en el vástago superior, mientras que las DPx5 alcanzan los 2,00 mm.",
+        "Si intentas meter una DPx5 en una máquina plana calibrada para DBx1, directamente no entrará en el alojamiento de la barra de aguja. A la inversa, si colocas una DBx1 fina en una máquina de triple arrastre o pespunte pesado pensada para DPx5, la aguja bailará dentro del soporte, perderá el centrado respecto al garfio y acabará partiéndose en la primera costura gruesa."
+      ],
+      "bullets": [
+        "Nunca montes una aguja de talón redondo (DBx1 o DPx5) en una máquina doméstica: no podrás orientar el ojo hacia el frente con exactitud y golpeará la cápsula del garfio.",
+        "Verifica siempre el diámetro del talón y la distancia hasta el ojo en el manual técnico de tu máquina industrial antes de cambiar de proveedor.",
+        "En remalladoras industriales (DCx27 / B27) las agujas son notablemente más cortas que una DBx1; usar una aguja más larga doblará los áncoras al instante."
+      ]
+    },
+    {
+      "heading": "Cómo leer el código de grosor junto al sistema (Nm vs Singer)",
+      "level": 2,
+      "paragraphs": [
+        "Además del sistema, en la caja verás dos cifras separadas por una barra, por ejemplo 80/12 o 90/14. El primer número corresponde al sistema métrico europeo (Nm) e indica el diámetro real de la caña de la aguja en centésimas de milímetro: una 80 mide 0,80 mm de grosor y una 100 mide exactamente 1,00 mm.",
+        "El segundo número (12, 14, 16) pertenece a la escala americana tradicional de Singer y crece de forma proporcional. Así, una aguja 70/10 equivale a tejidos muy finos como gasa o batista; 80/12 es el comodín diario para algodón y sábanas; 90/14 cubre sarga, lona ligera y punto grueso; y 100/16 o 110/18 se reserva para pantalón vaquero (jean), lonas y marroquinería ligera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar agujas HAx1 en una máquina que pide 130/705 H?",
+      "answer": "Sí, completamente. 130/705 H, HAx1 y 15x1 son exactamente el mismo estándar de aguja doméstica con talón plano. Solo debes fijarte en el grosor (70/10, 80/12, 90/14) y en el tipo de punta adecuado para tu tela."
+    },
+    {
+      "question": "¿Qué pasa si uso agujas 130/705 H normales en mi remalladora en vez de ELx705?",
+      "answer": "En telas planas finas muchas remalladoras funcionan con 130/705 H sin problemas, pero en tejidos elásticos o costuras gruesas es mucho más probable que salten puntadas porque les falta la segunda ranura posterior propia del sistema ELx705."
+    },
+    {
+      "question": "¿Sirven las agujas industriales DBx1 para una máquina doméstica Singer o Brother?",
+      "answer": "No. Las DBx1 tienen el talón completamente redondo y más fino (1,62 mm), mientras que las domésticas requieren talón plano de 2,02 mm (130/705 H) para alinear correctamente la ranura y el rebaje frente al garfio."
+    },
+    {
+      "question": "¿Cómo sé qué sistema usa una máquina industrial antigua sin manual?",
+      "answer": "Mide el diámetro del talón con un pie de rey (calibre) y la longitud desde la base del talón hasta la parte superior del ojo. Si el talón mide 1,62 mm suele ser DBx1; si mide 2,00 mm y es de arrastre medio/pesado suele corresponder a DPx5 (135x5)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

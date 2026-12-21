@@ -1,0 +1,257 @@
+{
+  "id": 288,
+  "slug": "brother-se700-vs-brother-pe900-combinada-o-bordadora",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Brother SE700 vs Brother PE900: ¿Combinada o Solo Bordadora?",
+  "metaDescription": "Comparativa Brother SE700 vs Brother PE900: diferencias técnicas, rendimiento real en costura y cuál conviene comprar en Amazon.",
+  "primaryKeyword": "brother se700 vs brother pe900 diferencias",
+  "secondaryKeywords": [
+    "brother se700 vs brother pe900 diferencias amazon",
+    "brother se700 vs brother pe900 diferencias opiniones",
+    "brother se700 vs brother pe900 diferencias comparativa",
+    "remalladoras y bordadoras costura"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"brother se700 vs brother pe900 diferencias\" con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Brother SE700",
+    "Brother PE900",
+    "Brother Innov-is M380D"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "11 min de lectura",
+  "wordCount": 2146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-E / HAx130EB (Bordado) + 130/705 H (SE700)",
+    "needleSize": "75/11 (bordado estándar) y 90/14 (toallas/gorras)",
+    "pointType": "Ojo grande + punta de bola ligera",
+    "fabricMatch": "Personalización de ropa, parches, toallas, monogramas y confección"
+  },
+  "directAnswer": "La decisión entre la Brother SE700 y la Brother PE900 no va de calidad de bordado sino de espacio de bastidor y función: la Brother SE700 es una máquina combinada 2 en 1 (cose y borda) con bastidor máximo de 10x10 cm (4\"x4\"); la Brother PE900 es exclusivamente bordadora (no cose costuras rectas normales), pero sube al bastidor grande de 13x18 cm (5\"x7\") y añade corte automático de saltos de hilo (jump stitch). Si ya tienes máquina de coser, la PE900 es muy superior para bordar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Brother SE700 vs Brother PE900 y alternativas de bordado",
+    "headers": [
+      "Modelo",
+      "Función",
+      "Área máxima de bordado",
+      "Corte de saltos (Jump Stitch)",
+      "Conectividad y uso ideal"
+    ],
+    "rows": [
+      [
+        "Brother SE700",
+        "Combinada (cose + borda)",
+        "10 x 10 cm (4\" x 4\")",
+        "No (corte manual entre saltos)",
+        "Wi-Fi + USB · Principiantes 2 en 1"
+      ],
+      [
+        "Brother PE900",
+        "Solo bordadora dedicada",
+        "13 x 18 cm (5\" x 7\")",
+        "Sí (automático)",
+        "Wi-Fi + USB · Emprendimiento y hogar serio"
+      ],
+      [
+        "Brother Innov-is M380D",
+        "Combinada europea (cose + borda)",
+        "10 x 10 cm (4\" x 4\")",
+        "No",
+        "Wi-Fi + USB + diseños Disney (230V)"
+      ],
+      [
+        "Janome Memory Craft 500E",
+        "Solo bordadora semi-pro",
+        "20 x 28 cm (7,9\" x 11\")",
+        "Sí (automático)",
+        "USB + mesa extensible · Negocio y espalda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brother SE700",
+      "badge": "Mejor combinada 2 en 1 económica",
+      "bestFor": "Aficionadas con poco espacio que quieren una sola máquina para coser prendas y hacer bordados pequeños",
+      "compatibility": "Archivos .PES por Wi-Fi (Artspira/Design Database Transfer) o USB; agujas 130/705 H y H-E",
+      "material": "Chasis metálico interior con brazo de bordado desmontable y pantalla táctil LCD a color",
+      "weight": "9,5 kg (con unidad de bordado)",
+      "priceRange": "480 € - 590 €",
+      "keySpecs": [
+        "Área máxima de bordado de 10 x 10 cm (4\" x 4\") con 135 diseños y 10 fuentes integradas",
+        "Modo costura completo con 103 puntadas utilitarias/decorativas y 10 ojales automáticos",
+        "Conectividad inalámbrica Wi-Fi para enviar diseños .PES desde PC o móvil sin cables",
+        "Pantalla táctil a color de 3,7\" para rotar, escalar y previsualizar colores"
+      ],
+      "pros": [
+        "Ocupa el espacio de una sola máquina si vives en un piso pequeño",
+        "Envío inalámbrico de diseños por Wi-Fi muy cómodo respecto a la antigua SE600",
+        "Cose con suavidad ropa, bolsos y patchwork cuando desmontas la unidad de bordado"
+      ],
+      "cons": [
+        "El bastidor de 10 x 10 cm se queda pequeño enseguida para nombres largos o espaldas de sudadera",
+        "No corta automáticamente los hilos de salto entre letras (hay que recortarlos a mano con tijera curva)"
+      ],
+      "analysis": "La Brother SE700 actualiza a la veterana SE600 añadiendo conectividad Wi-Fi para transferir archivos .PES directamente desde el ordenador o la app Artspira sin depender todo el día de memorias USB. Como máquina de costura, ofrece 103 puntadas muy bien resueltas, cortahílos automático al final de la costura y un arrastre suave para confección diaria. Como bordadora, es ideal para escudos de pecho, iniciales en baberos, toallas de mano o parches pequeños de hasta 10 x 10 cm. Sin embargo, cambiar entre modo costura y modo bordado implica desmontar el brazo y cambiar la placa/prensatelas, y su bastidor de 4x4 pulgadas limita bastante si quieres vender ropa personalizada.",
+      "queryES": "Brother SE700 maquina coser y bordar",
+      "queryUS": "Brother SE700 sewing and embroidery machine"
+    },
+    {
+      "name": "Brother PE900",
+      "badge": "Ganadora indiscutible para bordar",
+      "bestFor": "Quienes ya tienen máquina de coser y buscan bordar sudaderas, toallas, nombres largos o vender por encargo",
+      "compatibility": "Archivos .PES por Wi-Fi y USB; agujas de bordado Organ 15x1 ST / Schmetz 130/705 H-E",
+      "material": "Chasis reforzado de bordadora dedicada con brazo de bordado integrado y pantalla táctil 3,7\"",
+      "weight": "10,2 kg",
+      "priceRange": "850 € - 1.050 €",
+      "keySpecs": [
+        "Bastidor grande de 13 x 18 cm (5\" x 7\") que permite bordar diseños medianos sin recolocar la tela",
+        "Corte automático de hilos de salto (Jump Stitch Trimming) programable",
+        "193 diseños integrados, 13 fuentes de bordado y transferencia Wi-Fi / USB",
+        "Sensor de rotura de hilo superior e inferior y velocidad de hasta 650 ppm"
+      ],
+      "pros": [
+        "El salto de 10x10 cm a 13x18 cm multiplica por más de dos el área útil de bordado",
+        "El corte automático de saltos entre letras deja acabados limpios y ahorra muchísimo trabajo manual",
+        "Al ser dedicada, siempre está montada y lista para bordar mientras coses en tu otra máquina"
+      ],
+      "cons": [
+        "No tiene dientes de arrastre ni puntadas de costura normal: solo borda",
+        "Requiere una inversión inicial bastante superior a la SE700"
+      ],
+      "analysis": "La Brother PE900 (sucesora de la celebrada PE800) resuelve las dos mayores frustraciones de las bordadoras de entrada: el tamaño del bastidor y los hilos sueltos entre letras. Con un campo de 13 x 18 cm puedes bordar nombres completos en mochilas infantiles, logotipos amplios en el pecho de sudaderas y bloques de patchwork 'in-the-hoop' sin tener que partir el diseño en dos bastidorados. Además, incorpora cortador automático de saltos de hilo (jump stitch): cuando termina la letra 'A' y salta a la 'B', la máquina corta la hebra automáticamente por debajo en lugar de dejar un puente largo que luego tengas que recortar con tijeritas. Si ya tienes una máquina de coser básica en casa, la PE900 es la compra más inteligente.",
+      "queryES": "Brother PE900 bordadora",
+      "queryUS": "Brother PE900 embroidery machine"
+    },
+    {
+      "name": "Brother Innov-is M380D",
+      "badge": "Mejor combinada europea 230V",
+      "bestFor": "Compradoras en España/Europa que buscan máquina combinada con garantía local y enchufe europeo",
+      "compatibility": "Archivos .PES por Wi-Fi/USB, corriente europea 220-240V, agujas 130/705 H-E",
+      "material": "Chasis metálico Brother con pantalla LCD táctil a color y unidad de bordado desmontable",
+      "weight": "9,6 kg",
+      "priceRange": "750 € - 890 €",
+      "keySpecs": [
+        "Equivalente europeo de gama combinada con 181 puntadas de costura y 200 diseños (65 Disney)",
+        "Área de bordado de 10 x 10 cm con conectividad Wi-Fi y puerto USB",
+        "Cortahílos automático de botón y sensor de hilo superior e inferior",
+        "Incluye licencia oficial de diseños Disney integrados en memoria"
+      ],
+      "pros": [
+        "Versión oficial europea 230V sin necesidad de transformador de voltaje",
+        "Muy silenciosa, con excelente arrastre en modo costura (181 puntadas)",
+        "Ideal para ropa infantil si te atraen los bordados oficiales de Disney"
+      ],
+      "cons": [
+        "Mantiene el límite de bastidor de 10 x 10 cm pese a su precio elevado",
+        "Si solo quieres bordar sin diseños Disney, la PE900 ofrece mayor área por precio similar"
+      ],
+      "analysis": "En Amazon España es muy habitual que la Brother SE700 aparezca únicamente como importación de EE. UU. (110V) o con stock limitado. La alternativa oficial europea equivalente es la Brother Innov-is M380D (o la M330E si buscas solo bordadora europea de 10x10 cm, y la NV880E si buscas equivalente europea a la PE900 con bastidor aún mayor de 16x26 cm). La M380D comparte el mismo enfoque 2 en 1 que la SE700, añadiendo más puntadas de costura y 65 diseños Disney con licencia, lista para enchufar directamente a 230V.",
+      "queryES": "Brother Innov is M380D bordadora",
+      "queryUS": "Brother M380D embroidery machine"
+    },
+    {
+      "name": "Janome Memory Craft 500E",
+      "badge": "Alternativa profesional para gran formato",
+      "bestFor": "Emprendedores de bordado personalizado, espaldas de chaquetas, toallas grandes y mantas",
+      "compatibility": "Archivos .JEF por USB; agujas de bordado 130/705 H-E / 15x1 ST",
+      "material": "Chasis pesado de aluminio fundido con mesa extensible extraancha incluida",
+      "weight": "11,5 kg",
+      "priceRange": "1.350 € - 1.650 €",
+      "keySpecs": [
+        "Enorme área de bordado máxima de 20 x 28 cm (7,9\" x 11\") con 4 bastidores incluidos",
+        "Velocidad ajustable de 400 a 860 ppm con corte automático de saltos",
+        "Incluye mesa extensible gigante para soportar el peso de toallas y mantas",
+        "Edición avanzada en pantalla táctil a color de 5 pulgadas"
+      ],
+      "pros": [
+        "Permite bordar diseños de espalda completa o mantas grandes de una sola vez",
+        "Construcción muy sólida y estable incluso a 800 puntadas por minuto",
+        "Incluye mesa extensible y múltiples bastidores sin compras extra"
+      ],
+      "cons": [
+        "Precio notablemente superior al de Brother SE700 y PE900",
+        "Utiliza formato .JEF de Janome en lugar de .PES (requiere convertir archivos si compras diseños .PES)"
+      ],
+      "analysis": "Si estás dudando con la PE900 porque planeas montar un pequeño negocio de personalización de batas, toallas de baño o chaquetas vaqueras, vale la pena mirar un escalón más arriba hacia la Janome Memory Craft 500E. Con un bastidor de hasta 20 x 28 cm, duplica con creces la capacidad de la PE900 y permite abordar proyectos que en un bastidor de 13 x 18 cm son imposibles sin dividir el diseño. Además, su mesa extensible incluida sostiene el peso de prendas voluminosas para que no tiren del brazo de bordado y descuadren el contorno.",
+      "queryES": "Janome Memory Craft 500E bordadora",
+      "queryUS": "Janome Memory Craft 500E embroidery machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Bastidor de 10x10 cm vs 13x18 cm: cuánto limita en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves '10 x 10 cm' frente a '13 x 18 cm' en una ficha técnica, la diferencia parece pequeña sobre el papel, pero en bordado real es abismal: 10 x 10 cm son 100 cm² de área, mientras que 13 x 18 cm son 234 cm² (más del doble de superficie bordable). En la Brother SE700, un nombre de 7 u 8 letras en tipografía script queda muy justo y obliga a reducir el tamaño de la fuente.",
+        "Con el bastidor de 13 x 18 cm de la Brother PE900 puedes bordar nombres amplios y legibles en mochilas, combinaciones de dibujo + nombre en un solo bastidorado, y diseños florales grandes para cojines o delantales sin tener que reubicar la tela."
+      ],
+      "bullets": [
+        "10 x 10 cm (SE700): ideal para iniciales, escudos escolares, bodys de bebé y parches pequeños.",
+        "13 x 18 cm (PE900): ideal para nombres largos, toallas, sudaderas de adulto, cojines y proyectos ITH (In The Hoop).",
+        "Recuerda que puedes usar un bastidor multiposición en la SE700, pero exige dividir el diseño en software y recolocar la tela con precisión."
+      ]
+    },
+    {
+      "heading": "La gran ventaja oculta de tener dos máquinas separadas",
+      "level": 2,
+      "paragraphs": [
+        "Quien compra una máquina combinada como la SE700 suele pensar que es comodísimo tenerlo todo en uno, pero en la práctica pronto descubre una limitación: mientras la máquina está bordando un diseño de 25 minutos, no puedes coser ni un solo pespunte hasta que termine, desenchufes la unidad de bordado, cambies el prensatelas de bordado por el de costura normal y cambies la bobina inferior.",
+        "Si ya tienes en casa una máquina de coser sencilla que funciona bien, comprar una bordadora dedicada como la Brother PE900 te permite ir cosiendo los costados o preparando el forro de un bolso en tu máquina de coser mientras la PE900 borda la tapa delantera al mismo tiempo."
+      ],
+      "callout": {
+        "label": "Atención al voltaje (110V vs 230V) en modelos Brother",
+        "text": "Tanto la Brother SE700 como la PE900 son referencias de catálogo estadounidense (110-120V). Si vives en España o Europa (230V) y las ves importadas en Amazon, necesitarás un transformador reductor de 230V a 110V de al menos 150-200W, o bien optar por sus hermanas europeas oficiales a 230V (Innov-is M380D o Innov-is NV880E)."
+      }
+    },
+    {
+      "heading": "Agujas, estabilizadores e hilo: el coste real después de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Sea cual sea el modelo que elijas, ten en cuenta que el bordado a máquina exige consumibles específicos distintos a la costura normal. Necesitarás agujas de bordado 75/11 y 90/14 (como Schmetz Embroidery 130/705 H-E u Organ Titanium 15x1 ST), hilo de bordar de poliéster o rayón 40 Wt arriba, e hilo fino de canilla específico (60 Wt o 90 Wt, normalmente blanco o negro) abajo.",
+        "Igualmente importante es contar con al menos tres tipos de estabilizador (entretela de bordado): tear-away (arrancable) para algodón plano y toallas, cut-away (recortable) obligatorio para camisetas de punto y sudaderas, y film hidrosoluble superior (topping) para que las puntadas no se hundan en el rizo de las toallas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿Brother SE700 o Brother PE900?",
+    "paragraphs": [
+      "Elige la Brother SE700 únicamente si NO tienes ninguna máquina de coser en casa, dispones de un espacio muy reducido donde solo cabe una máquina, y tus proyectos de bordado van a ser pequeños (monogramas, parches, logotipos de bolsillo de hasta 10 x 10 cm) combinados con costura de prendas.",
+      "Elige la Brother PE900 si ya posees una máquina de coser o si tu prioridad absoluta es bordar. El bastidor de 13 x 18 cm y el cortador automático de hilos de salto marcan una diferencia enorme en calidad de acabado y comodidad desde la primera semana.",
+      "Y si buscas comprar en Europa con enchufe directo a 230V y garantía local sin transformadores, revisa la Brother Innov-is M380D como equivalente combinada de la SE700, o sube a la Janome MC 500E si tu objetivo es el bordado comercial de gran formato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Brother PE900 puede hacer costuras rectas o zigzag normales?",
+      "answer": "No. La Brother PE900 es una bordadora dedicada exclusivamente al bordado con bastidor: no incluye dientes de arrastre ni prensatelas de costura convencional. Si necesitas coser y bordar en una sola máquina, necesitas un modelo combinado como la Brother SE700 o la Innov-is M380D."
+    },
+    {
+      "question": "¿Puedo bordar gorras armadas con la Brother SE700 o la PE900?",
+      "answer": "Al ser bordadoras domésticas de cama plana (no multiaguja de brazo libre tubular), no pueden bordar gorras rígidas con un bastidor cilíndrico tradicional, aunque sí puedes bordar viseras blandas o gorras de tela desestructuradas 'flotando' la gorra sobre estabilizador adhesivo en el bastidor plano."
+    },
+    {
+      "question": "¿Qué formato de archivos de bordado leen la SE700 y la PE900?",
+      "answer": "Ambas máquinas leen archivos en formato .PES (el estándar de Brother), que puedes transferir de forma inalámbrica por Wi-Fi mediante el software gratuito Design Database Transfer o la app Artspira, o bien cargándolos en un pendrive USB."
+    },
+    {
+      "question": "¿Necesito un programa de pago en el ordenador para usar estas bordadoras?",
+      "answer": "Para empezar no es obligatorio: puedes descargar o comprar diseños ya digitalizados en formato .PES y enviarlos directamente a la máquina. Solo necesitarás software de picaje (como Embrilliance, Hatch o Ink/Stitch gratuito) si quieres crear logotipos propios desde cero o combinar textos complejos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto",
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio"
+  ]
+}

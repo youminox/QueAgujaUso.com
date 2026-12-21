@@ -1,0 +1,169 @@
+{
+  "id": 155,
+  "slug": "que-marcador-tiza-o-boligrafo-usar-sin-manchar-la-tela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "planchado-merceria-y-taller",
+  "title": "Tiza, Jaboncillo o Rotulador Térmico: Cuál No Deja Manchas en Tela",
+  "metaDescription": "Guía práctica sobre mejor marcador tela costura que se borre: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "mejor marcador tela costura que se borre",
+  "secondaryKeywords": [
+    "mejor marcador tela costura que se borre guia",
+    "mejor marcador tela costura que se borre paso a paso",
+    "mejor marcador tela costura que se borre costura",
+    "planchado merceria y taller consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"mejor marcador tela costura que se borre\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Clover Chacopen",
+    "Prym Trickmarker"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Marcado textil sin residuo",
+    "needleSize": "No aplica (pre-costura)",
+    "pointType": "Tiza en polvo, jaboncillo, agua o calor",
+    "fabricMatch": "Algodón, lana, seda, polipiel y tejidos técnicos"
+  },
+  "directAnswer": "El marcador más seguro para no dejar manchas permanentes depende de si vas a planchar la prenda antes de borrar el trazo. Para líneas limpias y sin ceras grasas, el polvo de tiza con ruedecilla (como Clover Chacopen) se cepilla fácilmente en todo tipo de telas. Los rotuladores solubles en agua (Prym Trickmarker) son ideales en algodón y lino, mientras que los bolígrafos térmicos pueden dejar marcas blancas fantasma si la prenda se congela o se plancha sobre tejidos oscuros.",
+  "recommendedProduct": {
+    "badge": "Marcador profesional",
+    "title": "Clover Chacopen (Lápiz de Tiza en Polvo con Ruedecilla)",
+    "subtitle": "Marcador de tiza ultrafina en polvo con rueda metálica para trazos precisos sin ceras grasas",
+    "features": [
+      "Trazo fino de 1 mm que no deforma ni estira tejidos delicados o al bies",
+      "Polvo de tiza sin ceras que se elimina con un simple cepillado o lavado suave",
+      "Disponible en blanco, rosa, azul y amarillo con cartuchos recargables"
+    ],
+    "queryES": "Clover Chacopen marcador tiza costura",
+    "queryUS": "Clover Chaco Liner pen style chalk",
+    "ctaLabel": "Ver Clover Chacopen en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El peligro oculto de las ceras y los bolígrafos térmicos en sastrería",
+      "level": 2,
+      "paragraphs": [
+        "Marcar pinzas, centros de ojal o líneas de costura parece un paso menor, pero elegir el marcador equivocado puede arruinar una prenda terminada justo al pasar la plancha. El fallo más frecuente ocurre con los lápices de sastre de cera y las tizas triangulares baratas con alto contenido graso: si planchas por encima antes de cepillar la marca, el calor funde la cera y la fija de forma permanente dentro de la fibra.",
+        "Algo parecido sucede con los populares bolígrafos térmicos de tinta borrable por fricción (estilo Frixion). Aunque desaparecen al instante con el vapor de la plancha, la tinta no se evapora: simplemente se vuelve incolora por encima de 60 grados. Si la prenda viaja en invierno por debajo de 0 grados o entra en una cámara fría, los trazos reaparecen; además, sobre algodón oscuro o lino teñido, el residuo químico suele dejar un halo blanquecino imposible de quitar."
+      ]
+    },
+    {
+      "heading": "Diferencias reales entre jaboncillo, tiza en polvo, rotulador al agua y al aire",
+      "level": 2,
+      "paragraphs": [
+        "Cada herramienta de marcado responde a una química distinta y funciona mejor según el grosor y color del tejido. El jaboncillo tradicional de sastre (arcilla prensada sin cera) es excelente para paños de lana, sarga y vaquero, porque se desprende con un golpe suave de cepillo, aunque su trazo es más grueso y requiere afilarse a menudo con el canto de unas tijeras.",
+        "La tiza en polvo con ruedecilla (tipo Clover Chacopen o Prym) resuelve el problema del grosor: deposita una línea milimétrica de polvo seco sin arrastrar la tela, ideal para gasas, punto elástico y cortes al bies. Por otro lado, los rotuladores hidrosolubles azules (como Prym Trickmarker) permiten dibujar detalles minuciosos de bordado o patchwork que desaparecen al pulverizar agua fría, mientras que los rotuladores morados evanescentes se borran solos al contacto con el aire en 24-48 horas."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de planchar",
+        "text": "Nunca pases la plancha caliente sobre una marca de rotulador al agua o de tiza de cera. Elimina primero el trazo con un paño húmedo (en los solubles al agua) o con el cepillo (en tiza) antes de asentar la costura con vapor."
+      }
+    },
+    {
+      "heading": "Tabla comparativa de marcadores textiles según tela y método de borrado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de marcar el derecho de una camisa blanca, un abrigo oscuro o una pieza de polipiel, conviene saber cómo reacciona cada marcador al calor, al agua y al roce.",
+        "Consulta esta tabla técnica para elegir el marcador exacto sin riesgo de ceras ni halos permanentes:"
+      ],
+      "table": {
+        "caption": "Guía de marcadores de costura: ventajas, riesgos y tejidos compatibles",
+        "headers": [
+          "Tipo de marcador",
+          "Cómo se borra",
+          "Riesgo principal",
+          "Telas recomendadas"
+        ],
+        "rows": [
+          [
+            "Tiza en polvo con ruedecilla (Chacopen)",
+            "Cepillado suave o lavado",
+            "Puede espolvorearse en telas muy peludas",
+            "Algodón, lana, punto elástico, seda y bies"
+          ],
+          [
+            "Jaboncillo de arcilla sin cera",
+            "Cepillado o sacudida",
+            "Trazo ancho (2-3 mm) si no se afila",
+            "Paño, tweed, mezclilla, sarga y lona"
+          ],
+          [
+            "Rotulador soluble al agua (azul)",
+            "Agua fría sin jabón",
+            "El calor de la plancha o jabón alcalino fija la tinta",
+            "Algodón claro, patchwork, lino y bordado"
+          ],
+          [
+            "Rotulador evanescente al aire (morado)",
+            "Se desvanece solo en 12-72 h",
+            "Puede desaparecer antes de que termines el proyecto",
+            "Apliques rápidos, guías temporales y ojales"
+          ],
+          [
+            "Bolígrafo térmico (borrable con calor)",
+            "Plancha caliente (> 60 °C)",
+            "Deja halo blanco en telas oscuras y vuelve con el frío",
+            "Únicamente en márgenes de costura interiores"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo marcar telas difíciles: seda, terciopelo, polipiel y tejidos oscuros",
+      "level": 2,
+      "paragraphs": [
+        "En tejidos muy delicados como la seda natural, el raso de novia o el terciopelo, mojar una zona puntual con un rotulador al agua puede dejar un cerco de agua irreversible. En estos casos, el método más seguro sigue siendo el clásico hilo de hilvanar flojo (puntos flojos o bastardos) o la tiza blanca en polvo probada previamente en un retal.",
+        "Para polipiel, vinilo o telas impermeables que no se pueden pinchar con alfileres ni lavar en lavadora, evita los rotuladores permanentes o térmicos. Usa tiza blanca seca o lápices acuarelables blancos específicos para costura, que se limpian fácilmente con una bayeta ligeramente humedecida al terminar la pieza."
+      ]
+    },
+    {
+      "heading": "Buenas prácticas para evitar sorpresas en el taller",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los mejores marcadores de marca reconocida pueden reaccionar de forma inesperada ante ciertos aprestos industriales o tintes sintéticos. Dedicar diez segundos a comprobar un sobrante de tela evita horas de trabajo perdido.",
+        "Aplica estas normas básicas cada vez que estrenes una tela o un marcador nuevo:"
+      ],
+      "bullets": [
+        "Haz siempre una prueba en un retal de la misma tela y aplica el mismo método de borrado (agua, cepillo o plancha) antes de marcar la pieza principal.",
+        "Evita los colores rojo, amarillo o naranja de tizas con cera sobre telas blancas: sus pigmentos tardan mucho más en salir que el blanco.",
+        "Guarda los rotuladores al agua en posición horizontal y bien tapados para que la punta de fieltro no se seque ni pierda precisión.",
+        "Marca siempre por el revés de la tela siempre que el patrón lo permita, reservando el derecho solo para ojales, bolsillos de vivo o líneas de acolchado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no desaparece la marca de mi rotulador azul al agua después de planchar?",
+      "answer": "El calor de la plancha y el vapor fijan químicamente la tinta soluble en las fibras de algodón o poliéster. Si ya planchaste encima, prueba a lavar la prenda con agua fría y un poco de quitamanchas enzimático antes de volver a aplicar calor."
+    },
+    {
+      "question": "¿Se puede usar bolígrafo térmico tipo Frixion en colchas de patchwork?",
+      "answer": "Solo en zonas que vayan a quedar ocultas dentro del margen de costura. Si dibujas motivos de acolchado sobre el derecho de telas oscuras o de colores intensos, el químico transparente suele dejar una línea blanquecina visible al cabo de unos días."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el jaboncillo tradicional y la tiza de cera?",
+      "answer": "El jaboncillo auténtico está hecho de arcilla o talco prensado y desaparece al cepillar o lavar sin dejar grasa. La tiza de cera contiene parafina o estearina para durar más en el trazo, pero si se plancha encima deja una mancha aceitosa."
+    },
+    {
+      "question": "¿Qué marcador sirve mejor para marcar el punto de jersey negro?",
+      "answer": "Un lápiz de tiza en polvo blanco con ruedecilla (como Clover Chacopen blanco) o un portaminas de mina de tiza blanca. Ruedan suavemente sin enganchar el punto y se eliminan con un paño seco o lavado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-planchas-de-vapor-para-costura-y-patchwork",
+    "clover-wonder-clips-pinzas-costura-analisis-opiniones",
+    "diferencia-planchar-en-casa-vs-planchado-de-costura-presionar",
+    "como-usar-almohadilla-sastre-tailors-ham-y-clapper-madera"
+  ]
+}

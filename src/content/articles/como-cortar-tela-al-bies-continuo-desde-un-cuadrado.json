@@ -1,0 +1,162 @@
+{
+  "id": 185,
+  "slug": "como-cortar-tela-al-bies-continuo-desde-un-cuadrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Cómo Sacar Cinta al Bies Continua a Partir de un Cuadrado de Tela",
+  "metaDescription": "Guía práctica sobre como cortar tela al bies continuo paso a paso: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como cortar tela al bies continuo paso a paso",
+  "secondaryKeywords": [
+    "como cortar tela al bies continuo paso a paso guia",
+    "como cortar tela al bies continuo paso a paso paso a paso",
+    "como cortar tela al bies continuo paso a paso costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como cortar tela al bies continuo paso a paso\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Olfa RTY-2/DX 45 mm",
+    "Clover Embudo Bies"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1176,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Corte al Bies (45°)",
+    "needleSize": "Universal 75/11 u 80/12",
+    "pointType": "Cúter rotativo 45 mm",
+    "fabricMatch": "Popelín de algodón, batista, lino fino y raso"
+  },
+  "directAnswer": "Para sacar cinta al bies continua desde un cuadrado de tela, córtalo por la diagonal exacta a 45 grados, une los dos triángulos formando un paralelogramo por sus bordes rectos al hilo y marca líneas paralelas al ancho deseado. Al coser el tubo desplazando una tira respecto a la siguiente y cortar en espiral continua, obtendrás varios metros de bies sin desperdiciar tejido ni coser decenas de empalmes.",
+  "recommendedProduct": {
+    "badge": "Corte limpio al bies",
+    "title": "Olfa RTY-2/DX Cúter Rotativo Ergonómico 45 mm",
+    "subtitle": "Cuchilla de acero tungsteno con gatillo de seguridad para cortar tiras al bies sin estirar ni deformar los 45°",
+    "features": [
+      "Cuchilla circular de 45 mm que corta el bies sin levantar la tela de la mesa",
+      "Mango ergonómico con bloqueo automático al soltar el gatillo",
+      "Compatible con reglas acrílicas de patchwork para tiras exactas en milímetros"
+    ],
+    "queryES": "Olfa RTY-2 DX 45 mm cuter rotativo",
+    "queryUS": "Olfa RTY-2 DX 45mm rotary cutter",
+    "ctaLabel": "Ver cúter Olfa 45 mm en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué el método del bies continuo ahorra tela y tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesitas ribetear el contorno completo de una colcha, un mantel redondo o varios metros de escotes y sisas, cortar tiras diagonales sueltas sobre un paño grande genera triángulos de retal inutilizables en las esquinas y te obliga a unir decenas de costuras cortas a 45 grados.",
+        "La técnica del bies continuo aprovecha la geometría de un simple cuadrado de tela (por ejemplo, un fat quarter o un recorte de 40 x 40 cm) para transformarlo en una sola cinta larga en espiral. Se aprovecha prácticamente el 100 % del tejido y todas las uniones quedan ya cosidas antes de empezar a cortar la tira."
+      ]
+    },
+    {
+      "heading": "Paso 1: prepara el cuadrado y corta la diagonal a 45 grados",
+      "level": 2,
+      "paragraphs": [
+        "Antes de medir nada, plancha bien el tejido con vapor y recorta los orillos laterales, ya que suelen estar más tensos y encogen de forma distinta al resto de la pieza. Corta un cuadrado perfecto siguiendo el hilo recto (urdimbre) y el contrahilo (trama); cuanto más exacto sea el ángulo de 90 grados en las cuatro esquinas, más uniforme será tu cinta final.",
+        "Traza una línea diagonal de una esquina a la opuesta y corta por ella con un cúter rotativo o tijeras afiladas. Obtendrás dos triángulos rectángulos idénticos. Coloca ambos triángulos enfrentando los derechos de los bordes rectos laterales (no la hipotenusa diagonal) para formar un paralelogramo y cose con una puntada recta corta (1,8 a 2 mm) y margen de 0,6 cm (1/4 de pulgada). Abre la costura con la plancha para evitar bultos."
+      ],
+      "bullets": [
+        "Asegúrate de coser siempre dos bordes al hilo recto entre sí; si coses dos bordes al bies, la costura cederá y se ondulará.",
+        "Recorta las puntitas sobrantes de los márgenes de costura para que no asomen fuera del borde.",
+        "Al abrir la costura plana con la plancha, distribuyes el grosor en ambos lados y evitas topes al pasar la cinta por el embudo."
+      ]
+    },
+    {
+      "heading": "Paso 2: traza las líneas paralelas y calcula cuántos metros saldrán",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el paralelogramo con el revés hacia arriba y dibuja líneas paralelas a los bordes inclinados al bies utilizando una regla transparente y un marcador hidrosoluble o jaboncillo fino. El ancho entre líneas depende de si quieres un bies visto estrecho o un bies ancho para ribetear colchas.",
+        "Una vez marcadas todas las tiras, es probable que sobre una franja más estrecha en un extremo; recórtala para que todas las tiras tengan exactamente la misma anchura antes de formar el cilindro."
+      ],
+      "table": {
+        "caption": "Metros aproximados de cinta al bies continuo según el tamaño del cuadrado inicial",
+        "headers": [
+          "Tamaño del cuadrado",
+          "Ancho de tira (2,5 cm)",
+          "Ancho de tira (4 cm)",
+          "Ancho de tira (5 cm)"
+        ],
+        "rows": [
+          [
+            "30 x 30 cm",
+            "3,4 metros",
+            "2,1 metros",
+            "1,6 metros"
+          ],
+          [
+            "40 x 40 cm",
+            "6,2 metros",
+            "3,8 metros",
+            "3,0 metros"
+          ],
+          [
+            "50 x 50 cm",
+            "9,8 metros",
+            "6,1 metros",
+            "4,8 metros"
+          ],
+          [
+            "60 x 60 cm",
+            "14,2 metros",
+            "8,8 metros",
+            "7,0 metros"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso 3: une el tubo desplazado y corta en espiral sin parar",
+      "level": 2,
+      "paragraphs": [
+        "Este es el paso clave donde mucha gente se confunde: toma los dos bordes largos rectos que quedaron sin coser y enróllalos formando un tubo con los derechos enfrentados. En lugar de alinear la línea 1 con la línea 1, desplaza exactamente una tira hacia un lado para alinear el borde exterior con la primera marca.",
+        "Sujeta con alfileres haciendo coincidir exactamente las marcas de lápiz justo en la línea de costura (a 0,6 cm del borde), no en el canto exterior de la tela. Cose a máquina con puntada de 1,8 mm, abre la costura con la plancha y comienza a cortar por la línea dibujada en un extremo: darás vueltas alrededor del cilindro obteniendo una sola tira interminable."
+      ],
+      "callout": {
+        "label": "Truco para no equivocarse al desplazar el tubo",
+        "text": "Clava un alfiler perpendicular atravesando la línea dibujada a 0,6 cm del borde en la capa superior y comprueba que salga exactamente por la siguiente línea dibujada en la capa inferior. Si ambos trazos coinciden bajo la aguja, los escalones de la espiral quedarán invisibles."
+      }
+    },
+    {
+      "heading": "Cómo doblar y planchar la cinta recién cortada sin deformarla",
+      "level": 2,
+      "paragraphs": [
+        "Como la cinta recién cortada está completamente al bies, cualquier tirón excesivo la estrechará y la volverá rígida. Para doblar los márgenes hacia el centro con rapidez y sin quemarte los dedos, introduce el extremo cortado en diagonal dentro de un embudo formador de bies (como el de Clover de 12 mm, 18 mm o 25 mm) y deslízalo mientras apoyas la punta de la plancha detrás.",
+        "Trabaja siempre con la plancha en vertical presionando suavemente y evita tirar con fuerza de la cinta que ya está caliente. Deja que la cinta se enfríe sobre la mesa antes de enrollarla en un cartón plano para guardarla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué hay que usar una puntada corta al coser los empalmes del bies?",
+      "answer": "Una puntada de 1,8 a 2 mm evita que las uniones se abran cuando luego cortes por las líneas marcadas y sometas la cinta a tensión en curvas cerradas. Además, no olvides rematar al principio y al final de cada costura."
+    },
+    {
+      "question": "¿Qué ancho de tira necesito para hacer un bies de 18 mm acabado?",
+      "answer": "Si quieres un bies sencillo doblado por la mitad (de 18 mm visto, unos 9 mm al abrazar el borde), debes cortar la tira inicial al doble de ancho, es decir, de 3,6 a 4 cm. Para embudos Clover de 18 mm, el ancho de corte recomendado por el fabricante es de 36 mm."
+    },
+    {
+      "question": "¿Sirve esta técnica para telas elásticas de punto o licra?",
+      "answer": "No es necesaria ni recomendable en tejidos de punto, ya que la licra o el punto jersey ya tienen elasticidad natural en el sentido transversal y no requieren cortarse a 45 grados. El bies continuo está pensado para telas planas sin elasticidad como algodón, lino, batista o seda."
+    },
+    {
+      "question": "¿Cómo evito que la tela se tuerza al cortar con tijeras?",
+      "answer": "Si no tienes cúter rotativo ni base de corte, sujeta el cilindro sobre una tabla firme con alfileres y desliza la hoja inferior de las tijeras apoyada sobre la mesa sin levantar la tela en el aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}

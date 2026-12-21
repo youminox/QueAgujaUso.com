@@ -1,0 +1,157 @@
+{
+  "id": 197,
+  "slug": "como-ajustar-prensatelas-plisador-ruffler-volantes-uniformes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensatelas-y-accesorios-maquina",
+  "title": "Cómo Ajustar el Prensatelas Plisador (Ruffler) para Volantes Iguales",
+  "metaDescription": "Guía práctica sobre como usar ajustar prensatelas plisador ruffler: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como usar ajustar prensatelas plisador ruffler",
+  "secondaryKeywords": [
+    "como usar ajustar prensatelas plisador ruffler guia",
+    "como usar ajustar prensatelas plisador ruffler paso a paso",
+    "como usar ajustar prensatelas plisador ruffler costura",
+    "prensatelas y accesorios maquina consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como usar ajustar prensatelas plisador ruffler\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Ruffler Attachment"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 922,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (Caña baja)",
+    "needleSize": "70/10 u 80/12",
+    "pointType": "Universal o Microtex",
+    "fabricMatch": "Algodón, popelín, batista, tul y volantes"
+  },
+  "directAnswer": "El prensatelas plisador o ruffler crea pliegues idénticos de forma automática mediante una cuchilla metálica que empuja la tela hacia la aguja. Para ajustarlo, retira el adaptador snap-on y atorníllalo con la horquilla abrazando el tornillo de la aguja; elige el intervalo en la palanca superior (1, 6 o 12 puntadas por pliegue), ajusta la profundidad con el tornillo trasero y cose siempre en puntada recta a velocidad media.",
+  "recommendedProduct": {
+    "badge": "Accesorio recomendado",
+    "title": "Singer Ruffler Attachment (Prensatelas Plisador Caña Baja)",
+    "subtitle": "Plisador mecánico con selector de 1, 6 y 12 puntadas para volantes y faldas",
+    "features": [
+      "Crea pliegues uniformes y medibles sin hilvanar ni tirar de hilos",
+      "Permite fruncir una tela mientras la cose directamente a otra tela base lisa",
+      "Compatible con máquinas de caña baja Singer, Brother, Janome y Alfa"
+    ],
+    "queryES": "prensatelas plisador ruffler caña baja",
+    "queryUS": "Singer Ruffler attachment low shank",
+    "ctaLabel": "Ver prensatelas Ruffler en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué es el prensatelas ruffler y en qué se diferencia del pie fruncidor normal",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas confunden el pie fruncidor sencillo (gathering foot, una pieza pequeña con ranura inferior) con el prensatelas plisador o ruffler. El pie fruncidor simple solo sirve para telas muy ligeras y da un fruncido suave poco regulable. El ruffler, en cambio, es un pequeño mecanismo articulado de acero que pliega literalmente la tela en tablas diminutas o pliegues marcados de forma repetitiva y exacta.",
+        "Su gran ventaja en costura infantil, trajes regionales, faldas de volantes y cojines es que puedes calcular exactamente cuánto encoge la tira de volante haciendo una muestra de 20 centímetros y repetir ese mismo ratio en metros enteros de tela."
+      ]
+    },
+    {
+      "heading": "Cómo instalar el ruffler paso a paso sin dañar la barra de aguja",
+      "level": 2,
+      "paragraphs": [
+        "Al igual que el prensatelas de doble arrastre, el ruffler no se engancha con el clic rápido (snap-on): debe atornillarse directamente a la barra del prensatelas.",
+        "Sigue este orden exacto para montarlo:"
+      ],
+      "bullets": [
+        "Desatornilla y retira por completo el adaptador snap-on de tu máquina.",
+        "Coloca la horquilla en U del ruffler abrazando el tornillo lateral de sujeción de la aguja.",
+        "Atornilla la base del ruffler firmemente a la barra del prensatelas con la aguja en su posición más alta.",
+        "Selecciona puntada recta centrada (ancho 0 mm) y gira el volante a mano dos vueltas completas antes de pisar el pedal para confirmar que la aguja entra limpia por la ranura."
+      ]
+    },
+    {
+      "heading": "Tabla de ajustes del ruffler: frecuencia (1, 6, 12) y profundidad",
+      "level": 2,
+      "paragraphs": [
+        "El ruffler tiene dos controles principales: la palanca o dial numerado superior (que decide cada cuántas bajadas de aguja avanza la cuchilla plisadora) y el tornillo trasero con muelle (que decide cuánto empuja la cuchilla en cada pliegue, es decir, la profundidad del pliegue).",
+        "Usa esta tabla orientativa para combinar ambos controles con el largo de puntada:"
+      ],
+      "table": {
+        "caption": "Configuración del prensatelas plisador ruffler según el efecto deseado",
+        "headers": [
+          "Selector superior",
+          "Tornillo profundidad",
+          "Largo puntada",
+          "Resultado en la tela"
+        ],
+        "rows": [
+          [
+            "1 (cada puntada)",
+            "Medio (4-5 vueltas)",
+            "2,5 - 3,0 mm",
+            "Fruncido muy denso y continuo (ratio ~2:1 o 2,5:1)"
+          ],
+          [
+            "6 (cada 6 puntadas)",
+            "Alto (apretado)",
+            "2,5 mm",
+            "Pliegues marcados separados ~1,5 cm (ratio ~1,5:1)"
+          ],
+          [
+            "12 (cada 12 puntadas)",
+            "Alto (apretado)",
+            "2,5 - 3,0 mm",
+            "Tablas espaciadas cada ~3 cm para faldas y cenefas"
+          ],
+          [
+            "Estrella / 0 (desactivado)",
+            "Cualquiera",
+            "2,5 mm",
+            "Cose recto sin plisar (útil en esquinas o uniones)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla para coser un volante directamente sobre una tela lisa",
+        "text": "El ruffler tiene dos ranuras inferiores: pasa la tela que quieres plisar por dentro de la ranura de la cuchilla plisadora (arriba) y pasa la tela base que debe quedar lisa por debajo de todo el prensatelas, pegada a los dientes de arrastre. Así plisas y unes en una sola pasada."
+      }
+    },
+    {
+      "heading": "Errores frecuentes que hacen que el ruffler atasque o no plise igual",
+      "level": 2,
+      "paragraphs": [
+        "Si ves que los pliegues salen desiguales o la aguja golpea el metal, revisa tres detalles: primero, no uses nunca puntada zigzag ni marcha atrás con el ruffler montado; segundo, no sujetes la tela por delante con demasiada fuerza frenando el avance; y tercero, asegúrate de que el tornillo de profundidad no esté tan flojo que la cuchilla apenas roce la tela.",
+        "También influye el grosor del tejido: el ruffler brilla en batista, popelín de algodón, organza, tul y lino ligero. En telas muy gruesas como loneta o sarga pesada los pliegues quedan demasiado rígidos y fuerzan el mecanismo."
+      ]
+    },
+    {
+      "heading": "Cómo calcular cuánta tela necesitas antes de plisar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cortar el volante definitivo, coge una tira de prueba de exactamente 30 centímetros del mismo tejido, pásala por el ruffler con el ajuste elegido y mide cuánto mide al salir (por ejemplo, 15 centímetros). Si se redujo a la mitad (ratio 2:1), sabrás con exactitud matemática que para cubrir un bajo de 1 metro necesitarás una tira de 2 metros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El prensatelas ruffler sirve para cualquier máquina de coser?",
+      "answer": "La versión estándar de caña baja sirve para la mayoría de máquinas domésticas modernas (Singer, Brother, Janome, Alfa, Elna). Si tu máquina es de caña alta o industrial, necesitas un ruffler específico de caña alta."
+    },
+    {
+      "question": "¿Puedo usar el ruffler en tela de tul o gasa muy fina?",
+      "answer": "Sí, funciona muy bien en tul, organza y gasa usando el ajuste 1 o 6 y una aguja Microtex 70/10. En tejidos muy resbaladizos, ajusta el tornillo de profundidad un poco más suave para que no corte el tul."
+    },
+    {
+      "question": "¿Se puede hacer marcha atrás para rematar con el ruffler puesto?",
+      "answer": "No es recomendable. La cuchilla plisadora está diseñada para avanzar hacia adelante; si das marcha atrás puedes enganchar la cuchilla con la aguja o doblar las láminas metálicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-prensatelas-universales-maquina-de-coser",
+    "mejores-prensatelas-doble-arrastre-walking-foot",
+    "como-saber-si-mi-maquina-es-cana-baja-alta-o-inclinada",
+    "como-instalar-y-usar-prensatelas-doble-arrastre-walking-foot"
+  ]
+}

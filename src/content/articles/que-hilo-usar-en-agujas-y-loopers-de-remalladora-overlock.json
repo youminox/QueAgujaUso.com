@@ -1,0 +1,157 @@
+{
+  "id": 199,
+  "slug": "que-hilo-usar-en-agujas-y-loopers-de-remalladora-overlock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Qué Hilo Usar en Agujas y Loopers de Overlock (Poliéster vs Espuma)",
+  "metaDescription": "Guía práctica sobre hilo espuma texturizado vs poliester overlock: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "hilo espuma texturizado vs poliester overlock",
+  "secondaryKeywords": [
+    "hilo espuma texturizado vs poliester overlock guia",
+    "hilo espuma texturizado vs poliester overlock paso a paso",
+    "hilo espuma texturizado vs poliester overlock costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"hilo espuma texturizado vs poliester overlock\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Bulky-Lock",
+    "Coats Moon Conos"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 892,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H / ELx705",
+    "needleSize": "75/11 a 90/14",
+    "pointType": "Stretch, Jersey o Universal",
+    "fabricMatch": "Ropa de baño, deportiva, lencería, repulgos y confección"
+  },
+  "directAnswer": "En una remalladora overlock, las agujas deben ir siempre enhebradas con hilo de poliéster hilado estándar (grosor 120 / 40-2) porque aporta resistencia a la costura. El hilo texturizado o de espuma (como Gütermann Bulky-Lock) se reserva únicamente para los loopers o áncoras cuando coses ropa de baño, lencería, mallas o repulgos enrollados, aportando suavidad sobre la piel y cobertura total.",
+  "recommendedProduct": {
+    "badge": "Hilo espuma top",
+    "title": "Gütermann Bulky-Lock 80 (1.000 m) + Conos Poliéster",
+    "subtitle": "Hilo texturizado voluminoso para áncoras de overlock y recubridora",
+    "features": [
+      "Tacto muy suave y esponjoso que no roza la piel en lencería y baño",
+      "Cubre por completo el borde en repulgos enrollados sin dejar ver la tela",
+      "Compatible con todas las remalladoras y recubridoras domésticas"
+    ],
+    "queryES": "Gutermann Bulky Lock hilo overlock",
+    "queryUS": "Gutermann Bulky Lock serger thread",
+    "ctaLabel": "Ver Gütermann Bulky-Lock en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Diferencia real entre hilo de poliéster hilado e hilo espuma (texturizado)",
+      "level": 2,
+      "paragraphs": [
+        "El hilo convencional de conos para remalladora es poliéster hilado (spun polyester, habitualmente calibre 120 o 40/2). Es un hilo liso, fino y resistente que soporta tracción sin romperse al pasar por el ojo estrecho de las agujas a 1.300 puntadas por minuto.",
+        "El hilo texturizado o de espuma (también llamado hilo de nailon/poliéster espumado o bulky) está formado por decenas de filamentos continuos rizados sin torsión. Cuando está tenso parece fino, pero al relajarse sobre el borde de la tela se expande como una nube esponjosa, cubriendo mucha más superficie con un tacto aterciopelado."
+      ]
+    },
+    {
+      "heading": "Dónde va cada hilo: regla estricta de agujas vs áncoras (loopers)",
+      "level": 2,
+      "paragraphs": [
+        "Un error típico al comprar conos de hilo espuma es intentar enhebrar los cuatro hilos de la remalladora con él. Si metes hilo texturizado por el ojo de las agujas, los filamentos sueltos se enganchan en el metal, se deshilachan y debilitan la costura estructural de la prenda.",
+        "Consulta esta tabla para combinar ambos hilos según el tipo de prenda:"
+      ],
+      "table": {
+        "caption": "Combinación de hilos en agujas y áncoras (loopers) de overlock",
+        "headers": [
+          "Proyecto",
+          "Agujas (Izq. / Der.)",
+          "Áncora superior",
+          "Áncora inferior"
+        ],
+        "rows": [
+          [
+            "Confección general (camisetas, algodón)",
+            "Poliéster hilado 120",
+            "Poliéster hilado 120",
+            "Poliéster hilado 120"
+          ],
+          [
+            "Ropa de baño, mallas y lencería suave",
+            "Poliéster hilado 120",
+            "Hilo espuma (Bulky)",
+            "Hilo espuma (Bulky)"
+          ],
+          [
+            "Repulgo enrollado tupido (volantes)",
+            "Poliéster hilado 120 (solo Der.)",
+            "Hilo espuma (Bulky)",
+            "Poliéster hilado 120"
+          ],
+          [
+            "Recubridora (bajos deportivos suaves)",
+            "Poliéster hilado 120",
+            "—",
+            "Hilo espuma (Bulky)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo ajustar las tensiones y enhebrar el hilo texturizado",
+      "level": 2,
+      "paragraphs": [
+        "Como el hilo de espuma es más voluminoso y elástico, si mantienes la tensión de los discos igual que con el poliéster normal puede tirar demasiado del borde y encoger la tela. Para que quede esponjoso y plano:",
+        "Aplica estos cuatro ajustes prácticos en tu remalladora:"
+      ],
+      "bullets": [
+        "Baja la tensión de las áncoras donde hayas puesto hilo espuma (por ejemplo, de 4 a 2,5 o 3) tras hacer una prueba en retal.",
+        "Para enhebrar el ojo del áncora con hilo espuma (que se abre en pelillos), usa un enhebrador de alambre fino o ata su extremo al hilo de poliéster antiguo y tira suavemente.",
+        "Coloca una redecilla de hilo sobre el cono de espuma si ves que cae por su propio peso hacia la base y se enreda.",
+        "Limpia el polvo y las fibras bajo la tapa frontal con más frecuencia, ya que el hilo texturizado suelta algo más de microfibra."
+      ],
+      "callout": {
+        "label": "Cuándo no merece la pena gastar en hilo espuma",
+        "text": "Para sobrehilar telas planas de algodón, lino, pantalones de vestir o sudaderas gruesas, cuatro conos de poliéster hilado estándar (como Coats Moon, Gütermann Mara 120 o Toldi-Lock) son más resistentes, más baratos y mucho más rápidos de enhebrar."
+      }
+    },
+    {
+      "heading": "Ventajas del hilo espuma en repulgos enrollados y ropa infantil",
+      "level": 2,
+      "paragraphs": [
+        "Donde el hilo texturizado brilla con luz propia es en el repulgo enrollado (rolled hem) de 3 hilos y en las costuras en contacto directo con piel sensible. Al expandirse, rellena por completo el cordoncillo del repulgo sin dejar ver los flecos de la tela, logrando un borde satinado profesional. En ropa de bebé y lencería evita que las costuras interiores piquen o raspen."
+      ]
+    },
+    {
+      "heading": "Qué grosor de poliéster estándar comprar en conos grandes",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a comprar conos de poliéster hilado para el uso diario de tu remalladora, busca la etiqueta No. 120 (equivalente a 40/2 o Tex 24-27). Es ligeramente más fino y suave que el Mara 100 de máquina plana, por lo que las cuatro hebras juntas no abultan en la costura y rinden miles de metros por cada cono de 2.500 o 5.000 yardas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner hilo texturizado de espuma en las agujas de la remalladora?",
+      "answer": "No es recomendable. El hilo texturizado carece de torsión firme y tiende a deshilacharse al pasar por el ojo de las agujas a alta velocidad, además de ofrecer menos resistencia mecánica en la unión de la prenda. Úsalo únicamente en las áncoras (loopers)."
+    },
+    {
+      "question": "¿Sirve el hilo de coser normal en carretes pequeños para la remalladora?",
+      "answer": "Sí, en una emergencia puedes usar carretes normales de poliéster (como Gütermann Coselotodo), pero se gastan muy rápido porque las áncoras consumen mucho hilo. Para uso habitual es mucho más rentable comprar conos de 2.500 a 5.000 metros."
+    },
+    {
+      "question": "¿El hilo espuma funciona también en el áncora de una recubridora (coverstitch)?",
+      "answer": "Sí, de hecho es uno de sus mejores usos: poniendo poliéster normal en las agujas superiores y Gütermann Bulky-Lock en el áncora inferior consigues dobladillos deportivos muy elásticos y suaves por dentro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+    "tabla-maestra-compatibilidad-hilo-aguja-y-tela"
+  ]
+}

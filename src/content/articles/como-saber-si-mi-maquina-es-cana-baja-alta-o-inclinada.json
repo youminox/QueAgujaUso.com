@@ -1,0 +1,162 @@
+{
+  "id": 45,
+  "slug": "como-saber-si-mi-maquina-es-cana-baja-alta-o-inclinada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensatelas-y-accesorios-maquina",
+  "title": "Cómo Saber si Tu Máquina Es de Caña Baja, Caña Alta o Inclinada",
+  "metaDescription": "Guía práctica sobre como saber si maquina coser es cana baja o alta: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "como saber si maquina coser es cana baja o alta",
+  "secondaryKeywords": [
+    "como saber si maquina coser es cana baja o alta guia",
+    "como saber si maquina coser es cana baja o alta paso a paso",
+    "como saber si maquina coser es cana baja o alta costura",
+    "prensatelas y accesorios maquina consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como saber si maquina coser es cana baja o alta\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Madam Sew Kit 32 Prensatelas"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Prensatelas Snap-On / Tornillo",
+    "needleSize": "Caña baja (~12-13 mm) · Alta (~25 mm)",
+    "pointType": "Adaptador de barra de prensatelas",
+    "fabricMatch": "Compatibilidad Singer, Brother, Alfa, Janome y Juki"
+  },
+  "directAnswer": "Para saber si tu máquina de coser es de caña baja o caña alta, baja el prensatelas sobre la placa metálica y mide la distancia desde el centro del tornillo lateral de sujeción hasta la base de la placa. Si mide aproximadamente 1,2 a 1,5 cm (1/2 pulgada), es de caña baja; si mide unos 2,5 cm (1 pulgada), es de caña alta; y si la barra está inclinada hacia delante (típico en Singer antiguas), es de caña inclinada.",
+  "recommendedProduct": {
+    "badge": "Compatibilidad universal",
+    "title": "Kit de 32 Prensatelas Snap-On Madam Sew para Caña Baja",
+    "subtitle": "Estuche completo con adaptador rápido para Brother, Singer modernas, Alfa, Janome y Lidl SilverCrest",
+    "features": [
+      "Incluye prensatelas de cremallera invisible, teflón, dobladillo enrollado y acolchado",
+      "Enganche rápido tipo clip compatible con el 90 % de máquinas domésticas de caña baja",
+      "Caja organizadora con guía impresa para identificar cada accesorio"
+    ],
+    "queryES": "Madam Sew kit 32 prensatelas cana baja",
+    "queryUS": "Madam Sew 32 piece presser foot set low shank",
+    "ctaLabel": "Ver kit de prensatelas caña baja en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Método exacto para medir la caña de tu máquina en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un prensatelas de doble arrastre, un accesorio para cremalleras o un kit de 32 piezas en Amazon, necesitas confirmar la altura de la caña (shank). Si compras un prensatelas de caña alta para una máquina de caña baja, la barra no llegará a pisar la tela o la aguja chocará directamente contra el metal del pie.",
+        "La medición correcta se hace siempre con la barra bajada y con una regla rígida apoyada verticalmente sobre la placa metálica de la aguja:"
+      ],
+      "bullets": [
+        "Retira la tela y baja la palanca del prensatelas hasta que el pie repose plano sobre los dientes de arrastre.",
+        "Localiza el tornillo grande que sujeta el adaptador o el prensatelas a la barra vertical.",
+        "Mide en línea recta desde la superficie plana de la chapa metálica hasta el centro exacto de ese tornillo.",
+        "Observa también si la barra baja completamente perpendicular a la mesa o inclinada hacia ti."
+      ]
+    },
+    {
+      "heading": "Tabla de medidas y marcas habituales por tipo de caña",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las máquinas domésticas actuales vendidas para uso en casa son de caña baja, mientras que las máquinas semiprofesionales de puntada recta rápida y modelos clásicos de gama alta suelen emplear caña alta.",
+        "Esta tabla resume las medidas exactas y los modelos más comunes de cada categoría:"
+      ],
+      "table": {
+        "caption": "Identificación de tipos de caña según medida y marcas frecuentes",
+        "headers": [
+          "Tipo de caña",
+          "Medida placa a tornillo",
+          "Inclinación",
+          "Máquinas habituales"
+        ],
+        "rows": [
+          [
+            "Caña baja (Low Shank)",
+            "12 - 15 mm (aprox. 1/2\")",
+            "Vertical (90°)",
+            "Singer Promise/Heavy Duty, Brother, Alfa, Janome básicas, SilverCrest"
+          ],
+          [
+            "Caña alta (High Shank)",
+            "25 - 27 mm (aprox. 1\")",
+            "Vertical (90°)",
+            "Juki TL-2010Q/2000Qi, Janome 6600/6700/MC, Brother PQ1500, industriales"
+          ],
+          [
+            "Caña inclinada (Slant Shank)",
+            "28 - 30 mm",
+            "Inclinada hacia ti (~15°)",
+            "Singer antiguas serie 301, 401, 500, 600, 700, 900, 2000"
+          ],
+          [
+            "Caña súper alta (Super High)",
+            "40 - 45 mm (aprox. 1 3/4\")",
+            "Vertical (90°)",
+            "Kenmore antiguas específicas y modelos Elna/Pfaff propietarios"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencia entre adaptador Snap-On y prensatelas de tornillo completo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas confunden el tipo de caña con el sistema de enganche rápido (Snap-On). En una máquina moderna de caña baja, normalmente hay un soporte metálico atornillado a la barra (el adaptador o caña corta) del que se sueltan los pies pequeños mediante una palanca trasera o botón.",
+        "Cuando compras un prensatelas especial como el de doble arrastre (walking foot), el de acolchado libre o un biesero grande, se retira el adaptador Snap-On completo soltando el tornillo lateral y se atornilla el accesorio directamente a la barra. Por eso la altura real desde el tornillo hasta la chapa sigue siendo el dato decisivo."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Si tu máquina usa un adaptador Snap-On con barra transversal de 6 mm, casi todos los pies sueltos de tipo clip son intercambiables entre Brother, Singer, Alfa y Janome, pero los kits de marcas como Bernina (sistema propio) o Pfaff con IDT integrado requieren piezas exclusivas."
+      }
+    },
+    {
+      "heading": "Casos especiales: Singer Slant Shank, Bernina y Pfaff con IDT",
+      "level": 2,
+      "paragraphs": [
+        "Si heredaste una Singer clásica de los años 60, 70 u 80 (como la famosa serie 401A, 500 Rocketeer o 700), fíjate bien en la barra del prensatelas: verás que desciende ligeramente inclinada hacia el frente para mejorar la visibilidad de la aguja. Ningún prensatelas de caña baja ni alta estándar encajará en ella salvo que uses un adaptador específico de caña inclinada a Snap-On.",
+        "Por otro lado, las máquinas Bernina fabricadas en Suiza utilizan un sistema de cono cerrado exclusivo de la marca, y las Pfaff equipadas con doble arrastre integrado (IDT) necesitan prensatelas con una muesca trasera abierta para dejar paso al diente superior trasero."
+      ]
+    },
+    {
+      "heading": "Qué comprobar además de la altura: ancho de zigzag y posición de aguja",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tu máquina sea de caña baja estándar, hay un segundo dato que debes verificar antes de comprar prensatelas específicos: el ancho máximo de zigzag de la máquina (5 mm o 7 mm, o 9 mm en gamas altas). Un pie diseñado para máquinas de 5 mm tiene una ranura más estrecha; si lo montas en una máquina de 7 mm y seleccionas un zigzag ancho, la aguja golpeará el pie metálico.",
+        "Del mismo modo, si usas máquinas de puntada exclusivamente recta como la Juki TL o una máquina industrial antigua, la aguja está centrada en un único punto y los prensatelas Snap-On anchos para zigzag no siempre alinean bien la ranura con los dientes de arrastre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las máquinas Singer modernas son de caña baja o caña alta?",
+      "answer": "Prácticamente todas las máquinas domésticas Singer actuales (como Promise, Tradition, Simple, Start, Talent y la gama Heavy Duty 4411/4423/4432) son de caña baja estándar con sistema Snap-On de 6 mm."
+    },
+    {
+      "question": "¿Puedo usar un adaptador para poner prensatelas de caña baja en una máquina de caña alta?",
+      "answer": "Existen adaptadores metálicos de caña alta a Snap-On de caña baja que permiten usar pies pequeños de clip, pero no sirven para accesorios voluminosos como un prensatelas de doble arrastre, donde el brazo del mecanismo debe coincidir con la altura real de la barra de aguja."
+    },
+    {
+      "question": "¿De qué tipo de caña son las máquinas Brother, Alfa y Lidl SilverCrest?",
+      "answer": "Todas las Brother domésticas convencionales (CS, FS, Innov-is domésticas), las Alfa modernas (Style, Next, Practik) y las SilverCrest de Lidl son de caña baja vertical estándar, compatibles con kits universales Snap-On de 5 a 7 mm."
+    },
+    {
+      "question": "¿Cómo sé si mi máquina tiene caña inclinada?",
+      "answer": "Mira la barra metálica que sostiene el prensatelas desde un lateral. Si cae totalmente vertical a 90 grados respecto a la mesa, es caña baja o alta; si está inclinada en diagonal hacia delante (hacia tu cuerpo), es una Singer de caña inclinada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-prensatelas-universales-maquina-de-coser",
+    "mejores-prensatelas-doble-arrastre-walking-foot",
+    "como-instalar-y-usar-prensatelas-doble-arrastre-walking-foot",
+    "como-coser-cremallera-invisible-perfecta-con-prensatelas"
+  ]
+}

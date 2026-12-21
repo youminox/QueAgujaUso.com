@@ -1,0 +1,158 @@
+{
+  "id": 38,
+  "slug": "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Ajustar la Tensión del Hilo Superior y de Canilla Paso a Paso",
+  "metaDescription": "Guía práctica sobre como ajustar tension hilo maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como ajustar tension hilo maquina de coser",
+  "secondaryKeywords": [
+    "como ajustar tension hilo maquina de coser guia",
+    "como ajustar tension hilo maquina de coser paso a paso",
+    "como ajustar tension hilo maquina de coser costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como ajustar tension hilo maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Coselotodo Poliéster"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1139,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "80/12 (prueba estándar)",
+    "pointType": "Universal (para calibración en algodón)",
+    "fabricMatch": "Calibración universal desde gasa hasta loneta"
+  },
+  "directAnswer": "Una tensión equilibrada sitúa el cruce entre el hilo superior y el de canilla justo en el centro de las dos capas de tela. El 95 % de las veces solo debes girar la rueda superior (el estándar suele ser 4): si el hilo inferior asoma por arriba, baja la tensión superior; si el hilo superior forma bucles debajo de la tela, súbela o comprueba el enhebrado con el prensatelas arriba.",
+  "recommendedProduct": {
+    "badge": "Hilo de referencia",
+    "title": "Gütermann Coselotodo Poliéster 100 % (Caja Surtida)",
+    "subtitle": "Hilo uniforme sin pelusa ni nudos para calibrar y mantener una tensión estable",
+    "features": [
+      "Grosor calibrado (No. 100) ideal para aguja y canilla doméstica",
+      "No suelta pelusa dentro de los discos de tensión ni del garfio",
+      "Resistencia uniforme que evita roturas al subir la tensión"
+    ],
+    "queryES": "Gutermann Coselotodo poliester caja surtido",
+    "queryUS": "Gutermann Sew All polyester thread set",
+    "ctaLabel": "Ver hilos Gütermann en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo se ve una tensión perfecta (la prueba de los dos colores)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ningún tornillo o rueda, necesitas ver exactamente qué hilo está tirando demasiado. El truco más fiable de taller consiste en montar un hilo de color vivo arriba (por ejemplo, rojo) y un hilo de otro color distinto en la canilla (por ejemplo, azul marino), y coser una línea recta de 15 centímetros sobre dos capas de algodón liso con aguja 80/12 nueva.",
+        "Cuando la tensión está equilibrada, por la cara superior solo ves puntadas rojas limpias y por el revés solo ves puntadas azules; el nudo de cruce queda oculto en el interior de la tela. En tejidos muy finos de una sola capa es normal intuir un puntito diminuto del otro hilo, pero nunca bucles flojos ni una línea recta tensa sobre la superficie."
+      ]
+    },
+    {
+      "heading": "Tabla de lectura rápida: qué indica cada defecto de puntada",
+      "level": 2,
+      "paragraphs": [
+        "La regla mnemotécnica más útil en costura es recordar que el problema visible en una cara suele originarse en la cara opuesta o en la falta de tensión del hilo que se queda flojo.",
+        "Utiliza esta tabla para interpretar tu prueba de dos colores y corregir el dial en segundos:"
+      ],
+      "table": {
+        "caption": "Diagnóstico visual de tensión superior e inferior en máquina de coser",
+        "headers": [
+          "Qué ves en la tela",
+          "Significado técnico",
+          "Acción sobre la rueda superior",
+          "Comprobación extra"
+        ],
+        "rows": [
+          [
+            "Puntos del hilo de canilla asoman por arriba",
+            "Hilo superior demasiado tenso (tira hacia arriba)",
+            "Bajar dial (ej. de 5 a 4 o 3,5)",
+            "Verificar que el hilo de canilla pasa por su muelle"
+          ],
+          [
+            "Bucles o nidos de hilo debajo de la tela",
+            "Hilo superior demasiado flojo o fuera de discos",
+            "Reenhebrar con pie arriba / subir dial (ej. a 4,5)",
+            "Limpiar pelusa entre los discos de tensión"
+          ],
+          [
+            "Costura fruncida en telas finas o seda",
+            "Tensión excesiva para un tejido ligero",
+            "Bajar dial a 2,5 - 3,5 y acortar puntada",
+            "Cambiar a aguja Microtex 70/10"
+          ],
+          [
+            "Puntadas limpias arriba y abajo sin nudos",
+            "Tensión equilibrada en el centro del tejido",
+            "Mantener ajuste actual (habitualmente 4)",
+            "Anotar el número para ese tejido"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué casi siempre debes ajustar la rueda superior y no la canilla",
+      "level": 2,
+      "paragraphs": [
+        "La rueda numerada frontal (habitualmente del 0 al 9, con la zona estándar marcada entre 3 y 5) regula la presión de dos platillos metálicos que frenan el hilo superior. Está diseñada para ajustarse en cada proyecto según el grosor de la tela, el tipo de puntada (por ejemplo, el zigzag y los ojales requieren algo menos de tensión que la puntada recta) o el calibre del hilo.",
+        "En cambio, la tensión de la canilla inferior viene calibrada de fábrica mediante un diminuto tornillo plano en el lateral del portacanillas. En condiciones normales no necesitas tocar ese tornillo jamás, salvo que uses técnicas especiales como fruncido con hilo elástico en la canilla o hilos decorativos gruesos en bobbin-work."
+      ],
+      "callout": {
+        "label": "El error número 1 que simula falta de tensión",
+        "text": "Si te salen bolas enormes de hilo enredado debajo de la tela (nidos de pájaro), el 90 % de las veces no es un fallo de la rueda ni de la canilla: enhebraste la máquina con el prensatelas bajado. Al bajar el pie, los discos de tensión se cierran y el hilo superior queda flotando por fuera sin freno alguno."
+      }
+    },
+    {
+      "heading": "Cómo comprobar y ajustar la tensión de la canilla (solo si es necesario)",
+      "level": 2,
+      "paragraphs": [
+        "Si tras reenhebrar con el prensatelas arriba, cambiar de aguja y limpiar los discos superiores la tensión sigue completamente descompensada, puedes comprobar la canilla con la prueba del yo-yo (válida para portacanillas metálicos extraíbles):",
+        "Sigue estos pasos con mucho cuidado para no perder el tornillo:"
+      ],
+      "bullets": [
+        "Coloca la canilla llena dentro del portacanillas pasando el hilo por la ranura y debajo del muelle lateral.",
+        "Sujeta el cabo de hilo con una mano dejando colgar el portacanillas en el aire: debe quedarse quieto sin caer solo, y bajar unos centímetros suavemente al dar una sacudida ligera con la muñeca.",
+        "Si cae a plomo sin frenar, aprieta el tornillo pequeño del portacanillas un cuarto de vuelta en sentido horario (como las agujas del reloj).",
+        "Si no baja ni con una sacudida firme, afloja el tornillo un cuarto de vuelta en sentido antihorario. Nunca gires una vuelta entera de golpe."
+      ]
+    },
+    {
+      "heading": "Valores orientativos de tensión según tela e hilo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el número exacto varía ligeramente entre marcas como Singer, Brother, Alfa o Janome, la mayoría sitúa el punto neutro en el 4. A partir de ahí, telas muy finas como gasa o satén agradecen bajar hacia 3 o 3,5 para evitar fruncidos, mientras que tejidos gruesos como loneta o mezclilla con hilo grueso arriba pueden pedir subir a 4,5 o 5,5.",
+        "Recuerda también que la calidad del hilo influye directamente en la estabilidad de la tensión: un carrete antiguo o económico con zonas gruesas y delgadas varía la fricción en los discos a cada metro, obligándote a reajustar sin parar. Trabajar con hilo de poliéster calibrado como Gütermann o Coats elimina esa variable de raíz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el número estándar de tensión en una máquina de coser?",
+      "answer": "En la gran mayoría de máquinas domésticas (Singer, Brother, Janome, Alfa), la tensión estándar para algodón medio con aguja 80/12 e hilo de poliéster 50 se sitúa en el número 4 (dentro de la franja marcada entre 3 y 5)."
+    },
+    {
+      "question": "¿Por qué se hacen nudos debajo de la tela aunque suba la tensión al 8?",
+      "answer": "Porque el hilo superior no está pasando por dentro de los discos de tensión. Sube completamente la palanca del prensatelas, saca el hilo superior y vuelve a enhebrar desde el carrete pasando con firmeza por todas las guías hasta la aguja."
+    },
+    {
+      "question": "¿Debo cambiar la tensión para hacer ojales o puntada zigzag?",
+      "answer": "Sí, conviene bajar ligeramente la tensión superior (entre medio punto y un punto, por ejemplo de 4 a 3) cuando haces zigzag ancho, puntadas decorativas o ojales en telas finas para evitar que los bordes del tejido se encojan hacia dentro formando un cordón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "por-que-se-hacen-nudos-bolas-hilo-debajo-de-la-tela"
+  ]
+}

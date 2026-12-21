@@ -1,0 +1,160 @@
+{
+  "id": 99,
+  "slug": "cuando-desactivar-o-cambiar-cuchilla-remalladora-overlock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cuándo Desactivar o Sustituir la Cuchilla de Corte de Tu Overlock",
+  "metaDescription": "Guía práctica sobre cambiar cuchilla remalladora overlock cuando: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "cambiar cuchilla remalladora overlock cuando",
+  "secondaryKeywords": [
+    "cambiar cuchilla remalladora overlock cuando guia",
+    "cambiar cuchilla remalladora overlock cuando paso a paso",
+    "cambiar cuchilla remalladora overlock cuando costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"cambiar cuchilla remalladora overlock cuando\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Cuchilla Repuesto Brother 1034D"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1109,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ],
+  "needleBadge": {
+    "systemCode": "130/705 H / ELx705",
+    "needleSize": "80/12 y 90/14",
+    "pointType": "Cuchilla superior móvil + inferior fija",
+    "fabricMatch": "Sobrehilado, costuras planas (flatlock) y remates sin corte"
+  },
+  "directAnswer": "Debes desactivar la cuchilla de tu remalladora (overlock) al hacer costuras planas decorativas (flatlock) en mitad de una prenda, al coser alrededor de esquinas cerradas sin recortar margen o al remallar piezas ya ajustadas al milímetro. En cambio, debes sustituir la cuchilla móvil superior en cuanto notes que mastica los bordes de telas finas, empuja la tela sin cortarla o tras haber pisado accidentalmente un alfiler.",
+  "recommendedProduct": {
+    "badge": "Repuesto esencial",
+    "title": "Juego de Cuchillas Superior e Inferior para Overlock (Brother 1034D / M343D / 2104D)",
+    "subtitle": "Cuchillas de acero templado de recambio para recuperar un corte limpio y silencioso en remalladoras domésticas",
+    "features": [
+      "Corte preciso de tela sin deshilachar bordes ni empujar tejidos ligeros",
+      "Acero endurecido de larga duración fácil de sustituir con destornillador plano",
+      "Disponible para las remalladoras más populares (Brother, Singer, Juki y Alfa)"
+    ],
+    "queryES": "cuchilla repuesto remalladora Brother 1034D M343D",
+    "queryUS": "Brother 1034D Overlock Upper Lower Knife Replacement",
+    "ctaLabel": "Ver cuchillas de repuesto en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo funciona el par de cuchillas de una remalladora",
+      "level": 2,
+      "paragraphs": [
+        "Toda remalladora doméstica corta mediante la acción de tijera entre dos piezas metálicas: una cuchilla inferior fija (atornillada junto a la placa de aguja) y una cuchilla superior móvil (que sube y baja accionada por un brazo lateral). En modelos domésticos, la cuchilla superior suele estar fabricada en acero algo más blando o carburo intercambiable para sufrir el desgaste principal, mientras que la inferior dura bastante más.",
+        "Cuando ambas hojas están afiladas y bien alineadas, recortan el sobrante de tela justo milímetros antes de que los áncores abracen el borde. Si la cuchilla superior pierde el filo, en lugar de cortar limpio empieza a doblar la tela entre las dos hojas, deformando la anchura del remallado."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene desactivar (retratar) la cuchilla sin quitarla",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las remalladoras modernas permiten desactivar la cuchilla superior girando un pomo o pulsando un pestillo para apartarla hacia arriba o hacia un lado. Aunque en el 90 % de los proyectos conviene dejarla activa para igualar el borde y que el lazo abrace exacto el canto, hay cuatro situaciones donde desactivarla te salva la prenda:",
+        "En primer lugar, al realizar costuras planas decorativas (flatlock) doblando la tela en el centro del panel; en segundo lugar, al coser ribetes o cuellos circulares donde ya hiciste una pasada previa y no quieres recortar la costura; en tercer lugar, al remallar telas muy delicadas ya cortadas a medida exacta; y por último, cuando quieres hacer una segunda pasada de refuerzo."
+      ],
+      "bullets": [
+        "Al desactivar la cuchilla, guía el borde de la tela alineado exactamente con el dedo metálico de la placa de aguja.",
+        "No dejes que la tela sobresalga hacia la derecha del pie si la cuchilla está apartada, o los hilos formarán bucles flojos fuera del borde."
+      ]
+    },
+    {
+      "heading": "Señales inequívocas de que toca cambiar la cuchilla de tu overlock",
+      "level": 2,
+      "paragraphs": [
+        "Una cuchilla de remalladora no avisa de golpe, sino que va empeorando gradualmente hasta que un día descubres que el borde de tus camisetas sale deshilachado y mordido. Presta atención a estos síntomas técnicos para saber si necesitas un recambio:",
+        "Consulta la siguiente tabla de diagnóstico antes de tocar las tensiones de los hilos:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de estado de la cuchilla en remalladoras domésticas",
+        "headers": [
+          "Síntoma al remallar",
+          "Causa habitual",
+          "Acción recomendada",
+          "Urgencia"
+        ],
+        "rows": [
+          [
+            "La tela fina se dobla y no se corta en el canto",
+            "Filo desgastado en la cuchilla superior",
+            "Sustituir cuchilla superior móvil",
+            "Alta"
+          ],
+          [
+            "Sonido de golpe seco y marca visible en el hilo del borde",
+            "Muesca por haber pisado un alfiler o cremallera",
+            "Cambiar cuchilla superior (y revisar inferior)",
+            "Inmediata"
+          ],
+          [
+            "Hilos de la tela sobresalen peludos fuera del sobrehilado",
+            "Cuchilla roma o mal ajustada contra la inferior",
+            "Limpiar pelusa, reajustar presión o cambiar hoja",
+            "Media"
+          ],
+          [
+            "La máquina se frena al entrar en dos capas de sudadera",
+            "Falta de filo combinada con suciedad en el brazo",
+            "Limpiar con pincel y montar cuchilla nueva",
+            "Alta"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Pasos seguros para sustituir la cuchilla superior en casa",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar la cuchilla superior de una remalladora doméstica (como Brother 1034D, M343D o Singer 14SH654) lleva menos de cinco minutos y no requiere servicio técnico. Desenchufa primero la máquina de la corriente por seguridad y levanta el prensatelas.",
+        "Gira el volante a mano hasta que la cuchilla superior alcance su punto más bajo o más cómodo de acceso, afloja el tornillo que la sujeta (sin perder la arandela), retira la hoja vieja y coloca la nueva apoyada firmemente contra el tope. Aprieta el tornillo y gira el volante a mano dos vueltas completas para comprobar que las dos hojas se cruzan suavemente con un ligero roce elástico sin chocar."
+      ],
+      "callout": {
+        "title": "El enemigo número uno de tu cuchilla",
+        "text": "Nunca cosas con alfileres puestos en paralelo al borde en una remalladora: si la cuchilla muerde un solo alfiler de acero, la muesca destruye el filo al instante. Usa pinzas de costura (wonder clips) y retíralas antes de que lleguen al prensatelas."
+      }
+    },
+    {
+      "heading": "Cuánto dura una cuchilla y qué materiales la desgastan antes",
+      "level": 2,
+      "paragraphs": [
+        "En uso doméstico moderado sobre algodón, punto jersey y lino, una cuchilla superior suele durar entre uno y dos años (unas 100 a 150 horas de costura). Sin embargo, materiales sintéticos abrasivos como el tul rígido, la organza de poliéster, el forro polar grueso o las telas con purpurina desgastan el acero mucho más rápido.",
+        "Tener un juego de cuchillas de repuesto guardado en la caja de accesorios de tu overlock te garantiza no quedarte a mitad de un encargo un fin de semana si un descuido mella el filo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden afilar las cuchillas de una remalladora doméstica en casa?",
+      "answer": "No es recomendable intentar afilarlas con piedras o limas caseras porque cambiarías el ángulo exacto de cruce contra la cuchilla inferior y dejaría de cortar. Dado que un repuesto nuevo cuesta entre 8 y 18 euros, lo más práctico es sustituir la cuchilla superior."
+    },
+    {
+      "question": "¿Debo cambiar siempre las dos cuchillas (superior e inferior) a la vez?",
+      "answer": "No necesariamente. La cuchilla superior móvil soporta casi todo el desgaste y suele cambiarse cada vez que pierde el filo; la cuchilla inferior fija suele aguantar dos o tres cambios de la superior salvo que tenga una muesca por golpear un alfiler."
+    },
+    {
+      "question": "¿Por qué la cuchilla de mi remalladora no corta aunque la acabo de cambiar?",
+      "answer": "Comprueba dos cosas: que el pomo de activación de la cuchilla esté en posición de trabajo (no bloqueado arriba) y que el tornillo de sujeción haya dejado la hoja nueva bien pegada contra el plano de la cuchilla inferior."
+    },
+    {
+      "question": "¿Puedo usar la remalladora siempre con la cuchilla desactivada?",
+      "answer": "Puedes hacerlo en proyectos puntuales, pero no es lo ideal para el uso diario. La cuchilla iguala el canto de la tela justo a la distancia exacta del ancho de puntada para que el sobrehilado abrace el borde con tensión uniforme."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 50,
+  "slug": "tabla-maestra-compatibilidad-hilo-aguja-y-tela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Tabla Maestra de Compatibilidad Hilo + Aguja + Tela sin Fallos",
+  "metaDescription": "Guía práctica sobre tabla compatibilidad hilo aguja y tela: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "tabla compatibilidad hilo aguja y tela",
+  "secondaryKeywords": [
+    "tabla compatibilidad hilo aguja y tela guia",
+    "tabla compatibilidad hilo aguja y tela paso a paso",
+    "tabla compatibilidad hilo aguja y tela costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"tabla compatibilidad hilo aguja y tela\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H",
+    "Gütermann Coselotodo"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1227,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "60/8 a 110/18",
+    "pointType": "Universal, Microtex, Stretch, Jeans y Cuero",
+    "fabricMatch": "Triángulo de equilibrio tela-aguja-hilo"
+  },
+  "directAnswer": "Para coser sin saltos de puntada, fruncidos ni roturas, tela, aguja e hilo deben coincidir en peso: tejidos ligeros (gasa, seda) requieren aguja 60/8-70/10 e hilo fino No. 120-150; tejidos medios (algodón, lino) usan aguja 80/12 e hilo No. 100 (Tex 30); punto y licra necesitan aguja Stretch 75/11-90/14; y tejidos pesados (vaquero, lona) exigen aguja 100/16-110/18 e hilo grueso Tex 60-100.",
+  "recommendedProduct": {
+    "badge": "Kit base compatible",
+    "title": "Schmetz Universal 130/705 H + Surtido Estándar",
+    "subtitle": "El conjunto de agujas de precisión necesario para cubrir de 70/10 a 100/16 en cualquier máquina doméstica",
+    "features": [
+      "Ojo pulido que protege el hilo de poliéster y algodón a alta velocidad",
+      "Bandas de color en el talón para emparejar aguja e hilo en segundos",
+      "Estuche rígido compatible con Singer, Brother, Alfa, Janome y Juki"
+    ],
+    "queryES": "Schmetz Universal 130 705 H surtido agujas",
+    "queryUS": "Schmetz Universal 130 705H needles assorted",
+    "ctaLabel": "Ver agujas Schmetz en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El triángulo de la costura perfecta: tela, aguja e hilo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los fallos que atribuimos a la máquina de coser —costuras fruncidas, nudos en la parte inferior, puntadas saltadas o hilos partidos— nacen de romper el equilibrio entre los tres elementos que intervienen en cada puntada: el tejido que perforamos, la aguja que abre el paso y el hilo que enlaza ambas capas.",
+        "Cuando uno de los tres elementos queda descompensado, el sistema falla. Si pones un hilo grueso en una aguja 70/10, el ojo frena el hilo y lo deshilacha; si coses una gasa con aguja 100/16, el vástago destroza la trama aunque el hilo sea fino; y si coses vaquero con hilo No. 120, la costura reventará al primer estirón."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de compatibilidad: tela, aguja, hilo y largo de puntada",
+      "level": 2,
+      "paragraphs": [
+        "Imprime o guarda esta tabla junto a tu máquina de coser para consultar de un vistazo los cuatro parámetros antes de empezar cualquier prenda. Todos los calibres corresponden al sistema doméstico estándar 130/705 H.",
+        "Recuerda hacer siempre una prueba de 10 centímetros en un retal doble del mismo tejido antes de coser la prenda definitiva:"
+      ],
+      "table": {
+        "caption": "Tabla maestra de compatibilidad entre tejido, aguja, grosor de hilo y puntada",
+        "headers": [
+          "Tipo de tela",
+          "Aguja (tipo y calibre)",
+          "Hilo recomendado",
+          "Largo puntada / Tensión"
+        ],
+        "rows": [
+          [
+            "Gasa, seda, organza, tul",
+            "Microtex 60/8 o 70/10",
+            "Poliéster fino No. 120-150 (Tex 18-24)",
+            "1,8 - 2,0 mm / Tensión 3 - 3,5"
+          ],
+          [
+            "Batista, voile, forro, viscosa fina",
+            "Universal o Microtex 70/10",
+            "Poliéster No. 100-120 (Tex 24-30)",
+            "2,0 - 2,2 mm / Tensión 3,5 - 4"
+          ],
+          [
+            "Algodón patchwork, popelín, sábana",
+            "Universal 80/12",
+            "Poliéster o algodón No. 100 (Tex 30)",
+            "2,5 mm / Tensión 4"
+          ],
+          [
+            "Licra, spandex, bañador, punto fino",
+            "Stretch 75/11 o 80/12",
+            "Poliéster elástico o No. 100 (Tex 30)",
+            "Zigzag 2,5x2,5 mm / Tensión 3,5 - 4"
+          ],
+          [
+            "Camiseta algodón, sudadera ligera",
+            "Jersey (punta bola) 80/12 - 90/14",
+            "Poliéster No. 100 (Tex 30)",
+            "Puntada elástica o zigzag / Tensión 4"
+          ],
+          [
+            "Sarga, gabardina, lino medio, franela",
+            "Universal 90/14",
+            "Poliéster No. 70-100 (Tex 30-40)",
+            "2,5 - 3,0 mm / Tensión 4 - 4,5"
+          ],
+          [
+            "Vaquero (jean/mezclilla), lona media",
+            "Jeans 100/16",
+            "No. 50-70 unión / No. 30 pespunte",
+            "3,0 - 3,5 mm / Tensión 4,5 - 5"
+          ],
+          [
+            "Polipiel (cuerina) y cuero fino",
+            "Cuero (Leather) 90/14 - 100/16",
+            "Poliéster resistente No. 50-70 (Tex 40-60)",
+            "3,0 - 3,5 mm / Tensión 4 - 4,5"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo saber si la combinación elegida es correcta en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Existe una comprobación física muy sencilla que los sastres hacen antes de sentarse a la máquina. Enhebra un trozo del hilo elegido en la aguja suelta que vas a montar, sujeta ambos extremos del hilo en diagonal (a unos 45 grados) y suelta la aguja para que deslice hacia abajo por gravedad.",
+        "Si la aguja se desliza suavemente sin frenarse, el tamaño del ojo es el adecuado para ese hilo. Si la aguja se queda colgada o baja a trompicones, el hilo es demasiado grueso para ese calibre y debes subir un número de aguja (por ejemplo, pasar de 80/12 a 90/14) o usar una aguja de ojo ampliado tipo Topstitch."
+      ],
+      "callout": {
+        "label": "Consejo de tensión visual",
+        "text": "En una costura recta equilibrada, el enlace entre el hilo superior y el de la canilla debe quedar oculto justo en el centro de las dos capas de tela. Si ves puntitos del hilo inferior asomando por arriba, baja un punto la tensión superior o revisa que el hilo no sea más fino que el de la bobina."
+      }
+    },
+    {
+      "heading": "Qué ocurre cuando mezclas hilos distintos arriba y en la canilla",
+      "level": 2,
+      "paragraphs": [
+        "En costura general lo más estable es usar exactamente el mismo hilo (misma marca, material y grosor) tanto en el carrete superior como en la canilla inferior. Así ambos hilos ofrecen la misma resistencia y elasticidad cuando se cruzan en el interior del tejido.",
+        "Las únicas excepciones controladas son el pespunte decorativo con hilo torzal (donde arriba va hilo grueso No. 30 y en la canilla hilo estándar No. 100) y el bordado a máquina (donde arriba va hilo de rayón o poliéster trilobal 40 Wt y abajo hilo fino de canilla 60 Wt). En ambos casos, nunca cambies el hilo estándar de la bobina sin reajustar la tensión superior."
+      ]
+    },
+    {
+      "heading": "Ajustes de puntada y prensatelas que completan la compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la aguja y el hilo perfectos, un largo de puntada inadecuado arruina el resultado. En telas finas, una puntada de 3,5 mm queda floja y abierta; en mezclilla gruesa o polipiel, una puntada corta de 1,5 mm perfora demasiadas veces el mismo centímetro cuadrado y puede debilitar o rasgar el material como un sello postal.",
+        "Del mismo modo, recuerda acompañar los tejidos complicados con el prensatelas correcto:"
+      ],
+      "bullets": [
+        "Polipiel, vinilo o charol: prensatelas de teflón (antiadherente) o rodillo para que la tela no se pegue a la base metálica.",
+        "Licra, terciopelo o cuadros que deben casar: prensatelas de doble arrastre para que la capa superior no se desplace respecto a la inferior.",
+        "Seda, gasa y batista muy fina: placa de puntada recta (si tu máquina dispone de ella) o un papel de seda fino debajo al empezar para que los dientes no traguen la esquina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo coser algodón con hilo de poliéster o es obligatorio usar hilo de algodón?",
+      "answer": "El hilo de poliéster Coselotodo (No. 100) es perfectamente compatible con telas de algodón y suele ser incluso más resistente y duradero que el hilo 100% algodón. Solo necesitas hilo de algodón puro si vas a teñir la prenda después de coserla o en acolchado tradicional que vaya a plancharse a muy alta temperatura."
+    },
+    {
+      "question": "¿Qué aguja y qué hilo uso para hacer un dobladillo en cortinas finas de visillo?",
+      "answer": "Para visillos de poliéster o gasa ligera usa una aguja Microtex o Universal 70/10 con hilo fino No. 120 o No. 100 y puntada de 2,2 a 2,5 mm, reduciendo ligeramente la tensión superior (alrededor de 3 a 3,5) para evitar fruncidos."
+    },
+    {
+      "question": "¿Por qué se me frunce la tela de camiseta aunque use aguja Stretch?",
+      "answer": "Además de la aguja Stretch o Jersey 75/11-80/12, debes evitar coser en puntada recta rígida y aligerar la presión del prensatelas si tu máquina tiene regulador. Usa zigzag estrecho o puntada elástica y no estires la tela con las manos mientras la máquina arrastra."
+    },
+    {
+      "question": "¿Qué pasa si uso hilo torzal grueso con una aguja Universal 80/12?",
+      "answer": "El ojo de una aguja 80/12 es demasiado estrecho para el diámetro del hilo torzal. El rozamiento raspará el hilo hasta deshilacharlo y romperlo en pocas puntadas. Necesitas subir a aguja Topstitch 90/14 o 100/16."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+    "como-coser-con-hilo-grueso-torzal-pespuntes-vaquero"
+  ]
+}

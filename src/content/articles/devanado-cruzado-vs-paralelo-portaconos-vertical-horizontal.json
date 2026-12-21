@@ -1,0 +1,159 @@
+{
+  "id": 151,
+  "slug": "devanado-cruzado-vs-paralelo-portaconos-vertical-horizontal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-de-costura",
+  "title": "Devanado Cruzado vs Paralelo: Posición Correcta del Carrete",
+  "metaDescription": "Guía práctica sobre portacarretes vertical u horizontal hilo devanado: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "portacarretes vertical u horizontal hilo devanado",
+  "secondaryKeywords": [
+    "portacarretes vertical u horizontal hilo devanado guia",
+    "portacarretes vertical u horizontal hilo devanado paso a paso",
+    "portacarretes vertical u horizontal hilo devanado costura",
+    "hilos de costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"portacarretes vertical u horizontal hilo devanado\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Portaconos Metálico Universal"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1093,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Portacarretes Horizontal vs Vertical",
+    "needleSize": "Aplica a cualquier aguja 130/705 H",
+    "pointType": "Desenrollado axial (horizontal) vs desenrollado rotativo (vertical)",
+    "fabricMatch": "Hilos de poliéster, algodón, bordado rayón, metalizados y conos grandes"
+  },
+  "directAnswer": "La posición correcta del carrete depende de cómo está enrollado el hilo en la bobina: los carretes de devanado cruzado (en diagonal, como Gütermann o Aurifil) deben ir en el portacarretes horizontal con tope para que el hilo salga por la punta sin retorcerse. Los carretes de devanado paralelo (hilos rectos horizontales, como Mettler o muchos hilos de algodón/metalizados) deben colocarse en vertical para que el carrete gire libremente.",
+  "recommendedProduct": {
+    "badge": "Solución para conos grandes y hilos rebeldes",
+    "title": "Portaconos Metálico Universal de Sobremesa (1 o 3 Conos)",
+    "subtitle": "Permite usar conos grandes de 1.000 a 5.000 metros en máquinas domésticas y da recorrido vertical al hilo para eliminar la torsión en hilos metalizados o de bordado",
+    "features": [
+      "Base pesada metálica estable que no vuelca al coser a máxima velocidad",
+      "Guía de alambre alta (aprox. 35-40 cm) que relaja el rizo del hilo antes de entrar en la máquina",
+      "Compatible con bobinas pequeñas, medianas y conos cónicos de remalladora"
+    ],
+    "queryES": "portaconos metalico universal maquina de coser",
+    "queryUS": "universal single cone thread stand sewing machine",
+    "ctaLabel": "Ver portaconos universal en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo distinguir a simple vista un carrete de devanado cruzado de uno paralelo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de las roturas inexplicables de hilo superior, los nudos alrededor del portacarretes y el rizado molesto del hilo antes de entrar en la aguja no son culpa de la tensión de la máquina, sino de haber puesto un carrete en la orientación equivocada.",
+        "Para saber qué orientación necesita cualquier bobina de tu costurero, basta con mirar la superficie del hilo enrollado durante dos segundos:"
+      ],
+      "bullets": [
+        "Devanado cruzado (Cross-Wound): ves las hebras formando una X o líneas diagonales entrecruzadas (ejemplo clásico: Gütermann Coselotodo, conos Aurifil, conos de overlock).",
+        "Devanado paralelo o apilado (Stacked): ves los hilos colocados en anillos horizontales perfectamente paralelos entre sí, uno encima del otro, casi siempre en carretes con tapas planas arriba y abajo (ejemplo: Mettler, Coats tradicional, muchos hilos de bordado o metalizados)."
+      ],
+      "callout": {
+        "label": "Qué ocurre si te equivocas de eje",
+        "text": "Cada vuelta que sacas por el extremo de un carrete fijo añade una torsión al hilo. Si pones un carrete de devanado paralelo en el portacarretes horizontal, el hilo se retorcerá como un cable de teléfono viejo hasta engancharse en la muesca del carrete y partir la aguja."
+      }
+    },
+    {
+      "heading": "Cuándo usar el portacarretes horizontal y cómo colocar el tope",
+      "level": 2,
+      "paragraphs": [
+        "El portacarretes horizontal (presente en la parte superior derecha de casi todas las máquinas modernas) está diseñado para que el carrete NO gire. El hilo se desliza por encima del extremo de la bobina de forma axial mientras el carrete permanece quieto.",
+        "Esto funciona de maravilla con hilos de devanado cruzado porque la diagonal del hilo libera cada vuelta sin enganches. El detalle crítico es elegir la tapa de tope adecuada: debe ser ligeramente más ancha que el diámetro del carrete y quedar pegada a él sin apretarlo demasiado, tapando cualquier muesca de plástico donde pueda trabarse el hilo."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa: posición exacta según tipo de carrete e hilo",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla de referencia rápida cada vez que estrenes una marca o formato de hilo diferente en tu máquina doméstica:"
+      ],
+      "table": {
+        "caption": "Guía de colocación de carretes e hilos en máquina doméstica",
+        "headers": [
+          "Tipo de bobina / hilo",
+          "Devanado",
+          "Posición recomendada",
+          "Accesorio clave"
+        ],
+        "rows": [
+          [
+            "Carrete estándar Gütermann / poliéster",
+            "Cruzado (X)",
+            "Horizontal (o vertical con fieltro)",
+            "Tope de carrete mediano que cubra el borde"
+          ],
+          [
+            "Carrete recto con tapas (Mettler / algodón)",
+            "Paralelo (apilado)",
+            "Vertical obligatorio (carrete giratorio)",
+            "Disco de fieltro debajo para frenar giros bruscos"
+          ],
+          [
+            "Hilo metalizado o transparente (monofilamento)",
+            "Paralelo o cruzado muy tenso",
+            "Vertical o portaconos externo alto",
+            "Red de hilo (thread net) y aguja Metallic 90/14"
+          ],
+          [
+            "Cono grande de overlock o Aurifil 1.300 m",
+            "Cruzado cónico",
+            "Portaconos externo vertical detrás de la máquina",
+            "Guía alta de alambre para deshacer espirales"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco del fieltro y la red de hilo para carretes rebeldes",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas un carrete en el pasador vertical (el segundo pasador auxiliar que traen casi todas las máquinas para usar aguja gemela), el carrete debe girar libremente al tirar del hilo. Si pisas el pedal rápido y paras en seco, la inercia hace que el carrete siga girando medio segundo más y suelte un bucle que se enreda debajo del eje.",
+        "Para evitarlo, coloca siempre la arandela de fieltro debajo del carrete vertical: genera la fricción justa para detener el giro en cuanto sueltas el pedal. Y si trabajas con hilos muy resbaladizos —como rayón de bordar o hilo metálico—, desliza una redecilla de nailon (thread net) alrededor del carrete para mantener las vueltas pegadas al núcleo."
+      ]
+    },
+    {
+      "heading": "Por qué un portaconos externo mejora cualquier costura con conos grandes",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan ahorrar dinero comprando conos industriales de 3.000 o 5.000 metros, pero al no caber en el portacarretes integrado los apoyan en una taza detrás de la máquina. El problema de la taza es que el hilo entra en ángulo bajo y roza contra el borde de la carcasa, alterando la tensión.",
+        "Un portaconos metálico universal con mástil telescópico de 35-40 cm resuelve dos cosas a la vez: sostiene conos pesados de forma vertical y eleva el hilo por encima de la máquina. Ese recorrido vertical extra da tiempo a que las espirales del hilo se relajen en el aire antes de entrar en los discos de tensión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado debe salir el hilo en el portacarretes horizontal?",
+      "answer": "La mayoría de fabricantes (Brother, Janome, Singer) recomiendan que el hilo salga por la parte inferior derecha del carrete hacia la primera guía, o siguiendo la flecha impresa en la tapa superior. Si notas que el carrete intenta girar o el hilo se enreda en el tope, prueba a darle la vuelta 180 grados."
+    },
+    {
+      "question": "¿Puedo usar el pasador vertical para hacer canillas si tengo un carrete paralelo?",
+      "answer": "Sí, de hecho es la mejor forma de devanar una canilla cuando usas carretes de devanado paralelo: el carrete gira suavemente en vertical y la canilla se llena sin torsiones ni nudos."
+    },
+    {
+      "question": "¿Por qué el hilo metalizado se rompe cada veinte puntadas?",
+      "answer": "El hilo metálico suele tener devanado paralelo y mucha memoria de espiral. Si lo pones en horizontal se retuerce y parte al entrar en el ojo de la aguja. Colócalo en un portaconos externo detrás de la máquina (o en vertical con red de hilo), monta aguja Metallic 90/14 y baja un punto la tensión superior."
+    },
+    {
+      "question": "¿Qué hago si mi máquina solo tiene portacarretes horizontal y quiero usar un carrete paralelo?",
+      "answer": "Casi todas las máquinas con eje horizontal traen en la bolsa de accesorios un segundo pasador vertical de plástico desmontable que se encaja en un orificio superior (pensado para aguja gemela). Úsalo siempre que montes carretes de devanado paralelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-de-coser-para-maquina-domestica",
+    "gutermann-coselotodo-set-hilos-poliester-analisis",
+    "como-entender-grosor-hilos-tex-wt-nm-y-denier",
+    "tabla-maestra-compatibilidad-hilo-aguja-y-tela"
+  ]
+}

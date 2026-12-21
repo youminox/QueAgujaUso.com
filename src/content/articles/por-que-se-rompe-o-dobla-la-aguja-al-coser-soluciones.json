@@ -1,0 +1,166 @@
+{
+  "id": 191,
+  "slug": "por-que-se-rompe-o-dobla-la-aguja-al-coser-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Por Qué Se Rompe o Dobla la Aguja al Coser y Cómo Solucionarlo",
+  "metaDescription": "Guía práctica sobre por que se rompe la aguja de la maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y.",
+  "primaryKeyword": "por que se rompe la aguja de la maquina de coser",
+  "secondaryKeywords": [
+    "por que se rompe la aguja de la maquina de coser guia",
+    "por que se rompe la aguja de la maquina de coser paso a paso",
+    "por que se rompe la aguja de la maquina de coser costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"por que se rompe la aguja de la maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Jeans 100/16"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H / HAx1",
+    "needleSize": "80/12 a 100/16 según capa",
+    "pointType": "Jeans / Universal / Stretch",
+    "fabricMatch": "Vaquero, lona, costuras cruzadas y telas elásticas"
+  },
+  "directAnswer": "La aguja de la máquina de coser se rompe o se dobla principalmente por tres causas: tirar de la tela hacia atrás o hacia delante mientras la aguja está clavada (desviándola contra la placa metálica), usar un calibre demasiado fino (70/10 u 80/12) sobre costuras gruesas de vaquero o lona, o coser con la aguja mal insertada sin llegar hasta el tope superior. Soluciónalo dejando avanzar los dientes de arrastre sin forzar, subiendo a una aguja Schmetz Jeans 100/16 en tejidos pesados y comprobando la alineación del prensatelas.",
+  "recommendedProduct": {
+    "badge": "Resistencia en telas gruesas",
+    "title": "Schmetz Jeans / Denim 130/705 H-J (90/14 y 100/16)",
+    "subtitle": "Vástago reforzado y punta media-afilada diseñada para atravesar costuras gruesas de vaquero y lona sin flexionarse",
+    "features": [
+      "Vástago más rígido que reduce la deflexión y evita que la aguja golpee la placa",
+      "Punta modificada que penetra tejidos densos de sarga sin doblarse",
+      "Compatible con cualquier máquina doméstica de talón plano"
+    ],
+    "queryES": "Schmetz Jeans 100 16 agujas maquina coser",
+    "queryUS": "Schmetz Jeans needles 100/16",
+    "ctaLabel": "Ver agujas Schmetz Jeans en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El peligro real de seguir cosiendo con una aguja ligeramente doblada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una aguja se parte en seco con un chasquido, el susto te obliga a parar al instante. Pero el fallo más traicionero ocurre cuando la aguja solo se dobla medio milímetro tras rozar una costura gruesa o un alfiler: a simple vista parece recta, pero en cada bajada roza el borde del orificio de la placa metálica o el garfio rotativo.",
+        "Ese roce continuo crea muescas afiladas en la placa de la aguja que luego cortan el hilo y enganchan telas delicadas, e incluso puede desajustar la sincronización (el tiempo) entre aguja y garfio. Ante el más mínimo golpeteo metálico rítmico, detén el pedal y cambia la aguja de inmediato."
+      ]
+    },
+    {
+      "heading": "Las 5 causas mecánicas y humanas que parten la aguja al coser",
+      "level": 2,
+      "paragraphs": [
+        "En más del 80 % de los casos que llegan a los servicios técnicos, la máquina no tiene ninguna avería interna: la rotura se debe a cómo interactúan tela, aguja y arrastre en un momento concreto."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de rotura o deformación de aguja y su solución exacta",
+        "headers": [
+          "Síntoma / Momento del fallo",
+          "Causa más probable",
+          "Solución inmediata en máquina",
+          "Ajuste preventivo"
+        ],
+        "rows": [
+          [
+            "Se parte al cruzar un dobladillo de vaquero",
+            "Calibre fino (75/11 u 80/12) o prensatelas inclinado",
+            "Cambiar a aguja Jeans 90/14 o 100/16",
+            "Usar cuña niveladora detrás del prensatelas al subir el escalón"
+          ],
+          [
+            "Se dobla hacia atrás mientras coses recto",
+            "Tirar de la tela desde detrás o frenarla con la mano",
+            "Cambiar aguja y dejar que avancen los dientes solos",
+            "Aumentar largo de puntada a 3,0 - 3,5 mm en capas gruesas"
+          ],
+          [
+            "Golpea la placa nada más empezar en zigzag",
+            "Prensatelas de costura recta puesto o aguja mal apretada",
+            "Cambiar al prensatelas de ranura ancha (J/A)",
+            "Comprobar en volante manual la primera puntada tras cambiar modo"
+          ],
+          [
+            "Se rompe al chocar con un alfiler o cremallera",
+            "Coser por encima de alfileres paralelos o dientes metálicos",
+            "Retirar alfileres antes de llegar al prensatelas",
+            "Usar prensatelas de cremalleras y mover la posición de aguja"
+          ],
+          [
+            "Se sale o golpea el canillero abajo",
+            "Aguja insertada sin llegar al tope o colocada al revés",
+            "Aflojar tornillo, subir hasta el tope con cara plana atrás",
+            "Apretar el tornillo de sujeción con el destornillador plano"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo atravesar escalones gruesos de vaquero sin doblar la aguja",
+      "level": 2,
+      "paragraphs": [
+        "El momento crítico por excelencia en costura doméstica es subir el dobladillo lateral de un pantalón vaquero donde se juntan hasta seis u ocho capas de sarga gruesa. Al llegar al escalón, la parte delantera del prensatelas se levanta en rampa, los dientes de arrastre pierden contacto y la máquina queda patinando en el mismo sitio mientras la aguja intenta perforar en ángulo.",
+        "Para superar ese escalón sin partir la aguja, detente justo antes de subir el grosor con la aguja clavada abajo, levanta el prensatelas y coloca un cartón doblado o una placa niveladora (hump jumper) detrás del talón del prensatelas para que quede completamente horizontal. Baja el prensatelas, sube a una aguja Jeans 100/16 y gira el volante a mano durante las dos o tres primeras puntadas sobre el bulto."
+      ],
+      "bullets": [
+        "Martillea o prensa con vapor y un clapper de madera las costuras cruzadas del vaquero antes de coser para compactar las fibras.",
+        "Alarga la puntada a 3,2 - 3,5 mm para que cada perforación avance más terreno con menos golpes.",
+        "Reduce la velocidad del pedal; el impacto lento da tiempo al vástago de la aguja a penetrar recto."
+      ]
+    },
+    {
+      "heading": "Revisión obligatoria del talón, la placa y el prensatelas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas roturas inexplicables ocurren justo después de cambiar de aguja o de prensatelas. Si al insertar una aguja nueva no la empujas hasta que toque el tope metálico interno del portaagujas, la punta bajará dos milímetros más de lo debido y chocará contra la caja de la bobina.",
+        "Igualmente, si acabas de coser una costura recta precisa usando el prensatelas de orificio único (o un prensatelas de cremalleras estrecho) y cambias el dial a puntada zigzag sin cambiar el prensatelas, la aguja impactará de lleno contra el metal en el primer movimiento lateral."
+      ],
+      "callout": {
+        "label": "La regla del giro manual de cortesía",
+        "text": "Cada vez que cambies de aguja, de prensatelas o selecciones una puntada ancha como el zigzag o el ojal, gira el volante lateral hacia ti una vuelta completa a mano antes de pisar el pedal. Si la aguja roza algo, lo notarás al instante sin romper nada."
+      }
+    },
+    {
+      "heading": "Qué hacer inmediatamente después de que se rompa una aguja",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una aguja se parte, nunca sigas cosiendo aunque hayas puesto una nueva sin revisar primero la zona de trabajo. Apaga el interruptor de corriente, retira el prensatelas y quita la tapa de la canilla para localizar todos los fragmentos metálicos; un trozo de punta escondido en el garfio puede trabar el mecanismo interno.",
+        "Pasa la yema del dedo con suavidad por el orificio de la placa metálica de la aguja: si el impacto dejó una rebaba afilada hacia arriba, púlela suavemente con una lija de agua muy fina (grano 600 o superior) o lima de uñas de grano ultrafino antes de volver a coser para que no deshilache el hilo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me rompen las agujas al coser punto o licra?",
+      "answer": "En telas elásticas suele ocurrir cuando tiras de la tela desde delante y desde atrás para estirarla mientras coses. Al soltar la tensión momentáneamente o al ceder la tela, la aguja fina (75/11) se flexiona y choca contra el borde de la placa. Usa aguja Stretch y deja que los dientes arrastren sin tirar."
+    },
+    {
+      "question": "¿Puede romperse la aguja por tener demasiada tensión en el hilo superior?",
+      "answer": "Sí, aunque es menos frecuente. Una tensión superior excesivamente alta (por ejemplo al 8 o 9) combinada con hilo grueso o un enredo en el portacarretes tira de la aguja hacia arriba o hacia el lado mientras está clavada en la tela gruesa, doblando la punta hasta partirla."
+    },
+    {
+      "question": "¿Es normal que una aguja Jeans 100/16 también se rompa en vaqueros?",
+      "answer": "Incluso una 100/16 puede partirse si coses sobre los remaches metálicos de los bolsillos, sobre una cremallera metálica o si el prensatelas queda muy inclinado al subir un dobladillo de ocho capas. Usa siempre nivelador de altura y pasa los primeros milímetros girando el volante a mano."
+    },
+    {
+      "question": "¿Coser sobre alfileres finos también dobla la aguja?",
+      "answer": "Sí. Aunque muchas veces la aguja resbala a un lado del alfiler sin partirse, el golpe lateral microscópico desvía la punta o crea una mella invisible. Retira siempre los alfileres justo antes de que lleguen a la base del prensatelas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

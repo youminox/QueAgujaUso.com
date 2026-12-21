@@ -1,0 +1,160 @@
+{
+  "id": 85,
+  "slug": "como-calibrar-4-tensiones-remalladora-overlock-colores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Calibrar las 4 Tensiones de la Remalladora con Hilos de Colores",
+  "metaDescription": "Guía práctica sobre ajustar tensiones remalladora overlock 4 hilos: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "ajustar tensiones remalladora overlock 4 hilos",
+  "secondaryKeywords": [
+    "ajustar tensiones remalladora overlock 4 hilos guia",
+    "ajustar tensiones remalladora overlock 4 hilos paso a paso",
+    "ajustar tensiones remalladora overlock 4 hilos costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"ajustar tensiones remalladora overlock 4 hilos\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Gütermann Toldi-Lock"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "ELx705 / 130/705 H",
+    "needleSize": "80/12 y 90/14",
+    "pointType": "Overlock / Stretch según tejido",
+    "fabricMatch": "Calibración de tensión en 4 hilos (algodón y punto)"
+  },
+  "directAnswer": "El método más rápido para calibrar las 4 tensiones de una remalladora overlock es enhebrar cada recorrido con un cono de color distinto (por ejemplo, rojo, azul, amarillo y verde) y coser un retal doble con todos los diales en el número 4. Así ves al instante qué hilo concreto está tirando demasiado o quedando flojo, corrigiendo solo esa ruleta de medio en medio punto hasta que los bucles se encuentren justo en el canto de la tela.",
+  "recommendedProduct": {
+    "badge": "Hilo uniforme overlock",
+    "title": "Conos Gütermann Toldi-Lock Overlock",
+    "subtitle": "Hilo 100 % poliéster de 2.500 metros diseñado para mantener tensiones estables sin pelusa en las 4 rutas",
+    "features": [
+      "Torsión regular que evita variaciones bruscas de tensión en las áncoras",
+      "Formato cono de 2.500 m ideal para remalladoras de 4 hilos",
+      "Mínima generación de polvo textil alrededor de la cuchilla y los tensores"
+    ],
+    "queryES": "Gutermann Toldi-Lock cono hilo remalladora",
+    "queryUS": "Gutermann Toldi-Lock serger thread cone",
+    "ctaLabel": "Ver conos Toldi-Lock en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué usar 4 colores diferentes es el mejor truco de aprendizaje",
+      "level": 2,
+      "paragraphs": [
+        "Cuando enhebras los cuatro conos de tu remalladora en color blanco o negro y la puntada sale con bucles sueltos o bordes arrugados, resulta casi imposible saber a simple vista si el culpable es el hilo de la áncora superior, el de la áncora inferior o una de las agujas. Todo se ve como una masa uniforme.",
+        "Al montar cuatro conos de colores muy contrastados —normalmente haciendo coincidir los colores con las marcas de tu máquina (por ejemplo, amarillo aguja izquierda, verde aguja derecha, azul áncora superior y rojo áncora inferior)— cada hilo firma su propio recorrido sobre la tela. En un segundo sabes qué dial debes subir o bajar sin tocar los otros tres que ya están perfectos."
+      ],
+      "callout": {
+        "label": "Posición de partida universal",
+        "text": "Antes de empezar la prueba de colores, pon las 4 ruletas de tensión en el 4, el largo de puntada en 2,5-3 mm y el diferencial en 1.0 (para tela plana) o 1.3 (para punto)."
+      }
+    },
+    {
+      "heading": "Qué aspecto tiene una puntada overlock perfectamente equilibrada",
+      "level": 2,
+      "paragraphs": [
+        "En una costura de 4 hilos bien calibrada sobre un retal doble de algodón o punto, los hilos de las dos áncoras (superior e inferior) deben encontrarse y abrazarse exactamente en el borde cortado de la tela, sin pasarse hacia la cara contraria. El hilo de la áncora superior cubre la cara de arriba hasta el canto, y el de la inferior cubre la cara de abajo hasta el mismo canto.",
+        "Por su parte, los dos hilos de las agujas (izquierda y derecha) deben formar líneas rectas y limpias en la cara superior y pequeños puntos firmes en el revés. Si al abrir ligeramente las dos telas cosidas ves «escaleritas» de hilo entre ambas capas, la aguja izquierda está demasiado floja."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico visual según el color que falla",
+      "level": 2,
+      "paragraphs": [
+        "Observa tu retal de prueba por arriba, por abajo y abriendo la costura con los dedos. Usa esta tabla para corregir el dial exacto de medio punto en medio punto:"
+      ],
+      "table": {
+        "caption": "Guía visual de calibración de tensiones en overlock de 4 hilos",
+        "headers": [
+          "Defecto observado en la tela",
+          "Hilo responsable",
+          "Ajuste necesario"
+        ],
+        "rows": [
+          [
+            "El hilo superior (azul) se pasa hacia la cara inferior",
+            "Áncora superior floja o áncora inferior muy tensa",
+            "Sube tensión áncora superior (+0,5 a +1) o baja la inferior"
+          ],
+          [
+            "El hilo inferior (rojo) asoma por la cara superior",
+            "Áncora inferior floja o áncora superior muy tensa",
+            "Sube tensión áncora inferior (+0,5 a +1) o baja la superior"
+          ],
+          [
+            "Bucles sueltos que sobresalen del borde cortado",
+            "Ambas áncoras muy flojas o cuchilla demasiado estrecha",
+            "Sube ambas áncoras (+1) o ajusta ancho de corte"
+          ],
+          [
+            "El borde de la tela se enrolla o hace túnel",
+            "Ambas áncoras demasiado apretadas",
+            "Baja tensión de ambas áncoras (-0,5 a -1)"
+          ],
+          [
+            "Se ven puntos/escalera al abrir la costura",
+            "Aguja izquierda (amarilla) demasiado floja",
+            "Sube tensión aguja izquierda a 4,5 - 5,5"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo comprobar que la tensión real viene del disco y no de un atasco",
+      "level": 2,
+      "paragraphs": [
+        "Muchos desajustes repentinos de tensión no se solucionan girando el dial porque el problema es físico: un hilo se ha salido de los discos de tensión superiores (por haberlo enhebrado con el prensatelas bajado) o ha quedado enganchado en la base del cono.",
+        "Para verificarlo antes de tocar los números, sigue esta comprobación rápida:"
+      ],
+      "bullets": [
+        "Sube el prensatelas y tira suavemente de los cuatro hilos hacia atrás: deben salir casi sin resistencia.",
+        "Baja el prensatelas y vuelve a tirar con suavidad de cada hilo por separado: ahora debes notar una resistencia firme y uniforme en los cuatro.",
+        "Si uno de los hilos sigue saliendo totalmente suelto con el pie bajado, vuelve a pasarlo firmemente entre sus discos de tensión sujetándolo con ambas manos."
+      ]
+    },
+    {
+      "heading": "Ajustes específicos para telas finas, gruesas y repulgos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez domines el equilibrio básico en el número 4, apenas tendrás que mover los diales entre proyectos cotidianos. Solo en telas muy extremas conviene hacer pequeños ajustes: en tejidos finos como gasa o viscosa ligera, bajar medio punto las tensiones de aguja evita que la costura quede tirante; en sudadera gruesa o polar, subir medio punto la aguja izquierda asegura que la unión no ceda al estirar.",
+        "Para técnicas especiales como el repulgo (rolled hem) de 3 hilos en servilletas o volantes, sí cambia radicalmente la configuración: se retira la aguja izquierda, se cambia la lengüeta de la placa a «R» y se sube la tensión de la áncora inferior a 6-7 para que tire del hilo superior hacia abajo y enrolle el borde de la tela."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué al cambiar de tela me salen bucles fuera del borde si antes cosía bien?",
+      "answer": "Al pasar de una tela gruesa a una tela fina sin ajustar el ancho de corte o la tensión, sobra longitud de hilo en los bucles de las áncoras. Prueba a subir medio punto ambas áncoras o a aumentar ligeramente el ancho de corte con la ruleta de la cuchilla."
+    },
+    {
+      "question": "¿Qué hago si los diales en 4 me siguen dejando la costura abierta al estirar?",
+      "answer": "Significa que la aguja izquierda (la más externa, que soporta la fuerza de unión) necesita más tensión. Súbela progresivamente a 5 o 5,5 y comprueba también que estás usando 4 hilos completos y no solo 3."
+    },
+    {
+      "question": "¿Se puede remallar con 3 hilos en vez de 4?",
+      "answer": "Sí. Si retiras una de las agujas (habitualmente la izquierda para un sobrehilado estrecho o la derecha para uno ancho), obtienes una puntada de 3 hilos perfecta para rematar bordes sin deshilachar que no soportan tensión estructural."
+    },
+    {
+      "question": "¿Influye la calidad del cono en la estabilidad de la tensión?",
+      "answer": "Muchísimo. Los conos muy baratos tienen variaciones de grosor y pelusa que frenan el paso por los tensores, haciendo que la tensión suba y baje sola. Usar conos uniformes como Gütermann Toldi-Lock o Coats Moon estabiliza la puntada al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

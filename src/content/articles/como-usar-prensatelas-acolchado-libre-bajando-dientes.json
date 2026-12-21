@@ -1,0 +1,158 @@
+{
+  "id": 117,
+  "slug": "como-usar-prensatelas-acolchado-libre-bajando-dientes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensatelas-y-accesorios-maquina",
+  "title": "Cómo Configurar el Acolchado Libre Bajando los Dientes de Arrastre",
+  "metaDescription": "Guía práctica sobre como hacer acolchado libre maquina domestica: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como hacer acolchado libre maquina domestica",
+  "secondaryKeywords": [
+    "como hacer acolchado libre maquina domestica guia",
+    "como hacer acolchado libre maquina domestica paso a paso",
+    "como hacer acolchado libre maquina domestica costura",
+    "prensatelas y accesorios maquina consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como hacer acolchado libre maquina domestica\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Brother SA129 Prensatelas Zurcido"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1152,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Prensatelas Zurcido / Free Motion",
+    "needleSize": "80/12 o 90/14 (Quilting / Topstitch)",
+    "pointType": "Dientes bajados + puntada recta",
+    "fabricMatch": "Patchwork, sándwich con guata y pintura textil"
+  },
+  "directAnswer": "Para hacer acolchado libre (free-motion quilting) en una máquina doméstica, baja los dientes de arrastre o coloca la placa cubre-dientes, pon el largo de puntada en 0, retira el adaptador Snap-On e instala un prensatelas de zurcido o acolchado libre con muelle. Sujeta el brazo sobre el tornillo de la aguja y mueve el quilt con ambas manos a ritmo constante respecto a la velocidad del pedal.",
+  "recommendedProduct": {
+    "badge": "Esencial para quilting",
+    "title": "Prensatelas de Acolchado Libre y Zurcido Brother SA129 (Caña Baja)",
+    "subtitle": "Pie metálico con muelle de rebote y aro abierto para visualizar el diseño en 360 grados",
+    "features": [
+      "Muelle superior que acompaña cada subida de aguja sin enganchar la guata",
+      "Abertura frontal que facilita ver exactamente dónde cae la siguiente puntada",
+      "Compatible con máquinas de caña baja Brother, Singer, Alfa, Janome y SilverCrest"
+    ],
+    "queryES": "Brother SA129 prensatelas acolchado libre zurcido",
+    "queryUS": "Brother SA129 free motion quilting darning foot",
+    "ctaLabel": "Ver prensatelas acolchado libre en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué cambia en la máquina cuando pasas a movimiento libre",
+      "level": 2,
+      "paragraphs": [
+        "En costura normal, los dientes metálicos inferiores deciden cuánto avanza la tela en cada puntada. En el acolchado libre (free-motion quilting o FMQ), anulas ese arrastre automático para poder dibujar curvas, plumas, meandros o letras en cualquier dirección de 360 grados moviendo tú la tela con las manos.",
+        "Al desaparecer el arrastre mecánico, tú pasas a controlar el largo de la puntada mediante la coordinación entre tus manos y el pedal: si mueves las manos demasiado rápido con el pedal lento, salen puntadas larguísimas; si pisas a fondo y apenas mueves el quilt, se forman nudos diminutos en el sitio."
+      ]
+    },
+    {
+      "heading": "Paso a paso: cómo bajar los dientes y montar el pie de zurcido",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar sobre tu colcha definitiva, prepara siempre un pequeño sándwich de prueba de 30 x 30 cm con los mismos retales de algodón y la misma guata para calibrar la tensión del hilo.",
+        "Sigue esta configuración exacta de taller:"
+      ],
+      "bullets": [
+        "Desliza la palanca trasera o lateral de tu máquina para bajar los dientes de arrastre (si tu modelo mecánico básico no tiene palanca, coloca la placa plástica cubre-dientes sobre la chapa metálica).",
+        "Selecciona puntada recta en posición central y ajusta el largo de puntada a 0 (o al mínimo posible).",
+        "Retira el prensatelas normal junto con su adaptador Snap-On completo soltando el tornillo lateral.",
+        "Instala el prensatelas de acolchado libre apoyando su brazo metálico por encima del tornillo de la aguja y aprieta bien el tornillo de la barra.",
+        "Sube el hilo de la canilla antes de dar la primera puntada (sujeta el hilo superior, baja y sube la aguja una vez con el volante y saca el bucle inferior hacia arriba)."
+      ]
+    },
+    {
+      "heading": "Tabla de ajustes y solución de problemas al acolchar en libre",
+      "level": 2,
+      "paragraphs": [
+        "El acolchado libre suele revelar desajustes de tensión en las curvas cerradas (lo que en quilting se conoce como pestañas o eyelashes en el reverso). Esta tabla te ayuda a corregir cada fallo:",
+        "Revisa estos parámetros antes de culpar a la máquina:"
+      ],
+      "table": {
+        "caption": "Diagnóstico técnico para acolchado libre en máquina doméstica",
+        "headers": [
+          "Síntoma en el acolchado",
+          "Causa principal",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Puntos del hilo superior visibles por detrás (pestañas)",
+            "Tensión superior baja o movimiento muy brusco en curvas",
+            "Sube tensión superior 0,5-1 punto y suaviza los giros"
+          ],
+          [
+            "Saltos de puntada al cambiar de dirección",
+            "Aguja fina que flexiona o pie de acolchado muy alto",
+            "Cambia a aguja Topstitch o Quilting 90/14 nueva"
+          ],
+          [
+            "La tela se frena y cuesta deslizarla",
+            "Fricción del algodón sobre la mesa o pie mal regulado",
+            "Usa guantes de goma fina y apoya el peso del quilt"
+          ],
+          [
+            "Nidos de hilo debajo al empezar",
+            "No se subió el hilo de la canilla antes de coser",
+            "Saca ambos cabos arriba y sujétalos las primeras 3 puntadas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco de velocidad: pedal alegre y manos serenas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de principiantes comete el error contrario al que necesita el acolchado libre: pisa el pedal muy despacio por miedo y mueve las manos rápido. Eso produce puntadas largas, rectas angulosas en lugar de curvas suaves y mayor probabilidad de saltos de puntada porque la barra no alcanza su ritmo óptimo.",
+        "Si tu máquina tiene control deslizante de velocidad máxima, colócalo en la posición media-alta (alrededor del 70 %), pisa el pedal de forma constante manteniendo un zumbido estable del motor y desliza las manos con suavidad. En menos de diez minutos de práctica sobre un retal notarás que las curvas salen redondas y uniformes."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Unos guantes sencillos de jardinería o acolchado con puntitos de látex en los dedos transforman por completo el control del quilt: permiten mover la tela con una presión mínima de las yemas sin cansar los hombros."
+      }
+    },
+    {
+      "heading": "Qué aguja e hilo funcionan mejor sin roturas",
+      "level": 2,
+      "paragraphs": [
+        "Al mover la tela lateralmente y en diagonal mientras la aguja entra y sale de tres capas con guata, el vástago sufre una flexión lateral mucho mayor que en costura recta normal. Por eso conviene montar una aguja algo más rígida y con ojo amplio, como una Schmetz Topstitch 90/14 o una aguja Quilting 90/14.",
+        "Para el hilo, un poliéster de calidad o algodón mercerizado de grosor 40 o 50 (como Gütermann o Aurifil) ofrece el mejor equilibrio entre resistencia a los giros bruscos y limpieza en la canilla. Y recuerda siempre sostener el peso sobrante de la colcha sobre la mesa o el hombro izquierdo para que no tire hacia abajo de la aguja."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer acolchado libre si mi máquina no baja los dientes de arrastre?",
+      "answer": "Sí. Casi todas las máquinas económicas que no tienen palanca para bajar los dientes incluyen en la caja de accesorios una pequeña placa plástica cubre-dientes con dos pivotes que encajan en la chapa metálica. También puedes ajustar el largo de puntada a 0 y cubrir los dientes con una tarjeta plástica fina pegada con cinta, dejando libre el agujero de la aguja."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el pie de acolchado abierto, cerrado y tipo regla?",
+      "answer": "El pie cerrado rodea la aguja por completo en 360 grados y evita enganches en encajes o apliques; el pie abierto (en forma de C) ofrece mejor visibilidad frontal para seguir líneas marcadas; y el pie de reglas (ruler foot) tiene una pared alta de 1/4\" para apoyarse contra reglas acrílicas gruesas sin que el pie monte encima."
+    },
+    {
+      "question": "¿Por qué se baja la palanca del prensatelas si el pie de zurcido parece quedar flotando?",
+      "answer": "Es obligatorio bajar siempre la palanca del prensatelas antes de empezar a acolchar. Aunque el pie de zurcido tenga muelle y rebote ligeramente sobre la tela, bajar la palanca cierra los discos de tensión superior de la máquina; si la dejas arriba, se formará un enredo gigante debajo al instante."
+    },
+    {
+      "question": "¿Qué guata es más fácil para empezar a practicar acolchado libre?",
+      "answer": "Una guata fina de algodón 100 % o mezcla 80/20 de algodón y poliéster es la más agradecida porque se adhiere ligeramente a las telas sin resbalar ni abombarse tanto como las guatas muy esponjosas de poliéster."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-prensatelas-universales-maquina-de-coser",
+    "mejores-prensatelas-doble-arrastre-walking-foot",
+    "como-saber-si-mi-maquina-es-cana-baja-alta-o-inclinada",
+    "como-instalar-y-usar-prensatelas-doble-arrastre-walking-foot"
+  ]
+}

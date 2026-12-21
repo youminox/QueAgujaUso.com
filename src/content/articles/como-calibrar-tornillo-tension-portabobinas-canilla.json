@@ -1,0 +1,157 @@
+{
+  "id": 241,
+  "slug": "como-calibrar-tornillo-tension-portabobinas-canilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Calibrar el Tornillo del Portabobinas (Prueba del Yo-Yo)",
+  "metaDescription": "Guía práctica sobre calibrar tension tornillo portabobinas canilla: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "calibrar tension tornillo portabobinas canilla",
+  "secondaryKeywords": [
+    "calibrar tension tornillo portabobinas canilla guia",
+    "calibrar tension tornillo portabobinas canilla paso a paso",
+    "calibrar tension tornillo portabobinas canilla costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"calibrar tension tornillo portabobinas canilla\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Singer Bobinas Clase 15"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Portabobinas Clase 15 / Horizontal",
+    "needleSize": "Destornillador de precisión plano (1,5-2 mm)",
+    "pointType": "Tornillo plano ranurado (muelle de tensión inferior)",
+    "fabricMatch": "Equilibrado de tensión en puntada recta, bordado e hilos gruesos"
+  },
+  "directAnswer": "Solo debes tocar el tornillo del portabobinas cuando la tensión inferior está claramente desajustada (el hilo de la canilla sale recto por encima o forma bucles incluso con el dial superior al 1 o al 9). Para calibrarlo con la prueba del yo-yo en portabobinas metálicos verticales, sujeta el extremo del hilo suspendiendo la cápsula en el aire: debe bajar unos 2 a 4 cm únicamente al dar una ligera sacudida de muñeca. Gira el tornillo en incrementos mínimos de un cuarto de vuelta.",
+  "recommendedProduct": {
+    "badge": "Repuesto clave para mantener tensión estable",
+    "title": "Set de Bobinas / Canillas Clase 15 Originales (Singer / Universales)",
+    "subtitle": "Usar canillas deformadas, rajadas o de altura incorrecta (11,5 mm vs 10 mm) desajusta la tensión inferior aunque el tornillo esté bien calibrado",
+    "features": [
+      "Medidas exactas Clase 15 (diámetro 20,5 mm, altura 11,5 mm) compatibles con la mayoría de máquinas",
+      "Bordes lisos sin rebabas que giran sin frenazos dentro del portabobinas",
+      "Permite dedicar un portabobinas exclusivo si usas hilos gruesos o elásticos"
+    ],
+    "queryES": "bobinas canillas clase 15 originales maquina coser",
+    "queryUS": "Singer class 15 bobbins genuine",
+    "ctaLabel": "Ver canillas Clase 15 en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cuándo NO debes tocar el tornillo de la canilla",
+      "level": 2,
+      "paragraphs": [
+        "El tornillo pequeño situado en el lateral del muelle metálico del portabobinas viene calibrado de fábrica para hilo de poliéster estándar (calibre 100 / 50 Wt). Muchas personas giran ese tornillo al primer problema de bucles debajo de la tela, cuando en el 90 % de las ocasiones el fallo está arriba (enhebrado sin levantar el prensatelas, pelusa en los discos superiores o aguja despuntada).",
+        "Antes de sacar el destornillador, comprueba tres cosas: limpia debajo de la chapita del muelle del portabobinas con un trozo de papel doblado (a veces un hilo cortado o pelusa atrapada levanta el muelle y quita toda la tensión), verifica que la canilla gira en el sentido correcto y asegúrate de que el dial superior está en su zona normal (entre 3 y 5)."
+      ],
+      "callout": {
+        "label": "Marca la posición original antes de girar",
+        "text": "Coge un rotulador permanente fino o haz una foto macro con el móvil a la ranura del tornillo antes de moverlo. Así, si pierdes la referencia, siempre podrás volver exactamente al punto de partida de fábrica."
+      }
+    },
+    {
+      "heading": "Cómo hacer la prueba del yo-yo paso a paso en portabobinas verticales",
+      "level": 2,
+      "paragraphs": [
+        "La prueba clásica de taller para calibrar un portabobinas metálico extraíble (de los que llevan un cierre abatible frontal) se conoce como la prueba del yo-yo o prueba de caída. Se realiza con una canilla llena al 75-80 % con hilo estándar de poliéster.",
+        "Sigue estos pasos sobre una mesa despejada para no perder el tornillo:"
+      ],
+      "bullets": [
+        "Introduce la canilla en el portabobinas metálico y pasa el hilo por la ranura diagonal y por debajo de la lámina metálica hasta que salga por el orificio superior.",
+        "Sujeta el cabo del hilo con dos dedos y deja colgar el portabobinas en el aire como si fuera un yo-yo (pon una mano o tela debajo por si cae).",
+        "Observa el comportamiento: si el portabobinas cae solo hasta el suelo por su propio peso, la tensión está demasiado floja. Si no se mueve nada ni siquiera dando un golpecito seco con la muñeca, está demasiado apretada.",
+        "Ajuste correcto: al sujetar el hilo, el portabobinas debe quedarse quieto suspendido; al dar un pequeño tirón o sacudida suave de muñeca hacia arriba, debe deslizarse unos 2 a 4 centímetros y detenerse solo.",
+        "Para apretar (más tensión) gira en sentido horario (como las agujas del reloj); para aflojar, en sentido antihorario. Nunca gires más de 1/4 de vuelta cada vez."
+      ]
+    },
+    {
+      "heading": "Cómo calibrar canillas horizontales (drop-in) de carga superior",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas modernas con canilla horizontal superior (las que llevan tapa transparente en la placa) también tienen una cápsula interior negra de plástico con un tornillito metálico lateral, normalmente sellado con una gota de pintura verde o roja de fábrica.",
+        "En estas cápsulas NO puedes hacer la prueba del yo-yo colgando porque pesan muy poco y el diseño es distinto. Para calibrarlas, saca la cápsula negra (desatornillando la placa de aguja), limpia la pelusa bajo el muelle y, si realmente hace falta ajustar, gira el tornillo solo 1/8 de vuelta cada vez probando directamente una costura de zigzag ancho sobre tela doble de algodón hasta que los cruces queden centrados."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico: lectura de puntada y sentido de giro",
+      "level": 2,
+      "paragraphs": [
+        "Una vez ajustado o comprobado el portabobinas, haz una costura de prueba en dos capas de algodón con hilo blanco arriba y rojo abajo (o dos colores contrastados) y lee el resultado con esta tabla:"
+      ],
+      "table": {
+        "caption": "Guía de calibración según el aspecto de la costura de prueba",
+        "headers": [
+          "Aspecto de la puntada",
+          "Diagnóstico de tensión",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "El hilo de la canilla asoma en puntitos arriba incluso con tensión superior al 2",
+            "Tensión inferior demasiado floja (o tensión superior excesiva)",
+            "Aprieta el tornillo del portabobinas 1/4 de vuelta en sentido horario"
+          ],
+          [
+            "El hilo superior se ve en el revés y no mejora subiendo el dial al 7",
+            "Tensión inferior demasiado apretada (o pelusa atasca la canilla)",
+            "Limpia bajo el muelle; si sigue duro, afloja 1/4 de vuelta en sentido antihorario"
+          ],
+          [
+            "Nudos grandes y enredos abajo en la tela",
+            "Fallo de enhebrado superior (fuera de discos de tensión o palanca tirahílos)",
+            "No toques el tornillo de la canilla; reenhebra arriba con prensatelas levantado"
+          ],
+          [
+            "La costura frunce y tira de la tela fina en línea recta",
+            "Ambas tensiones muy altas o canilla mal devanada",
+            "Baja dial superior al 3-3,5 y revisa prueba del yo-yo en la canilla"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco de tener un segundo portabobinas para hilos especiales",
+      "level": 2,
+      "paragraphs": [
+        "Si te gusta hacer acolchado libre con hilo grueso de algodón, usar hilo elástico para fruncir nido de abeja (smocking) o coser con hilo invisible en la canilla, estar tocando el tornillo cada semana acabará desgastando la rosca microscópica del portabobinas.",
+        "La solución profesional más barata es comprar un segundo portabobinas idéntico al original de tu máquina (cuestan entre 10 y 18 €). Deja el original intacto con la calibración de fábrica para costura diaria, y marca el segundo con un punto de esmalte de uñas para ajustarlo específicamente a tus hilos gruesos o elásticos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado se gira el tornillo del portabobinas para dar más tensión?",
+      "answer": "Igual que cualquier tornillo estándar: gira en sentido horario (hacia la derecha) para apretar el muelle y aumentar la tensión del hilo inferior; gira en sentido antihorario (hacia la izquierda) para aflojar y quitar tensión."
+    },
+    {
+      "question": "¿Qué hago si se me cae y pierdo el tornillito del portabobinas?",
+      "answer": "Nunca lo desenrosques del todo; solo necesita giros de 1/8 o 1/4 de vuelta. Si se pierde, es muy difícil encontrar el tornillo suelto con esa rosca métrica diminuta en ferreterías normales: tendrás que pedir un tornillo de repuesto en un servicio técnico de costura o comprar un portabobinas nuevo."
+    },
+    {
+      "question": "¿Puedo usar hilo elástico en la canilla sin tocar el tornillo?",
+      "answer": "En muchas máquinas modernas sí puedes si devanas el hilo elástico a mano sin estirarlo y bajas un poco la tensión superior, pero si no frunce lo suficiente conviene aflojar 1/2 vuelta el tornillo (preferiblemente en un segundo portabobinas dedicado)."
+    },
+    {
+      "question": "¿Por qué mi portabobinas tiene dos tornillos en el muelle?",
+      "answer": "Uno más pequeño fija físicamente la lámina metálica al cuerpo del portabobinas (ese NO debe tocarse nunca), y el otro —ligeramente más grande y con ranura más ancha cerca del centro de la lámina— es el tornillo regulador de tensión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ]
+}

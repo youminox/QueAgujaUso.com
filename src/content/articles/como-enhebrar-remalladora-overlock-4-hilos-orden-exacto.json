@@ -1,0 +1,165 @@
+{
+  "id": 42,
+  "slug": "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Enhebrar una Remalladora Overlock de 4 Hilos sin Enredos",
+  "metaDescription": "Guía práctica sobre como enhebrar remalladora overlock 4 hilos: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como enhebrar remalladora overlock 4 hilos",
+  "secondaryKeywords": [
+    "como enhebrar remalladora overlock 4 hilos guia",
+    "como enhebrar remalladora overlock 4 hilos paso a paso",
+    "como enhebrar remalladora overlock 4 hilos costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como enhebrar remalladora overlock 4 hilos\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Coats Moon Conos Overlock"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "ELx705 / 130/705 H",
+    "needleSize": "80/12 o 90/14 (2 agujas)",
+    "pointType": "Stretch o Universal según tejido",
+    "fabricMatch": "Remallado de seguridad de 4 hilos (unión + sobrehilado)"
+  },
+  "directAnswer": "El orden exacto para enhebrar una remalladora overlock de 4 hilos sin enredos es siempre de derecha a izquierda: 1) Áncora superior (looper derecho), 2) Áncora inferior (looper izquierdo), 3) Aguja derecha y 4) Aguja izquierda. Hazlo siempre con el prensatelas subido, los diales de tensión en el número 4 y comprobando que los hilos de las áncoras pasan por detrás de los hilos de las agujas.",
+  "recommendedProduct": {
+    "badge": "Hilo ideal para overlock",
+    "title": "Pack de 4 Conos Coats Moon Poliéster Overlock",
+    "subtitle": "Conos resistentes de 1000 a 2500 yardas calibrados para deslizar sin nudos por las áncoras de tu remalladora",
+    "features": [
+      "Cuatro conos iguales para mantener tensión uniforme en los cuatro recorridos",
+      "Resistencia fiable en áncoras superiores e inferiores sin roturas",
+      "Excelente rendimiento por metro para remallar prendas y bordes a diario"
+    ],
+    "queryES": "Coats Moon pack 4 conos hilo remalladora overlock",
+    "queryUS": "Coats Moon overlock serger thread cones 4 pack",
+    "ctaLabel": "Ver conos para overlock en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué el orden de enhebrado es sagrado en una overlock",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una máquina plana, donde solo hay un hilo superior y una canilla independiente, la remalladora entrelaza cuatro hilos a la vez en el borde de la tela mediante dos brazos curvos llamados áncoras (o loopers) y dos agujas verticales. Si enhebras primero las agujas y luego las áncoras, el hilo de la áncora inferior suele quedar atrapado por delante de los hilos de las agujas y bloquea la cadeneta en la primera puntada.",
+        "Seguir el orden estricto de derecha a izquierda —primero áncora superior, después áncora inferior, luego aguja derecha y por último aguja izquierda— garantiza que cada hilo cruce por el lado correcto de la placa metálica. Además, debes subir siempre el prensatelas antes de empezar para que los cuatro juegos de discos de tensión queden abiertos y el hilo entre hasta el fondo."
+      ],
+      "callout": {
+        "label": "Herramienta imprescindible",
+        "text": "Usa unas pinzas largas de punta curva (vienen incluidas con casi todas las remalladoras) para pasar el hilo por los ojetes ocultos de las áncoras sin forzar los dedos ni doblar las agujas."
+      }
+    },
+    {
+      "heading": "Orden exacto paso a paso: de los conos a la cadeneta",
+      "level": 2,
+      "paragraphs": [
+        "Coloca los cuatro conos en sus soportes traseros, levanta al máximo la antena telescópica guía-hilos y abre la tapa frontal derecha para ver el diagrama de colores pintado dentro de tu máquina. Aunque los colores pueden variar ligeramente entre marcas, el orden mecánico de los cuatro recorridos es universal:"
+      ],
+      "bullets": [
+        "Paso 1 — Áncora superior (tercer cono desde la izquierda): pasa el hilo por la antena, el disco de tensión, sigue las marcas de color por el canal derecho hasta enhebrar el ojo del brazo superior y deja unos 10 cm hacia atrás bajo el pie.",
+        "Paso 2 — Áncora inferior (cuarto cono, el más a la derecha): sigue el recorrido inferior, usa la palanca de enhebrado rápido si tu modelo la incluye (como Brother 1034D o Juki) o las pinzas para cruzar el canal izquierdo del brazo inferior, saca la punta por el ojo y pásala por encima de la áncora superior hacia atrás.",
+        "Paso 3 — Aguja derecha (segundo cono desde la izquierda): recorre los guía-hilos superiores hasta el ojo de la aguja derecha de delante hacia atrás.",
+        "Paso 4 — Aguja izquierda (primer cono, el más a la izquierda): realiza el último recorrido paralelo y enhebra la aguja izquierda de delante hacia atrás."
+      ]
+    },
+    {
+      "heading": "Tabla guía de los 4 hilos: función, posición y tensión base",
+      "level": 2,
+      "paragraphs": [
+        "Entender qué hace cada uno de los cuatro hilos te ayuda muchísimo cuando ves un bucle suelto o una costura abierta. En esta tabla tienes el mapa completo de una overlock doméstica estándar:"
+      ],
+      "table": {
+        "caption": "Mapa técnico de los 4 hilos en remalladora overlock doméstica",
+        "headers": [
+          "Orden",
+          "Componente",
+          "Color habitual (Brother/Singer)",
+          "Función en la puntada",
+          "Tensión inicial"
+        ],
+        "rows": [
+          [
+            "1º",
+            "Áncora superior (Upper Looper)",
+            "Azul o verde",
+            "Cubre la cara superior del borde de la tela",
+            "4"
+          ],
+          [
+            "2º",
+            "Áncora inferior (Lower Looper)",
+            "Rojo o naranja",
+            "Cubre la cara inferior del borde de la tela",
+            "4"
+          ],
+          [
+            "3º",
+            "Aguja derecha",
+            "Verde o rosa",
+            "Fija el sobrehilado y evita que se deshaga",
+            "4"
+          ],
+          [
+            "4º",
+            "Aguja izquierda",
+            "Amarillo o azul",
+            "Costura de seguridad principal que une las telas",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco de los nudos para cambiar de color en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tu remalladora ya está bien enhebrada y solo quieres cambiar de hilo blanco a negro, no hace falta vaciar y volver a enhebrar los cuatro recorridos desde cero. Corta los cuatro hilos justo encima de los conos actuales, retira los conos viejos y coloca los nuevos en su lugar.",
+        "Ata cada hilo nuevo al cabo del hilo viejo con un nudo plano pequeño y firme, recorta los rabos del nudo a medio centímetro, sube el prensatelas y pon las ruletas de tensión en cero (o tira suavemente de los cuatro hilos por detrás de la aguja). Los nudos pasarán sin problema por todas las guías y las áncoras; al llegar a las agujas, corta el nudo delante del ojo y enhebra manualmente solo las dos agujas."
+      ]
+    },
+    {
+      "heading": "Cómo comprobar que la cadeneta está bien antes de meter tela",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar tu proyecto a la cuchilla, baja el prensatelas, cierra la tapa frontal, sujeta suavemente los cuatro cabos unidos hacia atrás y gira el volante lateral hacia ti tres o cuatro vueltas completas. Si el enhebrado es correcto, verás formarse una cadeneta trenzada uniforme saliendo por detrás de los dientes.",
+        "Si el volante se traba al girar o los hilos se tensan sin formar trenza, detente de inmediato: casi siempre significa que el hilo de la áncora inferior quedó cruzado por delante de una aguja o que uno de los hilos se enganchó en el soporte trasero. Saca los hilos de las agujas, corrige el cruce de las áncoras y vuelve a enhebrar las agujas al final."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si se rompe solo el hilo de una aguja tengo que desenhebrar las áncoras?",
+      "answer": "No. Si se rompe una aguja (hilo 3 o 4), puedes volver a enhebrar esa aguja directamente sin tocar las áncoras. Solo tienes que desenhebrar las agujas si el hilo que se ha salido o roto es el de la áncora inferior o superior."
+    },
+    {
+      "question": "¿Por qué no forma cadeneta la overlock después de enhebrarla?",
+      "answer": "La causa más habitual es haber enhebrado con el prensatelas bajado (sin tensión en los discos), haber olvidado pasar el hilo de la áncora inferior por su guía final trasera, o haber enhebrado las agujas antes que las áncoras."
+    },
+    {
+      "question": "¿Hacia dónde se gira el volante de una remalladora?",
+      "answer": "En prácticamente todas las remalladoras domésticas (Brother, Singer, Juki, Janome), el volante lateral se gira siempre hacia ti (en sentido antihorario mirando desde el costado derecho), igual que en una máquina de coser plana."
+    },
+    {
+      "question": "¿Puedo usar carretes pequeños de máquina normal en una overlock?",
+      "answer": "Sí, en casos puntuales funcionan bien colocando un tope de carrete para que no salten del eje, aunque resultan mucho más caros por metro porque la remalladora consume bastante más hilo por centímetro que una máquina plana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "que-aguja-lleva-una-remalladora-overlock-elx705"
+  ]
+}

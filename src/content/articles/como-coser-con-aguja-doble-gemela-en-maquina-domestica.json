@@ -1,0 +1,168 @@
+{
+  "id": 127,
+  "slug": "como-coser-con-aguja-doble-gemela-en-maquina-domestica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Cómo Coser con Aguja Doble (Gemela) sin Formar Túnel",
+  "metaDescription": "Guía práctica sobre como coser con aguja doble gemela: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como coser con aguja doble gemela",
+  "secondaryKeywords": [
+    "como coser con aguja doble gemela guia",
+    "como coser con aguja doble gemela paso a paso",
+    "como coser con aguja doble gemela costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como coser con aguja doble gemela\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Aguja Doble Stretch 4.0/75"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1286,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H ZWI",
+    "needleSize": "2.5/75, 4.0/75 o 4.0/80",
+    "pointType": "Stretch / Jersey / Universal (Twin)",
+    "fabricMatch": "Dobladillos de camiseta, punto jersey, lycra y pespuntes paralelos"
+  },
+  "directAnswer": "Para coser con aguja doble (gemela) sin que forme un túnel abultado debes seleccionar siempre puntada recta (nunca zigzag), usar dos bobinas superiores independientes enhebradas en paralelo, alargar la puntada a 3,0-3,5 mm y equilibrar las tensiones: en punto elástico sube ligeramente la tensión superior o afloja un poco el hilo de la canilla para que el zigzag del revés no tire de los dos pespuntes hacia el centro.",
+  "recommendedProduct": {
+    "badge": "Estándar para bajos de camiseta",
+    "title": "Schmetz Aguja Doble Stretch 4.0/75 (Twin Needle)",
+    "subtitle": "Aguja gemela con separación de 4 mm y punta Stretch para dobladillos profesionales en punto y camisetas",
+    "features": [
+      "Dos agujas de calibre 75/11 separadas exactamente 4 mm sobre un único talón plano",
+      "Geometría Stretch que evita saltos de puntada en camisetas con elastano",
+      "Compatible con cualquier máquina doméstica de zigzag de al menos 5 mm"
+    ],
+    "queryES": "Schmetz aguja doble Stretch 4.0 75",
+    "queryUS": "Schmetz Twin Stretch needle 4.0 75",
+    "ctaLabel": "Ver Schmetz Doble Stretch en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo funciona una aguja doble y qué significa el código 4.0/75",
+      "level": 2,
+      "paragraphs": [
+        "Una aguja doble o gemela (código 130/705 H ZWI) monta dos agujas paralelas unidas a un solo talón plano de tamaño estándar. Al coser con puntada recta, las dos agujas bajan a la vez alimentadas por dos hilos superiores distintos, mientras que por debajo un único hilo de canilla va enlazando ambos puntos alternativamente formando un zigzag elástico en el revés.",
+        "Los dos números impresos en el estuche indican la separación en milímetros entre ambas agujas y el grosor individual de cada aguja. Por ejemplo, una 4.0/75 tiene 4 mm de distancia entre las puntas y cada aguja es de calibre 75/11; una 2.5/80 mide 2,5 mm de ancho y tiene calibre 80/12. Cuanto más separadas estén (4,0 mm), menos riesgo existe de que la tela se abulte en el centro formando un túnel."
+      ]
+    },
+    {
+      "heading": "Requisitos previos en tu máquina: el peligro de olvidar el selector de puntada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de montar una aguja doble debes comprobar una regla mecánica fundamental: tu máquina tiene que ser de zigzag (con ranura ancha en la placa de aguja y en el prensatelas), pero al coser debes dejar seleccionado estrictamente el modo de puntada recta con la aguja centrada. Si dejas puesto un zigzag ancho, las agujas golpearán el metal de la placa o el prensatelas y se partirán al instante.",
+        "Además, la separación de la aguja gemela (por ejemplo 4,0 mm o 6,0 mm) nunca puede superar el ancho máximo de la ranura de tu máquina. Antes de pisar el pedal, gira el volante manualmente hacia ti durante dos vueltas completas observando que ambas puntas entran limpias en el orificio sin rozar ningún borde metálico."
+      ],
+      "callout": {
+        "label": "Truco de seguridad",
+        "text": "Muchas máquinas computarizadas tienen un botón específico de 'Aguja Doble' que limita automáticamente el ancho máximo para evitar accidentes. Si tu máquina es mecánica, gira siempre el volante a mano antes de coser."
+      }
+    },
+    {
+      "heading": "Enhebrado correcto con dos carretes sin que se enreden los hilos",
+      "level": 2,
+      "paragraphs": [
+        "Para usar una aguja doble necesitas dos fuentes de hilo arriba: el portacarretes principal y el portacarretes auxiliar (o una canilla llena colocada en un soporte vertical detrás de la máquina). Si pones dos carretes idénticos que giran en el mismo sentido, los hilos pueden retorcerse entre sí al bajar hacia la barra de aguja.",
+        "Para evitar enredos, haz que un carrete desenrolle en sentido horario y el otro en sentido antihorario, o pasa ambos hilos juntos por las guías superiores y sepáralos justo en la última guía antes de las agujas: el hilo derecho entra en la aguja derecha y el izquierdo en la izquierda. Si tu máquina tiene dos discos de tensión paralelos separados por una chapa central, coloca un hilo a cada lado de esa chapa."
+      ],
+      "bullets": [
+        "Usa dos bobinas de poliéster No. 100 del mismo grosor y color.",
+        "No uses el enhebrador automático con aguja doble: enhebra siempre a mano.",
+        "Mantén los dos cabos separados hacia atrás al iniciar la costura."
+      ]
+    },
+    {
+      "heading": "Por qué se forma el temido túnel entre las dos costuras y cómo eliminarlo",
+      "level": 2,
+      "paragraphs": [
+        "El defecto más frecuente al hacer el bajo de una camiseta con aguja doble es el túnel o cordón abultado: la tela entre las dos líneas paralelas queda fruncida hacia arriba. Esto sucede porque el único hilo inferior de la canilla recorre una trayectoria en zigzag de lado a lado y, si tiene más tensión relativa que los dos hilos superiores, tira de ambas líneas hacia el centro comprimiendo la tela.",
+        "La solución combina tres ajustes sencillos: primero, alarga la puntada a 3,0 o 3,5 mm (una puntada corta de 2,0 mm acumula demasiado hilo y agrava el túnel); segundo, sube ligeramente la tensión superior o reduce un cuarto de vuelta el tornillo del portabobinas inferior si sabes ajustarlo; tercero, estabiliza la tela cuando es muy fina."
+      ]
+    },
+    {
+      "heading": "Tabla técnica de ajustes para aguja doble según tela y separación",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume las combinaciones exactas de aguja doble, largo de puntada y trucos anti-túnel según el tejido:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada para aguja gemela en máquina doméstica",
+        "headers": [
+          "Tejido / Uso",
+          "Aguja doble ideal",
+          "Largo de puntada",
+          "Ajuste anti-túnel"
+        ],
+        "rows": [
+          [
+            "Camiseta punto jersey / algodón",
+            "Stretch 4.0/75",
+            "3,0 - 3,5 mm",
+            "Tensión superior +0,5 a +1; cinta hidrosoluble si es fina"
+          ],
+          [
+            "Lycra / ropa deportiva / baño",
+            "Stretch 2.5/75 o 4.0/75",
+            "3,0 mm",
+            "Hilo poliéster arriba y canilla; bajar presión prensatelas"
+          ],
+          [
+            "Sudadera felpa media",
+            "Jersey o Stretch 4.0/80",
+            "3,5 mm",
+            "Prensatelas bien plano; planchar con vapor al terminar"
+          ],
+          [
+            "Pespunte decorativo en tela plana",
+            "Universal 2.5/80 o 4.0/90",
+            "3,0 mm",
+            "Tensión estándar (4); queda totalmente plano sin esfuerzo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco de la entretela soluble y el remate limpio sin nudos",
+      "level": 2,
+      "paragraphs": [
+        "Si coses punto muy fino o viscosa y el túnel persiste aunque ajustes la tensión, coloca una tira fina de estabilizador hidrosoluble o papel de seda debajo del dobladillo mientras coses; al terminar, retíralo o lávalo y la costura quedará plana con elasticidad intacta. Además, dar un golpe de plancha con vapor (sin estirar la tela) al finalizar asienta las fibras de maravilla.",
+        "Para rematar el inicio y el final en un bajo circular de camiseta, evita hacer marcha atrás con aguja doble porque suele enredar tres hilos debajo. En su lugar, cose superponiendo 1,5 cm sobre el inicio, deja los cabos de unos 8 cm, tira suavemente de los hilos de canilla para sacar los hilos superiores hacia el revés y ánudalos a mano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para camisetas: la aguja doble de 2,5 mm o la de 4,0 mm?",
+      "answer": "La de 4,0 mm (por ejemplo Schmetz Stretch 4.0/75) es la más recomendada para bajos de camiseta y sudadera porque imita exactamente el ancho de una recubridora industrial y tiene mucha menos tendencia a formar túnel que una aguja estrecha de 2,0 o 2,5 mm."
+    },
+    {
+      "question": "¿Puedo hacer zigzag con una aguja doble instalada?",
+      "answer": "En la gran mayoría de casos no. Si seleccionas zigzag, las dos agujas chocarán contra el borde metálico de la placa o del prensatelas y se romperán. Solo algunas máquinas modernas con ancho de 7 mm admiten un zigzag mínimo de 1-1,5 mm con agujas dobles muy estrechas (2,0 mm), pero para dobladillos debes usar siempre puntada recta."
+    },
+    {
+      "question": "¿Por qué se me rompe uno de los dos hilos al coser con aguja gemela?",
+      "answer": "Suele ocurrir porque ambos carretes están girando en la misma dirección y se enroscan entre sí, o porque pasaste los dos hilos por el mismo lado de la guía de tensión. Asegúrate de que desenrollen en sentidos opuestos y revisa que ninguna aguja esté ligeramente doblada."
+    },
+    {
+      "question": "¿Necesito un prensatelas especial para coser con aguja doble?",
+      "answer": "No hace falta un pie especial: el prensatelas estándar de zigzag (el que tiene una ranura horizontal ancha en el centro) sirve perfectamente. Nunca utilices un prensatelas de puntada recta de orificio redondo único porque partiría ambas agujas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

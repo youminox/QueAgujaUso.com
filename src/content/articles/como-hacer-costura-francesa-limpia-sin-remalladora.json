@@ -1,0 +1,161 @@
+{
+  "id": 109,
+  "slug": "como-hacer-costura-francesa-limpia-sin-remalladora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patronaje-entretelas-y-kits",
+  "title": "Cómo Hacer Costura Francesa Impecable en Telas Finas sin Overlock",
+  "metaDescription": "Guía práctica sobre como hacer costura francesa paso a paso: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como hacer costura francesa paso a paso",
+  "secondaryKeywords": [
+    "como hacer costura francesa paso a paso guia",
+    "como hacer costura francesa paso a paso paso a paso",
+    "como hacer costura francesa paso a paso costura",
+    "patronaje entretelas y kits consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como hacer costura francesa paso a paso\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Microtex 70/10"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 1033,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "60/8 o 70/10 Microtex",
+    "pointType": "Microtex aguda (puntada recta 1,8 - 2,2 mm)",
+    "fabricMatch": "Gasa, seda, batista, organza, viscosa y camisería fina"
+  },
+  "directAnswer": "La costura francesa oculta por completo los bordes deshilachados dentro de un túnel limpio sin necesidad de remalladora (overlock). Para hacerla con un margen total de 1,5 cm: junta las telas revés contra revés (derecho hacia fuera) y cose a 0,5 cm del borde; recorta el margen a 3 mm, plancha, gira derecho contra derecho y vuelve a coser a 0,8 o 1 cm para encerrar el borde crudo.",
+  "recommendedProduct": {
+    "badge": "Aguja recomendada",
+    "title": "Schmetz Microtex 70/10 (130/705 H)",
+    "subtitle": "Punta aguda de precisión para costuras francesas rectas en seda, gasa, batista y popelín fino",
+    "features": [
+      "Punta estrecha y afilada que evita fruncidos en telas finas y transparentes",
+      "Puntadas perfectamente alineadas a 3-5 mm del borde sin arrastrar fibras",
+      "Compatible con cualquier máquina doméstica estándar"
+    ],
+    "queryES": "Schmetz Microtex 70 10 agujas maquina coser",
+    "queryUS": "Schmetz Microtex 70 10 sewing machine needles",
+    "ctaLabel": "Ver agujas Schmetz Microtex en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Qué es la costura francesa y cuándo supera a la remalladora",
+      "level": 2,
+      "paragraphs": [
+        "La costura francesa (French seam) es una técnica de alta confección que consiste en coser una unión dos veces para que el borde cortado de la tela quede totalmente encapsulado en su interior. Por fuera se ve una costura normal, y por dentro solo se aprecia un pequeño pliegue pulido y cerrado que no se deshilacha nunca.",
+        "Aunque tengas remalladora (overlock) en casa, la costura francesa es muy superior en telas transparentes o semitransparentes como gasa, chifón, organza, batista o seda natural. Un sobrehilado de remalladora con tres o cuatro hilos se transparenta a través de la tela y aporta peso rígido, mientras que la costura francesa deja un acabado etéreo, ligero y resistente al lavado."
+      ]
+    },
+    {
+      "heading": "Cálculo exacto del margen de costura antes de cortar",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al iniciarse con la costura francesa es cortar el patrón con un margen estrecho de 1 cm y luego quedarse sin tela en la segunda pasada. Como la costura se realiza en dos etapas, necesitas reservar habitualmente 1,5 cm (5/8 de pulgada) de margen total al cortar la prenda.",
+        "La suma de la primera costura (0,5 cm o 0,6 cm) más la segunda costura (0,9 cm o 1 cm) consume exactamente esos 1,5 cm y deja la prenda en su talla real sin estrecharla."
+      ]
+    },
+    {
+      "heading": "Paso a paso para una costura francesa limpia sin pelillos asomando",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para que no salgan hilos sueltos por el lado derecho de la costura terminada está en el recorte intermedio y en el planchado antes de la segunda pasada. Sigue estos cinco pasos:"
+      ],
+      "bullets": [
+        "Paso 1 (Revés contra revés): Coloca las dos piezas de tela juntas con los derechos mirando hacia afuera (revés contra revés). Sujeta con alfileres finos.",
+        "Paso 2 (Primera costura): Cose en puntada recta (largo 2,0 mm) a 0,5 cm o 0,6 cm del borde usando aguja Microtex 70/10.",
+        "Paso 3 (Recorte limpio): Recorta el margen de costura con tijeras bien afiladas dejándolo en unos 3 mm (la mitad), retirando cualquier hilo deshilachado que sobresalga.",
+        "Paso 4 (Planchado y giro): Abre la costura y plánchala primero abierta o hacia un lado, y luego dobla la tela derecho contra derecho dejando la primera costura justo en el borde del pliegue. Plancha bien ese canto.",
+        "Paso 5 (Segunda costura): Cose por el revés a 0,8 cm o 1,0 cm del pliegue doblado. Así el borde recortado de 3 mm queda encerrado holgadamente dentro del túnel."
+      ],
+      "callout": {
+        "label": "Por qué falla la mayoría la primera vez",
+        "text": "Si te saltas el paso 3 (recortar a 3 mm) o no planchas bien el pliegue en el paso 4, los pelillos de la gasa o el algodón asomarán por el derecho como pequeños bigotes imposibles de cortar después sin dañar la costura."
+      }
+    },
+    {
+      "heading": "Tabla de márgenes y ajustes según el grosor del tejido",
+      "level": 2,
+      "paragraphs": [
+        "La anchura final de la costura francesa debe adaptarse al peso de la tela: en organza o seda finísima queda elegante un acabado estrecho de 4-5 mm, mientras que en popelín o lino fino conviene dejarla en 7-8 mm para que la tela gire con comodidad."
+      ],
+      "table": {
+        "caption": "Márgenes y parámetros recomendados para costura francesa perfecta",
+        "headers": [
+          "Tejido",
+          "Margen total patrón",
+          "1ª pasada / Recorte",
+          "2ª pasada / Aguja"
+        ],
+        "rows": [
+          [
+            "Gasa, organza, tul fino",
+            "1,2 cm",
+            "0,4 cm / recortar a 2 mm",
+            "0,6 cm / Microtex 60/8"
+          ],
+          [
+            "Seda, crepé, batista",
+            "1,5 cm",
+            "0,5 cm / recortar a 3 mm",
+            "0,8 - 1,0 cm / Microtex 70/10"
+          ],
+          [
+            "Viscosa fluida, voile",
+            "1,5 cm",
+            "0,6 cm / recortar a 3 mm",
+            "0,9 cm / Microtex 70/10"
+          ],
+          [
+            "Popelín de algodón, lino fino",
+            "1,5 cm",
+            "0,6 cm / recortar a 3-4 mm",
+            "0,9 cm / Universal 80/12"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "En qué costuras conviene evitar la costura francesa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque es un acabado bellísimo, la costura francesa añade cuatro capas de tela en el pliegue lateral. Por ese motivo, no se recomienda en tejidos gruesos (vaquero, pana, paño de abrigo) ni en curvas muy cerradas como sisas estrechas o escotes pequeños, donde un túnel rígido tiraría de la curva.",
+        "En camisas y blusas de tela fina se aplica perfectamente en costados, hombros y costuras largas de manga; para el montaje curvo de la sisa en el cuerpo suele preferirse un bies estrecho o una falsa costura inglesa cuando no se usa remalladora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me salen hilitos por el derecho después de terminar la costura francesa?",
+      "answer": "Ocurre cuando la primera costura no se recortó lo suficiente (debe quedar en 2 o 3 mm) o cuando la segunda costura se pasó demasiado cerca del borde (a menos de 6 mm), dejando que las fibras escapen."
+    },
+    {
+      "question": "¿Se puede hacer costura francesa en una curva como una sisa?",
+      "answer": "Solo en curvas suaves y con tejidos muy finos haciendo una versión estrecha (4-5 mm finales). En curvas pronunciadas es necesario hacer pequeños piquetes en el margen antes de girar, o bien optar por un remate con cinta al bies."
+    },
+    {
+      "question": "¿Hacia qué lado se plancha la costura francesa terminada?",
+      "answer": "En costados de blusas, camisas y faldas se plancha tumbada hacia la espalda de la prenda. En los hombros también se tumba hacia atrás."
+    },
+    {
+      "question": "¿Qué largo de puntada es mejor para costura francesa en gasa?",
+      "answer": "Una puntada corta de 1,8 a 2,0 mm en la primera pasada y 2,0 a 2,2 mm en la segunda, usando aguja Microtex 60/8 o 70/10 e hilo fino."
+    }
+  ],
+  "relatedSlugs": [
+    "prym-vario-creative-tool-alicates-snaps-ojales-analisis",
+    "mejores-kits-de-costura-completos-casa-y-principiantes",
+    "como-pegar-fusionar-entretela-termoadhesiva-sin-burbujas",
+    "que-entretela-elegir-para-cuellos-blusas-y-bolsos"
+  ]
+}

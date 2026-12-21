@@ -1,0 +1,155 @@
+{
+  "id": 97,
+  "slug": "como-hacer-ojales-automaticos-en-1-paso-y-4-pasos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-de-coser",
+  "title": "Cómo Hacer Ojales en 1 Paso y 4 Pasos sin Atasco en la Tela",
+  "metaDescription": "Guía práctica sobre como hacer ojales en maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como hacer ojales en maquina de coser",
+  "secondaryKeywords": [
+    "como hacer ojales en maquina de coser guia",
+    "como hacer ojales en maquina de coser paso a paso",
+    "como hacer ojales en maquina de coser costura",
+    "maquinas de coser consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como hacer ojales en maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Prym Descosedor Ergonómico",
+    "Vlieseline H250"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1128,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-maquinas-de-coser-calidad-precio",
+    "mejores-maquinas-de-coser-para-principiantes",
+    "por-que-mi-maquina-de-coser-salta-puntadas-causas-soluciones",
+    "como-ajustar-tension-hilo-superior-e-inferior-maquina-coser"
+  ],
+  "needleBadge": {
+    "systemCode": "130/705 H",
+    "needleSize": "80/12 o 90/14",
+    "pointType": "Universal / Microtex (en camisas finas)",
+    "fabricMatch": "Tapetas de camisa, cinturillas, blusas, abrigos y cojines"
+  },
+  "directAnswer": "Para hacer ojales limpios sin atascos en la máquina de coser debes entretelar siempre el revés de la tela (con Vlieseline G700 o H250), usar el prensatelas específico de ojales y ajustar el largo de puntada en el icono de ojal (0,5–1 mm). En 1 paso la máquina mide el botón y cierra el ojal sola tras bajar la palanca trasera; en 4 pasos giras el selector manualmente tras completar cada lado.",
+  "recommendedProduct": {
+    "badge": "Kit de acabado limpio",
+    "title": "Prym Descosedor Ergonómico + Entretela Vlieseline",
+    "subtitle": "Descosedor de acero afilado con mango antideslizante para abrir ojales con precisión sin cortar las presillas laterales",
+    "features": [
+      "Hoja de acero templado con bola protectora para abrir costuras y ojales sin desgarros",
+      "Mango ergonómico cómodo que ofrece control milimétrico en la zona final del ojal",
+      "Capuchón alargador de seguridad para guardarlo en el costurero"
+    ],
+    "queryES": "Prym descosedor ergonomico abreojales",
+    "queryUS": "Prym Ergonomic Seam Ripper",
+    "ctaLabel": "Ver Prym Descosedor en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Preparación obligatoria antes de tocar el pedal",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los atascos al hacer un ojal ocurren porque la tela cede bajo la densidad de las puntadas de zigzag tupido. Un ojal concentra decenas de puntadas en apenas dos centímetros; si la tela no tiene cuerpo, los dientes de arrastre no pueden empujarla, la máquina se queda clavada en el mismo sitio y forma un nudo gigante debajo.",
+        "La solución es innegociable: aplica siempre entretela termoadhesiva por el revés de la tapeta o cinturilla antes de coser (Vlieseline G700 para camisas y blusas, o Vlieseline H250 para cinturillas firmes). Además, realiza un ojal de prueba en un retal doblado igual que la prenda real para comprobar densidad y tamaño."
+      ]
+    },
+    {
+      "heading": "Cómo hacer un ojal automático en 1 paso paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas con ojal en un solo tiempo (como Singer Heavy Duty 4423, Brother FS40s o Janome 1522DG) automatizan toda la secuencia midiendo físicamente el botón en el prensatelas. Para que no falle el retroceso automático, sigue exactamente este orden:",
+        "1) Coloca el botón real dentro de la pinza trasera del prensatelas de ojales y ajústala firme. 2) Selecciona el programa de ojal en el dial o pantalla. 3) Baja la palanca sensor de ojales (situada a la izquierda de la barra de aguja) todo lo que dé hasta encajar detrás del tope del prensatelas. 4) Pisa el pedal de forma constante hasta que la máquina complete los cuatro lados y se detenga o remate."
+      ],
+      "callout": {
+        "title": "El fallo más común en ojales de 1 paso",
+        "text": "Si olvidas bajar la palanca lateral del sensor de ojales o no la empujas hasta el fondo, la máquina coserá un lado infinitamente sin dar la vuelta. Y recuerda reiniciar la palanca o volver a seleccionar el ojal si haces varios seguidos."
+      }
+    },
+    {
+      "heading": "Cómo hacer un ojal semiautomático en 4 pasos sin descuadres",
+      "level": 2,
+      "paragraphs": [
+        "En máquinas mecánicas de iniciación (como Singer Promise 1409, Tradition 2250 o Brother JX17FE), el prensatelas de ojales lleva unas marcas rojas o milimetradas para que tú decidas cuándo parar cada lado. Marca primero en la tela con tiza o rotulador borrable el inicio y el final exactos del ojal (diámetro del botón más 3 milímetros).",
+        "Con la aguja siempre arriba fuera de la tela antes de girar el dial, ejecuta la secuencia: Paso 1 (cordón izquierdo hacia delante o atrás según modelo hasta tu marca), Paso 2 (4 a 6 puntadas de presilla superior), Paso 3 (cordón derecho de vuelta hasta el inicio) y Paso 4 (presilla inferior de cierre)."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico: problemas frecuentes al hacer ojales y solución",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con entretela, a veces un borde grueso de camisa o una pequeña diferencia de arrastre provoca fallos en el ojal. Identifica el síntoma en esta tabla y corrígelo al instante:"
+      ],
+      "table": {
+        "caption": "Solución rápida a los atascos y defectos más habituales en ojales",
+        "headers": [
+          "Problema en el ojal",
+          "Causa probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "La máquina se atasca en el mismo punto y hace un nudo",
+            "Tela sin entretela o escalón grueso bajo el pie",
+            "Pon entretela y coloca papel de seda o cuña niveladora detrás"
+          ],
+          [
+            "Un lado del ojal queda más tupido que el otro",
+            "Diferencia de arrastre al ir hacia delante vs atrás",
+            "Ajusta el tornillo de balance de ojal (si tu máquina lo tiene) o ayuda suave sin tirar"
+          ],
+          [
+            "Se ve el hilo de la canilla por arriba en el ojal",
+            "Tensión superior demasiado alta para zigzag denso",
+            "Baja la tensión superior media o una unidad (de 4 a 3)"
+          ],
+          [
+            "El ojal queda demasiado corto para el botón",
+            "Botón grueso (con pie o bombacho)",
+            "Añade 3–5 mm al largo marcado o usa un trozo de cartulina bajo la pinza"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo abrir el ojal sin cortar las puntadas laterales",
+      "level": 2,
+      "paragraphs": [
+        "Nada da más rabia que completar diez ojales perfectos en una camisa y rasgar una presilla al abrirlos. Para abrir un ojal con seguridad total, clava un alfiler atravesado justo por dentro de cada presilla de extremo a extremo: ese alfiler actuará como freno físico imposible de traspasar.",
+        "Clava la punta afilada de tu descosedor en el centro del ojal (con la tela apoyada sobre la mesa, nunca en el aire) y desliza suavemente hacia un alfiler y luego hacia el otro. Si prefieres un corte de sastrería aún más limpio en abrigos o vaqueros, utiliza un formón abreojales con base de madera."
+      ],
+      "bullets": [
+        "Aplica una gota mínima de sellador anti-deshilachado (Fray Check) en el centro antes de abrir tejidos muy sueltos como lino abierto.",
+        "En telas gruesas de abrigo, pasa una segunda pasada rápida si ves que los cordones laterales quedan poco cubiertos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi máquina cose solo en un sitio al intentar hacer un ojal?",
+      "answer": "Suele deberse a que la tela es demasiado fina y los dientes no la arrastran, o a que el prensatelas de ojales tropieza con el escalón de una costura gruesa cercana. Coloca entretela, añade una cuña niveladora detrás del pie y alarga ligeramente la puntada dentro de la zona de ojal."
+    },
+    {
+      "question": "¿Cuánto debe medir un ojal respecto al tamaño del botón?",
+      "answer": "Para botones planos estándar, el ojal debe medir el diámetro del botón más 2 o 3 milímetros. Si el botón es muy grueso o abombado, suma su grosor al diámetro para que pase cómodo sin deformar la tela."
+    },
+    {
+      "question": "¿Qué hago si mi máquina hace un lado del ojal muy abierto y el otro muy apretado?",
+      "answer": "Muchas máquinas incluyen un pequeño tornillo o dial de 'balance de puntada' (a menudo marcado con un icono de ojal +/-) en el lateral o trasera. Gíralo ligeramente hacia el símbolo correspondiente hasta equilibrar ambos cordones en un retal."
+    },
+    {
+      "question": "¿Se pueden hacer ojales en tela elástica de punto o camiseta?",
+      "answer": "Sí, pero es obligatorio estabilizar primero la zona por el revés con entretela tejida fina o entretela elástica (como Vlieseline H609) y colocar una tira de estabilizador hidrosoluble arriba si el punto es muy grueso para que el prensatelas deslice."
+    }
+  ]
+}

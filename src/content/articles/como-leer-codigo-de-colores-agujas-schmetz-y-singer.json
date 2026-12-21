@@ -1,0 +1,177 @@
+{
+  "id": 111,
+  "slug": "como-leer-codigo-de-colores-agujas-schmetz-y-singer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "agujas-costura",
+  "title": "Cómo Leer el Código de Colores de las Agujas Schmetz y Singer",
+  "metaDescription": "Guía práctica sobre codigo de colores agujas schmetz singer: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "codigo de colores agujas schmetz singer",
+  "secondaryKeywords": [
+    "codigo de colores agujas schmetz singer guia",
+    "codigo de colores agujas schmetz singer paso a paso",
+    "codigo de colores agujas schmetz singer costura",
+    "agujas costura consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"codigo de colores agujas schmetz singer\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Universal 130/705 H Surtido"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1007,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H (Schmetz / Singer 2020-2045)",
+    "needleSize": "60/8 a 110/18",
+    "pointType": "Sistema de doble banda de color",
+    "fabricMatch": "Identificación rápida de agujas sueltas en taller"
+  },
+  "directAnswer": "En las agujas Schmetz, la banda de color superior (debajo del talón) indica el tipo de punta (amarillo = Stretch, azul = Jeans, morado = Microtex, rojo = Bordado, sin banda = Universal) y la banda inferior indica el grosor (verde claro = 70/10, naranja = 80/12, azul = 90/14, morado = 100/16). En Singer, el código de color en la tapa del estuche y algunas cañas suele identificar solo el calibre o la serie (2020 Universal, 2045 punta de bola).",
+  "recommendedProduct": {
+    "badge": "Estuche con doble código",
+    "title": "Schmetz Universal 130/705 H Surtido",
+    "subtitle": "Pack con bandas de color impresas en cada aguja para no confundir calibres en el costurero",
+    "features": [
+      "Identificación visual instantánea sin necesidad de lupa",
+      "Calibres 70/10, 80/12, 90/14 y 100/16 listos para cualquier proyecto",
+      "Estuche rígido deslizable compatible con todas las marcas domésticas"
+    ],
+    "queryES": "Schmetz Universal 130 705 H surtido",
+    "queryUS": "Schmetz Universal 130 705H assorted needles",
+    "ctaLabel": "Ver estuche Schmetz en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo funciona la doble banda de color en las agujas Schmetz",
+      "level": 2,
+      "paragraphs": [
+        "Cuando dejas una aguja usada en el alfiletero o la guardas en un imán, leer el número grabado en relieve sobre el acero cromado resulta casi imposible sin buena luz y una lupa. Para resolverlo, Schmetz incorporó un sistema de dos anillos pintados justo debajo del talón plano (el cono superior de la aguja).",
+        "La regla de lectura es siempre de arriba abajo: la banda superior (la más cercana al talón plano) identifica la especialidad o tipo de punta, mientras que la banda inferior identifica el grosor métrico y americano. La única excepción es la aguja Universal, que no lleva banda superior de especialidad y muestra únicamente la banda de grosor."
+      ]
+    },
+    {
+      "heading": "Tabla completa del código de colores Schmetz (punta y calibre)",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de referencia rápida para descifrar en segundos cualquier aguja Schmetz suelta que encuentres en tu caja de costura:"
+      ],
+      "table": {
+        "caption": "Equivalencia de bandas de color Schmetz: banda superior (punta) e inferior (grosor)",
+        "headers": [
+          "Color banda superior (Tipo)",
+          "Especialidad Schmetz",
+          "Color banda inferior (Grosor)",
+          "Calibre EU / US"
+        ],
+        "rows": [
+          [
+            "Sin banda superior",
+            "Universal (uso general)",
+            "Gris / Blanco",
+            "60/8 o 65/9"
+          ],
+          [
+            "Amarillo",
+            "Stretch (licra, spandex)",
+            "Verde claro",
+            "70/10 (75/11 rosa en Jersey/Stretch)"
+          ],
+          [
+            "Naranja",
+            "Jersey / Punta de bola",
+            "Naranja",
+            "80/12"
+          ],
+          [
+            "Azul",
+            "Jeans / Denim (mezclilla)",
+            "Azul",
+            "90/14"
+          ],
+          [
+            "Morado",
+            "Microtex (aguda fina)",
+            "Morado",
+            "100/16"
+          ],
+          [
+            "Rojo / Rosa",
+            "Embroidery (Bordado) / Metálico",
+            "Amarillo",
+            "110/18"
+          ],
+          [
+            "Verde / Marrón",
+            "Quilting (verde) / Cuero (marrón)",
+            "Verde oscuro",
+            "120/19 (especial gruesa)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Cuidado con el azul y el naranja repetidos",
+        "text": "Si ves una aguja Schmetz con dos bandas azules seguidas, significa Jeans (banda superior azul) de grosor 90/14 (banda inferior azul). Si ves una sola banda azul sin otra encima, es una Universal 90/14."
+      }
+    },
+    {
+      "heading": "Cómo identifica Singer sus agujas (2020, 2045 y colores propios)",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de Singer es distinto al alemán de Schmetz, lo que a menudo provoca confusión cuando se mezclan estuches de ambas marcas en el mismo costurero. Singer clasifica el tipo de aguja mediante un código numérico de cuatro cifras impreso en la caja: 2020 equivale a Universal, 2045 a punta de bola (Jersey/Stretch), 2026 a Jeans y 2032 a Cuero.",
+        "En cuanto al color, muchos paquetes modernos de Singer muestran bandas de color en la tapa o en el talón para señalar únicamente el grosor del calibre (por ejemplo, rojo para 80/12, azul para 90/14 y morado para 100/16 en sus series estándar), pero no siempre coincide exactamente con la escala de Schmetz ni incluye doble banda para el tipo de punta en todos los modelos."
+      ]
+    },
+    {
+      "heading": "Por qué no debes fiarte de los colores de marcas genéricas sin marca",
+      "level": 2,
+      "paragraphs": [
+        "Las cajas baratas de 50 o 100 agujas sin marca que se venden en bazares o packs genéricos a veces copian los colores de Schmetz (pintando la punta de azul o amarillo), pero no siempre respetan el código métrico real ni el tipo de punta.",
+        "Si compras una marca distinta a Schmetz o Klasse (por ejemplo Organ Needles o Groz-Beckert), recuerda que estas marcas japonesas y alemanas industriales suelen prescindir de la pintura en el talón y confían exclusivamente en el grabado numérico del metal. En esos casos, mantenerlas dentro de su sobre original o en un alfiletero etiquetado es indispensable."
+      ]
+    },
+    {
+      "heading": "Cómo organizar las agujas usadas para no confundirlas nunca",
+      "level": 2,
+      "paragraphs": [
+        "Una aguja solo suele usarse entre 6 y 8 horas reales, pero cuando cambias de un proyecto de camiseta (Stretch 75/11) a un arreglo en vaquero (Jeans 100/16) y luego a una blusa (70/10), la aguja anterior todavía tiene vida útil por delante. Dejarlas sueltas en una caja acaba en confusiones."
+      ],
+      "bullets": [
+        "Crea un alfiletero organizador con un trozo de fieltro o espuma EVA dividido en cuadrículas con rotulador permanente: Universal 70, 80, 90, 100, Stretch y Jeans.",
+        "Clava la aguja en su casilla correspondiente nada más retirarla de la máquina de coser.",
+        "Si una aguja ha golpeado un alfiler o lleva más de dos proyectos completos, deséchala en un bote rígido con tapa (por ejemplo un bote de pastillas vacío) para no pinchar a nadie en la basura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué significa una aguja Schmetz con una sola banda naranja?",
+      "answer": "Al tener una sola banda (sin anillo superior de especialidad), corresponde a una aguja Universal de calibre 80/12, ideal para algodón, popelín y costura general diaria."
+    },
+    {
+      "question": "¿Qué significa una aguja Schmetz con banda superior morada e inferior verde claro?",
+      "answer": "La banda superior morada indica punta aguda Microtex, y la banda inferior verde claro indica calibre fino 70/10. Es la aguja perfecta para seda, gasa, microfibra y pespuntes precisos."
+    },
+    {
+      "question": "¿Los colores de las agujas Singer 2020 coinciden con los de Schmetz?",
+      "answer": "No necesariamente. Singer usa sus propios colores por calibre (como rojo para 80/12 en algunos surtidos) y distingue el tipo de punta mediante el código numérico 2020 (Universal) o 2045 (Punta de bola), por lo que conviene leer el número grabado en la caja."
+    },
+    {
+      "question": "¿Se borra la pintura de las bandas de color con el uso?",
+      "answer": "La pintura está situada justo debajo del talón plano, una zona que no entra en la tela ni roza el prensatelas, por lo que permanece legible durante toda la vida útil de la aguja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-agujas-maquina-de-coser-guia-completa",
+    "mejores-agujas-para-coser-vaqueros-mezclilla-y-lona",
+    "tabla-agujas-maquina-de-coser-grosores-y-telas",
+    "que-aguja-usar-para-coser-licra-spandex-y-telas-deportivas"
+  ]
+}

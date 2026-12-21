@@ -1,0 +1,162 @@
+{
+  "id": 131,
+  "slug": "por-que-sube-hilo-canilla-arriba-en-maquina-de-bordar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Por Qué Sube el Hilo Blanco de Canilla en el Bordado a Máquina",
+  "metaDescription": "Guía práctica sobre hilo de bobina sube arriba bordadora solucion: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "hilo de bobina sube arriba bordadora solucion",
+  "secondaryKeywords": [
+    "hilo de bobina sube arriba bordadora solucion guia",
+    "hilo de bobina sube arriba bordadora solucion paso a paso",
+    "hilo de bobina sube arriba bordadora solucion costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"hilo de bobina sube arriba bordadora solucion\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "New brothread Hilo Bobina 60 wt"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1305,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-E",
+    "needleSize": "75/11 o 90/14",
+    "pointType": "Embroidery (Bordado) con ojo grande",
+    "fabricMatch": "Bordado a máquina con hilo superior 40 wt y canilla 60 wt / 90 wt"
+  },
+  "directAnswer": "Cuando el hilo blanco de la canilla sube a la cara superior del bordado significa que la tensión superior es demasiado alta respecto a la de la bobina, que el hilo superior está enganchado en el carrete o en los discos, o que la canilla está mal colocada o tiene un grosor incorrecto. La solución empieza por re-enhebrar arriba con el prensatelas levantado, verificar que usas hilo de bobina fino (60 wt o 90 wt) y bajar la tensión superior entre 1 y 2 puntos.",
+  "recommendedProduct": {
+    "badge": "Hilo de canilla calibrado",
+    "title": "New brothread Hilo de Bobina para Bordar 60 wt / 90 wt",
+    "subtitle": "Hilo fino de poliéster filamento continuo calibrado para mantener la tensión equilibrada en bordadoras",
+    "features": [
+      "Grosor fino 60 wt (o 90 wt según modelo Brother/Janome) diseñado para no abultar el revés",
+      "Filamento uniforme libre de pelusa que no obstruye la caja de bobina",
+      "Compatible con canillas prebobinadas o devanado doméstico en bordadoras"
+    ],
+    "queryES": "New brothread hilo bobina bordado 60 wt",
+    "queryUS": "New brothread embroidery bobbin thread 60wt",
+    "ctaLabel": "Ver New brothread 60 wt en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Cómo debe verse un bordado bien equilibrado por el revés (la regla del tercio)",
+      "level": 2,
+      "paragraphs": [
+        "En costura normal buscamos que el cruce entre el hilo superior y el inferior quede oculto justo en el centro de la tela. En el bordado a máquina la lógica es deliberadamente distinta: queremos que el hilo de color superior envuelva ligeramente los bordes de la puntada y se asome por el revés, de modo que nunca pueda verse ni un punto blanco en la cara buena del diseño.",
+        "La prueba profesional para saber si tu bordadora está bien calibrada consiste en darle la vuelta a una columna de satén (por ejemplo, el palo de una letra): por el revés debes ver un tercio de hilo superior de color a la izquierda, un tercio de hilo blanco de canilla en el centro y otro tercio de hilo de color a la derecha. Si por detrás ves una línea blanca ancha y por delante asoman puntitos blancos, el hilo inferior está ganando la batalla de tensiones."
+      ]
+    },
+    {
+      "heading": "Las 5 causas reales por las que sube el hilo blanco de canilla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ningún tornillo oculto del portabobinas, revisa las causas físicas que multiplican la tensión arriba o anulan la tensión abajo. En la inmensa mayoría de talleres domésticos, el problema no es una avería electrónica de la bordadora sino un detalle de enhebrado o consumible.",
+        "Una simple mota de pelusa atrapada bajo la chapita metálica de tensión del canillero abre ese muelle una fracción de milímetro, dejando el hilo blanco completamente suelto y permitiendo que el hilo superior tire de él hacia la superficie en cada puntada."
+      ],
+      "bullets": [
+        "1. Enhebrado superior con el prensatelas bajado: los discos están cerrados, el hilo queda por fuera o atrapado mal y genera tirones bruscos.",
+        "2. Hilo enganchado en el carrete o red: el hilo superior se enreda en la base del cono o en el tope plástico, disparando la tensión de golpe.",
+        "3. Pelusa o trozo de hilo en el muelle de la caja de bobina: anula por completo la retención del hilo inferior.",
+        "4. Canilla mal insertada o colocada al revés: si el hilo de la bobina no entra en la ranura guía del canillero, sale sin ninguna tensión.",
+        "5. Uso de hilo de bobina inadecuado: un hilo grueso No. 100 normal o de algodón en la canilla no desliza igual que el hilo fino de bordado 60 wt / 90 wt."
+      ]
+    },
+    {
+      "heading": "Protocolo paso a paso para solucionar el problema en cinco minutos",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden exacto cada vez que veas puntos blancos en el derecho del bordado, haciendo una prueba de la letra 'H' o 'I' en un retal estabilizado antes de volver a tu prenda:",
+        "En máquinas computarizadas como Brother, Janome o Bernette, recuerda que las bordadoras suelen llevar una tensión superior estándar de fábrica alrededor de 4,0 (o 2,8-3,5 en modelos específicos para bordado). Si estás usando hilo metalizado o un hilo de poliéster 40 wt algo más rígido, bajar la tensión superior de 4,0 a 2,5 o 3,0 suele devolver inmediatamente el equilibrio al tercio central."
+      ],
+      "callout": {
+        "label": "Precaución con el tornillo del canillero",
+        "text": "Si tu bordadora tiene un portabobinas exclusivo para bordado (a menudo marcado con un punto verde o rosa), NO gires el tornillo pequeño de tensión sin marcar antes su posición original con un rotulador permanente. Un octavo de vuelta ya cambia muchísimo la tensión."
+      }
+    },
+    {
+      "heading": "Tabla de diagnóstico rápido según dónde aparece el hilo blanco",
+      "level": 2,
+      "paragraphs": [
+        "Observar el patrón que dibuja el hilo de canilla sobre el derecho del bordado te dice exactamente dónde está el fallo:"
+      ],
+      "table": {
+        "caption": "Diagnóstico visual del problema de hilo de canilla en bordado a máquina",
+        "headers": [
+          "Síntoma en el derecho",
+          "Causa más probable",
+          "Solución inmediata",
+          "Ajuste preventivo"
+        ],
+        "rows": [
+          [
+            "Puntos blancos continuos en todo el satén",
+            "Tensión superior muy alta o canillero sin tensión",
+            "Re-enhebrar arriba + limpiar muelle de bobina",
+            "Bajar tensión superior 1 punto"
+          ],
+          [
+            "Hilo blanco solo en un tramo aislado",
+            "El hilo superior se enganchó en el carrete",
+            "Usar red de hilo o tope adecuado al carrete",
+            "Colocar soporte vertical de cono"
+          ],
+          [
+            "Hilo blanco solo en puntadas muy pequeñas",
+            "Aguja desgastada o ojo pequeño para hilo 40 wt",
+            "Cambiar a aguja Embroidery 75/11 nueva",
+            "Revisar densidad del diseño"
+          ],
+          [
+            "Bucles blancos sueltos arriba y enredos abajo",
+            "Canilla puesta al revés o sin pasar por guía",
+            "Sacar bobina y colocar girando en sentido correcto",
+            "Usar bobina prebobinada o 60 wt / 90 wt"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La importancia de la aguja de bordado (130/705 H-E) y el estabilizador",
+      "level": 2,
+      "paragraphs": [
+        "Aunque parezca secundario, una aguja Universal normal provoca subidas de hilo de canilla en bordados densos. La aguja específica de bordado (sistema 130/705 H-E) cuenta con un ojo más ancho y una ranura protectora para que el hilo brillante de rayón o poliéster 40 wt deslice sin rozamiento; cuando una aguja tiene el ojo demasiado justo, frena el hilo superior al subir y acaba arrastrando el hilo blanco hacia arriba.",
+        "Por último, asegúrate de tensar bien el bastidor con el estabilizador adecuado (recortable o cut-away para prendas elásticas y camisetas, desgarrable o tear-away para telas planas firmes). Si la tela hace efecto tambor flojo y rebota con cada golpe de aguja, el lazo de hilo no se forma a la altura correcta y las tensiones se descompensan por completo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué grosor de hilo de bobina es mejor para bordar: 60 wt o 90 wt?",
+      "answer": "Depende de la marca de tu bordadora. Muchas Brother de gama doméstica vienen calibradas de fábrica para hilo de bobina ultrafino 90 wt (o 60 wt si usas la caja de bobina estándar), mientras que Janome, Bernina y máquinas multiaguja suelen trabajar excelente con 60 wt. Consulta el manual de tu modelo."
+    },
+    {
+      "question": "¿Puedo usar hilo normal de coser en la canilla para que no se vea el blanco?",
+      "answer": "Solo de forma muy puntual si el diseño es igual por ambas caras (como un parche o una toalla vista por detrás). En bordados normales no conviene porque el hilo estándar No. 100 es más grueso, abulta mucho el revés, se acaba mucho antes y altera la tensión calibrada de la bordadora."
+    },
+    {
+      "question": "¿Por qué me sube el hilo de bobina solo cuando uso hilo metálico?",
+      "answer": "El hilo metálico es más rígido, áspero y tiende a retorcerse al salir del carrete, generando mucha más fricción arriba. Para solucionarlo, usa aguja Metallic 80/12 o Topstitch 90/14, pon una red sobre el carrete, baja la velocidad de la bordadora al mínimo y reduce la tensión superior entre 1 y 2 puntos."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar la zona de la canilla en una bordadora?",
+      "answer": "Conviene retirar la placa de aguja y limpiar con un pincel seco (nunca soplar con la boca ni usar aire comprimido que empuje la pelusa hacia dentro) después de cada 3 o 4 proyectos grandes de bordado, o cada vez que cambies de tipo de estabilizador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

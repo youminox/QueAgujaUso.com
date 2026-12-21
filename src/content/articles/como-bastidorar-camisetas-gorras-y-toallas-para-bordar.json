@@ -1,0 +1,167 @@
+{
+  "id": 115,
+  "slug": "como-bastidorar-camisetas-gorras-y-toallas-para-bordar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "remalladoras-y-bordadoras",
+  "title": "Cómo Bastidorar Camisetas, Gorras y Toallas sin Deformar el Tejido",
+  "metaDescription": "Guía práctica sobre como poner tela en bastidor bordadora maquina: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como poner tela en bastidor bordadora maquina",
+  "secondaryKeywords": [
+    "como poner tela en bastidor bordadora maquina guia",
+    "como poner tela en bastidor bordadora maquina paso a paso",
+    "como poner tela en bastidor bordadora maquina costura",
+    "remalladoras y bordadoras consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como poner tela en bastidor bordadora maquina\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Madeira Avalon Hidrosoluble"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Bastidores planos / Flotado",
+    "needleSize": "75/11 Bordado o Ballpoint",
+    "pointType": "Sujeción sin tensión de estiramiento",
+    "fabricMatch": "Camisetas de punto, gorras y toallas de rizo"
+  },
+  "directAnswer": "Para bastidorar camisetas, toallas y gorras sin deformar el tejido ni dejar marcas permanentes de aro, utiliza la técnica de flotado: coloca únicamente el estabilizador tenso dentro del bastidor (adhesivo o con spray temporal textil) y adhiere la prenda encima completamente plana sin estirarla. En camisetas elásticas usa siempre Cut-Away termoadhesivo detrás, y en toallas añade film hidrosoluble arriba.",
+  "recommendedProduct": {
+    "badge": "Acabado limpio en rizo",
+    "title": "Film Hidrosoluble Madeira Avalon (Rollo 30 cm x 10 m)",
+    "subtitle": "Lámina transparente superior que evita que las puntadas del bordado se hundan en toallas, terciopelo y polos",
+    "features": [
+      "Se coloca directamente sobre la toalla o prenda de pelo sin necesidad de bastidorar",
+      "Se retira fácilmente rasgando el borde y disolviendo restos con agua tibia",
+      "Mantiene nítidos los contornos pequeños, letras y rellenos densos"
+    ],
+    "queryES": "Madeira Avalon film hidrosoluble bordado",
+    "queryUS": "Madeira Avalon water soluble topping stabilizer",
+    "ctaLabel": "Ver Madeira Avalon en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "El error clásico al cerrar el bastidor en una bordadora doméstica",
+      "level": 2,
+      "paragraphs": [
+        "Quien se inicia en el bordado a máquina suele intentar meter cualquier prenda entera entre el aro interior y el aro exterior del bastidor, apretando el tornillo hasta dejar la tela tensa como un tambor. En tela plana de algodón eso puede funcionar, pero en camisetas de punto o sudaderas estira las fibras de forma desigual; al sacar la prenda del bastidor, el tejido recupera su forma y el bordado queda arrugado.",
+        "Además, en prendas gruesas como toallas de rizo de 500 gramos o chaquetas acolchadas, forzar el aro interior puede doblar los enganches plásticos del bastidor o dejar un cerco brillante permanente (hoop burn) imposible de quitar con la plancha."
+      ]
+    },
+    {
+      "heading": "Cómo bastidorar camisetas en el pecho sin torcer el diseño",
+      "level": 2,
+      "paragraphs": [
+        "Para bordar un logotipo en el pecho izquierdo o en el centro de una camiseta, la preparación previa sobre la mesa es más importante que el propio bordado. Marca siempre una cruz con tiza o hilván alineada con la columna vertical de la tela (el hilo recto del punto), nunca guiándote solo por la costura del cuello que a veces viene ligeramente girada de fábrica.",
+        "Sigue esta secuencia limpia:"
+      ],
+      "bullets": [
+        "Plancha un cuadrado de estabilizador Cut-Away ligero o medio (termoadhesivo) en el revés de la zona del pecho.",
+        "Introduce el estabilizador junto con la camiseta en el bastidor dejando la cruz centrada con las muescas de la plantilla acrílica, sin tirar de la tela hacia los lados.",
+        "Si la camiseta es muy elástica o pequeña (talla infantil), bastidora solo el estabilizador y fija la camiseta encima con adhesivo temporal textil (técnica de flotado) más un hilván perimetral en la propia máquina."
+      ]
+    },
+    {
+      "heading": "Tabla técnica de bastidorado según prenda",
+      "level": 2,
+      "paragraphs": [
+        "Cada tipo de prenda exige un método de sujeción y una combinación de estabilizadores distinta para que el brazo de la bordadora se mueva libremente sin enganchar el resto de la pieza.",
+        "Consulta esta tabla de referencia antes de preparar tu próximo trabajo:"
+      ],
+      "table": {
+        "caption": "Método de bastidorado y estabilizador según tipo de prenda",
+        "headers": [
+          "Prenda",
+          "Método recomendado",
+          "Estabilizador inferior",
+          "Estabilizador superior / extra"
+        ],
+        "rows": [
+          [
+            "Camiseta de punto / Polo",
+            "Bastidorado suave o flotado",
+            "Cut-Away termoadhesivo o PolyMesh",
+            "Hilván de bastidor si va flotada"
+          ],
+          [
+            "Toalla de rizo gruesa",
+            "Flotado (nunca forzar aro)",
+            "Tear-Away adhesivo o con spray",
+            "Film hidrosoluble (Avalon) arriba"
+          ],
+          [
+            "Gorra armada (visera curva)",
+            "Flotado en bastidor plano o de gorras",
+            "Tear-Away rígido (2 capas) o adhesivo",
+            "Pinzas laterales + diseño bajo (máx. 5 cm)"
+          ],
+          [
+            "Sudadera de felpa",
+            "Bastidorado con margen amplio",
+            "Cut-Away peso medio (70-80 g)",
+            "Film hidrosoluble si la felpa es muy cardada"
+          ],
+          [
+            "Mochila o bolsillo cosido",
+            "Flotado sobre adhesivo",
+            "Tear-Away Sticky adhesivo",
+            "Alfileres fuera de la zona de bordado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Trucos reales para bordar toallas y gorras en máquina doméstica",
+      "level": 2,
+      "paragraphs": [
+        "En toallas de rizo, el flotado evita aplastar los bucles de algodón con el aro. Coloca un estabilizador Tear-Away adhesivo (o Tear-Away normal rociado con spray adhesivo temporal) bien tenso en el bastidor. Apoya la toalla encima presionando con la palma de la mano, coloca una lámina de film hidrosoluble Madeira Avalon cubriendo la zona del bordado y activa la puntada de hilván (basting stitch) de tu máquina para inmovilizar el conjunto.",
+        "Para gorras en una bordadora plana de una aguja (sin bastidor cilíndrico profesional), aplana la corona frontal de la gorra sacando hacia atrás la banda interior del sudor y fijándola con cinta de carrocero. Bastidora dos capas de Tear-Away adhesivo, centra la costura frontal de la gorra sobre la línea central, sujeta los laterales del ala con pinzas de costura fuera del recorrido del brazo y utiliza aguja de titanio 90/14."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Antes de pulsar el botón de inicio en cualquier prenda cerrada (camiseta, bolsa o toalla doblada), mete la mano por debajo del bastidor y comprueba que no ha quedado atrapada la espalda de la camiseta ni una manga debajo de la placa de aguja."
+      }
+    },
+    {
+      "heading": "Cómo quitar las marcas del bastidor (hoop burn) si aparecen",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez te queda un aro marcado sobre algodón oscuro, lino o terciopelo tras retirar el bastidor, no apoyes la plancha directamente con fuerza porque podrías fijar el brillo de forma permanente. Pulveriza un poco de agua tibia mezclada con una gota mínima de vapor desde unos centímetros de distancia y cepilla suavemente la fibra con un cepillo de ropa blando o los dedos.",
+        "Para evitarlo de raíz en tejidos delicados como terciopelo, seda o polipiel, envuelve siempre el aro interior del bastidor con cinta de algodón o bies fino (bias wrap) para amortiguar la presión, o recurre directamente al flotado sobre estabilizador adhesivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué spray adhesivo temporal es seguro para bordar a máquina?",
+      "answer": "Utiliza únicamente sprays adhesivos temporales formulados para costura y acolchado (como Odif 505 o KK100), aplicados en capa fina fuera de la máquina sobre el estabilizador, nunca dentro del bastidor puesto en el brazo, para no ensuciar la aguja ni los sensores."
+    },
+    {
+      "question": "¿A qué altura se coloca un bordado en el pecho izquierdo de una camiseta?",
+      "answer": "Como referencia estándar de taller en talla adulta M/L, el centro del diseño suele situarse entre 18 y 21 cm por debajo de la costura del hombro y entre 8 y 10 cm hacia el lado desde la línea central vertical de la prenda."
+    },
+    {
+      "question": "¿Se puede bordar una gorra rígida en una bordadora doméstica plana?",
+      "answer": "Sí, en gorras de corona blanda o semicurva usando la técnica de flotado con estabilizador adhesivo fuerte, limitando la altura del diseño a unos 4,5 o 5 cm y evitando bordar justo sobre una costura central muy gruesa si tu máquina no tiene suficiente paso."
+    },
+    {
+      "question": "¿Por qué se arruga la camiseta alrededor del bordado después de lavarla?",
+      "answer": "Ocurre por dos causas: o bien se estiró la camiseta dentro del bastidor al colocarla, o bien se utilizó estabilizador arrancable (Tear-Away) en lugar de recortable (Cut-Away), dejando el punto sin soporte permanente tras el lavado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-remalladoras-overlock-domesticas",
+    "mejores-maquinas-de-bordar-computarizadas-casa-y-negocio",
+    "como-funciona-transporte-diferencial-remalladora-overlock",
+    "como-enhebrar-remalladora-overlock-4-hilos-orden-exacto"
+  ]
+}

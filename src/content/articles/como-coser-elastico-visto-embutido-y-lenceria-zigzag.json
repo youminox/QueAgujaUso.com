@@ -1,0 +1,160 @@
+{
+  "id": 237,
+  "slug": "como-coser-elastico-visto-embutido-y-lenceria-zigzag",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patronaje-entretelas-y-kits",
+  "title": "Cómo Coser Elástico en Cinturillas y Lencería con Zigzag 3 Pasos",
+  "metaDescription": "Guía práctica sobre como coser elastico en ropa maquina de coser: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como coser elastico en ropa maquina de coser",
+  "secondaryKeywords": [
+    "como coser elastico en ropa maquina de coser guia",
+    "como coser elastico en ropa maquina de coser paso a paso",
+    "como coser elastico en ropa maquina de coser costura",
+    "patronaje entretelas y kits consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como coser elastico en ropa maquina de coser\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Schmetz Stretch 75/11"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "130/705 H-S (Stretch)",
+    "needleSize": "75/11 o 90/14",
+    "pointType": "Stretch (banda amarilla)",
+    "fabricMatch": "Cinturillas, gomas de lencería, bañadores y bies elástico"
+  },
+  "directAnswer": "Para coser elástico visto, embutido o de lencería en máquina doméstica sin que salte puntadas ni se enrosque la cintura, usa una aguja Stretch 75/11 (banda amarilla) y selecciona la puntada zigzag de 3 pasos (o zigzag estándar ancho 3-4 mm, largo 2-2,5 mm). Divide tanto el elástico como la prenda en cuatro cuartos iguales con alfileres y estira únicamente el tramo entre alfileres mientras acompañas la tela con ambas manos.",
+  "recommendedProduct": {
+    "badge": "Aguja antissaltos",
+    "title": "Agujas Schmetz Stretch 75/11 (Banda Amarilla)",
+    "subtitle": "Aguja específica con rebaje profundo para perforar gomas elásticas y licra sin saltar puntadas",
+    "features": [
+      "Evita los huecos sin coser típicos al atravesar elásticos con núcleo de goma",
+      "Punta de bola media que protege la tela de punto y encaje de lencería",
+      "Compatible con todas las máquinas domésticas de talón plano"
+    ],
+    "queryES": "Schmetz Stretch 75 11 agujas maquina coser",
+    "queryUS": "Schmetz Stretch needles 75/11",
+    "ctaLabel": "Ver Schmetz Stretch en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué el zigzag de 3 pasos es superior al zigzag normal en elásticos",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las máquinas domésticas (incluidas las mecánicas básicas de 12 o 23 puntadas) incorporan un símbolo formado por una línea en zigzag dibujada con tres puntaditas por cada diagonal: es el zigzag múltiple o zigzag de 3 pasos. A diferencia del zigzag clásico de una sola zancada —que tiende a crear un túnel o cordón en el centro de las telas finas—, el zigzag de 3 pasos avanza dando tres puntadas cortas hacia arriba y tres hacia abajo.",
+        "Esa geometría reparte la tensión sobre una superficie más plana, evita que los bordes del elástico de lencería se doblen hacia dentro y ofrece mucha mayor elasticidad y resistencia al estiramiento continuo sin partir el hilo."
+      ],
+      "callout": {
+        "label": "Aguja Stretch obligatoria",
+        "text": "Las gomas elásticas contienen filamentos internos de látex o elastano que agarran la aguja. Si ves que la máquina salta puntadas sobre la goma, cambia inmediatamente a una aguja Schmetz Stretch 75/11 o 90/14."
+      }
+    },
+    {
+      "heading": "Método de los 4 cuartos para repartir el frunce de forma uniforme",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al coser una cintura elástica es ir estirando la goma «a ojo» conforme avanza la máquina: invariablemente queda una mitad de la falda o pantalón muy fruncida y la otra casi lisa. Para que el reparto sea profesional sigue siempre el método de los cuartos:"
+      ],
+      "bullets": [
+        "Cierra el elástico en círculo solapando 1,5 cm los extremos y asegúralo con una costura en rectángulo o zigzag tupido.",
+        "Dobla el círculo de elástico por la mitad y marca los dos extremos con alfileres; vuelve a doblar haciendo coincidir esos alfileres para marcar los otros dos cuartos (4 puntos iguales).",
+        "Haz exactamente lo mismo en la cintura de la prenda (4 marcas a igual distancia).",
+        "Enfrenta cada alfiler del elástico con su alfiler correspondiente en la tela y cose estirando solo el tramo entre un alfiler y el siguiente hasta que la goma iguale el largo de la tela."
+      ]
+    },
+    {
+      "heading": "Tabla de ajustes según el tipo de aplicación (visto, embutido o lencería)",
+      "level": 2,
+      "paragraphs": [
+        "Cada técnica de elástico requiere un ajuste distinto de puntada y colocación. Consulta esta guía rápida antes de empezar:"
+      ],
+      "table": {
+        "caption": "Configuración de puntada y aguja según el tipo de elástico",
+        "headers": [
+          "Técnica de elástico",
+          "Puntada recomendada",
+          "Ancho / Largo",
+          "Aguja sugerida"
+        ],
+        "rows": [
+          [
+            "Elástico visto en cintura (deporte / falda)",
+            "Zigzag de 3 pasos o zigzag estándar",
+            "Ancho 4 mm / Largo 2 - 2,5 mm",
+            "Stretch 75/11 o 90/14"
+          ],
+          [
+            "Elástico de lencería con puntilla (picot)",
+            "Zigzag de 3 pasos (o zigzag estrecho)",
+            "Ancho 3,5 mm / Largo 2 mm",
+            "Stretch 75/11"
+          ],
+          [
+            "Elástico embutido (en jareta / túnel)",
+            "Puntada recta en la jareta + pespunte central",
+            "Largo 2,5 - 3 mm (recta estirada)",
+            "Universal 80/12 o Stretch 75/11"
+          ],
+          [
+            "Bies elástico (FOE) doblado en bordes",
+            "Zigzag de 3 pasos o puntada rayo",
+            "Ancho 3 - 4 mm / Largo 2,5 mm",
+            "Stretch 75/11"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo coser sin que la goma se retuerza dentro de la cintura (jareta)",
+      "level": 2,
+      "paragraphs": [
+        "En pantalones de pijama, faldas y ropa infantil donde el elástico va escondido dentro de un túnel de tela (jareta), el mayor fastidio llega tras el primer lavado: la goma da la vuelta sobre sí misma dentro del túnel y resulta incómoda.",
+        "Para impedir que se gire para siempre, una vez metido el elástico en la jareta y cerrado el orificio de entrada, reparte el frunce por igual, estira al máximo la cintura en dos tramos y pasa un pespunte vertical corto justo encima de las costuras laterales (uniendo tela y goma) o un pespunte circular continuo por todo el centro de la cintura mientras mantienes el elástico estirado."
+      ]
+    },
+    {
+      "heading": "Cómo sujetar el elástico al coser sin dañar los dientes ni la aguja",
+      "level": 2,
+      "paragraphs": [
+        "Al estirar un elástico bajo el prensatelas, nunca tires únicamente desde atrás porque doblarás la aguja contra la placa metálica. La técnica correcta consiste en sujetar la goma por delante del prensatelas con la mano derecha y por detrás del prensatelas con la mano izquierda, aplicando la misma tensión en ambas manos para que el conjunto fluya paralelo a los dientes de arrastre.",
+        "Además, coloca una aguja en la tela y bájala antes de empezar a estirar: tener la aguja clavada hace de ancla y te permite estirar el tramo siguiente con total control."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me rompe el hilo al ponerme un pantalón con elástico?",
+      "answer": "Porque se cosió con puntada recta normal en lugar de zigzag o puntada elástica. El hilo de poliéster no estira por sí solo; necesita una puntada en zigzag (o zigzag de 3 pasos) que aporte reserva de hilo para acompañar el estiramiento."
+    },
+    {
+      "question": "¿Qué hago si el elástico de lencería se estira demasiado y queda ondulado?",
+      "answer": "Reduce la tensión con la que estiras la goma entre alfileres (en lencería suele bastar un 5-10 % de reducción respecto al contorno) y baja ligeramente la presión del prensatelas si tu máquina tiene ese dial."
+    },
+    {
+      "question": "¿Puedo usar hilo normal en la canilla o necesito hilo elástico?",
+      "answer": "Para coser gomas planas vistas o embutidas debes usar hilo de poliéster normal (como Gütermann Coselotodo) tanto arriba como en la canilla. El hilo elástico de goma en la canilla se usa solo para hacer nido de abeja (fruncido decorativo) sin goma plana."
+    },
+    {
+      "question": "¿Qué pasa si mi máquina básica no tiene zigzag de 3 pasos?",
+      "answer": "Puedes usar el zigzag estándar regulado a un ancho medio (3 a 3,5 mm) y un largo de 2 a 2,5 mm junto con una aguja Stretch 75/11. Cumplirá la misma función elástica con total fiabilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "prym-vario-creative-tool-alicates-snaps-ojales-analisis",
+    "mejores-kits-de-costura-completos-casa-y-principiantes",
+    "como-pegar-fusionar-entretela-termoadhesiva-sin-burbujas",
+    "que-entretela-elegir-para-cuellos-blusas-y-bolsos"
+  ]
+}

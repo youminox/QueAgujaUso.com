@@ -1,0 +1,160 @@
+{
+  "id": 233,
+  "slug": "como-cuadrar-rayas-y-cuadros-al-cortar-tela-doblada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tijeras-y-corte-textil",
+  "title": "Cómo Cortar Tela a Cuadros y Rayas para que Casen en las Costuras",
+  "metaDescription": "Guía práctica sobre como casar cuadros y rayas al cortar tela: ajustes exactos de aguja, puntada y tensión paso a paso con tabla técnica y soluciones.",
+  "primaryKeyword": "como casar cuadros y rayas al cortar tela",
+  "secondaryKeywords": [
+    "como casar cuadros y rayas al cortar tela guia",
+    "como casar cuadros y rayas al cortar tela paso a paso",
+    "como casar cuadros y rayas al cortar tela costura",
+    "tijeras y corte textil consejos"
+  ],
+  "searchIntentSummary": "Intención educativa/técnica centrada en \"como casar cuadros y rayas al cortar tela\" para aficionados y talleres de costura.",
+  "amazonBrandsModels": [
+    "Clover Wonder Clips"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "needleBadge": {
+    "systemCode": "Corte en capa única (Single Layer)",
+    "needleSize": "80/12 (Universal) + Doble arrastre",
+    "pointType": "Tijera sastre / Cúter rotativo",
+    "fabricMatch": "Tartán, vichy, pata de gallo, rayas diplomáticas y franela"
+  },
+  "directAnswer": "El secreto para que los cuadros y rayas casen al milímetro en las costuras es NO cortar la tela doblada por la mitad: extiende el tejido en una sola capa (cara arriba) y corta primero un lado del patrón, luego úsalo como espejo alineando exactamente la línea de costura (no el borde exterior del margen) sobre la raya o cuadro idéntico. Al coser, hilvana o usa prensatelas de doble arrastre.",
+  "recommendedProduct": {
+    "badge": "Sujeción sin desplazamiento",
+    "title": "Pinzas Clover Wonder Clips (Caja de 50 uds)",
+    "subtitle": "Pinzas planas de sujeción firme que fijan capas alineadas de cuadros y rayas sin deformar la tela como los alfileres",
+    "features": [
+      "Base plana con marcas de margen de 5, 7 y 10 mm para alinear bordes exactos",
+      "No crean ondas ni abultan entre las capas como los alfileres gruesos",
+      "Ideales para sujetar uniones de tartán, franela y sarga gruesa antes del doble arrastre"
+    ],
+    "queryES": "Clover Wonder Clips 50 pinzas costura",
+    "queryUS": "Clover Wonder Clips 50 pack",
+    "ctaLabel": "Ver Clover Wonder Clips en Amazon"
+  },
+  "sections": [
+    {
+      "heading": "Por qué cortar tela doblada arruina el casado de cuadros",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de telas a cuadros (como el tartán escocés, la franela leñadora o el cuadro vichy) vienen ligeramente torcidas en el rollo o sufren pequeñas distorsiones durante el teñido y planchado industrial. Si doblas la tela por la mitad orillo con orillo y cortas el delantero izquierdo y derecho a la vez, la capa de abajo casi nunca coincide exactamente con la de arriba.",
+        "Cuando luego coses el centro delantero de una camisa o la costura lateral de una falda, descubres que las líneas horizontales están desplazadas medio centímetro entre sí. Cortar en capa única —pieza por pieza— exige diez minutos extra sobre la mesa, pero garantiza que ambos lados nazcan exactamente del mismo punto del dibujo."
+      ],
+      "callout": {
+        "label": "Calcula tela extra al comprar",
+        "text": "Para prendas con cuadros medianos o grandes que deben casar en costados, mangas y tapetas, compra entre un 15 % y un 25 % más de tejido respecto a lo que pide el patrón para tela lisa."
+      }
+    },
+    {
+      "heading": "Método paso a paso para cortar y alinear en capa única",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, marca en tus patrones de papel dónde está la línea real de costura (no solo el borde del margen de 1 o 1,5 cm) y traza una línea de referencia horizontal a la altura de la sisa o la cintura. Después sigue este proceso:"
+      ],
+      "bullets": [
+        "Extiende la tela abierta en una sola capa sobre la mesa de corte con el derecho hacia arriba.",
+        "Coloca la pieza izquierda del patrón alineando la línea de cintura/sisa con una raya horizontal dominante del cuadro y marca los piquetes exactos donde cruzan los cuadros en el borde.",
+        "Corta esa primera pieza y dale la vuelta al patrón de papel (si la pieza es simétrica) para cortar la pareja derecha: alinea la línea de costura del papel exactamente sobre la misma raya horizontal y vertical equivalente.",
+        "Para casar mangas con el cuerpo, alinea el piquete delantero de la manga con el cuadro correspondiente en la sisa del delantero."
+      ]
+    },
+    {
+      "heading": "Tabla guía según el tipo de diseño: simétrico vs. asimétrico",
+      "level": 2,
+      "paragraphs": [
+        "No todos los cuadros se comportan igual. Algunos tartanes tienen un diseño asimétrico donde el orden de colores cambia de izquierda a derecha o de arriba abajo. Consulta esta tabla antes de colocar tus patrones:"
+      ],
+      "table": {
+        "caption": "Estrategia de corte según el tipo de rayas o cuadros",
+        "headers": [
+          "Tipo de estampado",
+          "Dirección de las piezas",
+          "Dónde es crítico casar",
+          "Nivel de dificultad"
+        ],
+        "rows": [
+          [
+            "Rayas verticales uniformes",
+            "Alinear línea de centro con centro de raya",
+            "Centro delantero, tapeta y canesú",
+            "Medio"
+          ],
+          [
+            "Rayas horizontales (estilo marinero)",
+            "Mismo nivel exacto en línea de sisa y cintura",
+            "Costuras laterales y unión de mangas",
+            "Medio-Alto"
+          ],
+          [
+            "Cuadros simétricos (vichy, damero)",
+            "Simetría espejo desde el centro",
+            "Centro delantero, costados y bolsillos",
+            "Medio-Alto"
+          ],
+          [
+            "Tartán asimétrico (unidireccional)",
+            "Todas las piezas orientadas en la misma dirección",
+            "Costados, centro, mangas y cuellos",
+            "Alto (requiere más tela)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco para que las capas no resbalen al coser en la máquina",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si cortaste las dos piezas con precisión milimétrica, un prensatelas convencional empuja ligeramente la tela superior hacia delante respecto a la inferior mientras los dientes de abajo avanzan. Al llegar al final de una costura lateral de 60 cm, los cuadros pueden haberse desfasado 4 milímetros.",
+        "Para evitarlo tienes tres herramientas infalibles: hilvanar a mano con puntadas largas alineando raya con raya antes de ir a la máquina; usar cinta adhesiva hidrosoluble de doble cara (tipo Wonder Tape) en el margen de costura; o montar un prensatelas de doble arrastre (walking foot) para que ambas capas viajen sincronizadas."
+      ]
+    },
+    {
+      "heading": "Cómo colocar bolsillos de plastón invisibles sobre cuadros",
+      "level": 2,
+      "paragraphs": [
+        "En una camisa de franela o una chaqueta a cuadros, un bolsillo de plastón mal alineado salta a la vista al instante. Para que el bolsillo parezca fundirse con el delantero, apoya el patrón del bolsillo sobre la prenda ya cortada, alinea el papel con las rayas verticales y horizontales del delantero y calca un par de líneas del cuadro directamente sobre el papel de patrón.",
+        "Luego traslada ese patrón marcado a la tela sobrante haciendo coincidir esas líneas exactas, corta el bolsillo con sus márgenes y plánchalo sobre una plantilla de cartón antes de fijarlo con pinzas o hilván."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué debo alinear la línea de costura y no el borde del patrón?",
+      "answer": "Porque el margen de costura (1 o 1,5 cm) queda oculto por dentro al coser. Si alineas los bordes exteriores del papel, al coser a 1,5 cm hacia dentro las rayas quedarán desplazadas justo el doble del margen en las uniones."
+    },
+    {
+      "question": "¿Puedo casar cuadros en las pinzas del pecho o de la cintura?",
+      "answer": "En una pinza triangular, la tela se recoge en ángulo, por lo que es geométricamente imposible que tanto las líneas horizontales como las verticales sigan rectas a la vez. Se prioriza alinear la línea horizontal dominante a la altura de la pinza."
+    },
+    {
+      "question": "¿Qué hago si la tela a cuadros viene torcida de fábrica respecto al hilo?",
+      "answer": "En cuadros tejidos (yarn-dyed) manda siempre el dibujo del cuadro por encima del orillo doblado. Plancha bien con vapor intentando escuadrar suavemente el tejido y corta en capa única guiándote por las líneas reales del cuadro."
+    },
+    {
+      "question": "¿Sirven los alfileres normales para sujetar cuadros al coser?",
+      "answer": "Sí, si los clavas en vertical (paralelos a la costura) atravesando exactamente la misma línea en ambas capas, aunque el hilván o la cinta doble cara hidrosoluble evitan mucho mejor que la tela ceda bajo el prensatelas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tijeras-de-costura-y-sastre-profesionales",
+    "mejores-cuters-rotativos-patchwork-y-tela",
+    "como-colocar-patrones-hilo-recto-contrahilo-y-bies",
+    "como-cortar-telas-resbaladizas-seda-viscosa-y-gasa"
+  ]
+}
