@@ -27,6 +27,7 @@ export async function GET(
       { loc: `${SITE_URL}/`, lastmod: LAUNCH_DATE_ISO, changefreq: "daily", priority: "1.0" },
       { loc: `${SITE_URL}/selector/`, lastmod: LAUNCH_DATE_ISO, changefreq: "weekly", priority: "0.9" },
       { loc: `${SITE_URL}/guias/`, lastmod: LAUNCH_DATE_ISO, changefreq: "daily", priority: "0.8" },
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: LAUNCH_DATE_ISO, changefreq: "monthly", priority: "0.7" },
       { loc: `${SITE_URL}/sobre-nosotros/`, lastmod: LAUNCH_DATE_ISO, changefreq: "monthly", priority: "0.5" },
       { loc: `${SITE_URL}/contacto/`, lastmod: LAUNCH_DATE_ISO, changefreq: "monthly", priority: "0.4" },
       { loc: `${SITE_URL}/aviso-legal/`, lastmod: LAUNCH_DATE_ISO, changefreq: "yearly", priority: "0.3" },

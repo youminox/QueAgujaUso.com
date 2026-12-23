@@ -55,7 +55,14 @@ export default function Footer() {
       <div className="border-t border-white/10 py-5">
         <div className="wrap flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Titular: {LEGAL_OWNER.name} ({LEGAL_OWNER.address})
+            © {new Date().getFullYear()} {SITE_DOMAIN} · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#c89648]/70 underline-offset-4 hover:text-[#f4e2bc]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             Contacto:{" "}
