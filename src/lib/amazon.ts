@@ -20,6 +20,7 @@ export interface AmazonProductRecommendation extends AmazonLinkSpec {
 }
 
 const STORAGE_KEY = "qau_amazon_region";
+export const AMAZON_REGION_EVENT = "qau-amazon-region-change";
 
 /**
  * Generates an official Amazon Affiliate URL with automatic region support:
@@ -48,6 +49,13 @@ export function saveUserAmazonRegion(region: AmazonStoreRegion): void {
     localStorage.setItem(STORAGE_KEY, region);
   } catch {
     // ignore storage limits
+  }
+  try {
+    window.dispatchEvent(
+      new CustomEvent(AMAZON_REGION_EVENT, { detail: { region } })
+    );
+  } catch {
+    // ignore event dispatch errors
   }
 }
 

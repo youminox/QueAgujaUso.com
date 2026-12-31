@@ -3,6 +3,16 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import AmazonButton from "@/components/AmazonButton";
+import {
+  AMAZON_REGION_EVENT,
+  detectUserAmazonRegion,
+  type AmazonStoreRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  type AmazonLiveItem,
+} from "@/lib/amazon-creators-client";
 import { openChat, SELECT_FABRIC_EVENT } from "@/lib/chat-constants";
 import {
   computeNeedleRecommendation,
@@ -20,16 +30,30 @@ export default function NeedleSelectorTool() {
   const [threadId, setThreadId] = useState<ThreadCategoryId>("poly-standard");
   const [projectId, setProjectId] = useState<ProjectCategoryId>("general-garment");
   const [machineId, setMachineId] = useState<MachineCategoryId>("domestic");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveNeedle, setLiveNeedle] = useState<AmazonLiveItem | null>(null);
+  const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
     const handler = (ev: Event) => {
       const custom = ev as CustomEvent<{ fabricId?: string }>;
       if (custom?.detail?.fabricId) {
         setFabricId(custom.detail.fabricId);
       }
     };
+    const onRegionChange = (ev: Event) => {
+      const custom = ev as CustomEvent<{ region?: AmazonStoreRegion }>;
+      if (custom?.detail?.region === "ES" || custom?.detail?.region === "US") {
+        setRegion(custom.detail.region);
+      }
+    };
     window.addEventListener(SELECT_FABRIC_EVENT, handler);
-    return () => window.removeEventListener(SELECT_FABRIC_EVENT, handler);
+    window.addEventListener(AMAZON_REGION_EVENT, onRegionChange);
+    return () => {
+      window.removeEventListener(SELECT_FABRIC_EVENT, handler);
+      window.removeEventListener(AMAZON_REGION_EVENT, onRegionChange);
+    };
   }, []);
 
   const result = useMemo(
@@ -37,7 +61,38 @@ export default function NeedleSelectorTool() {
     [fabricId, threadId, projectId, machineId]
   );
 
+  useEffect(() => {
+    setLiveNeedle(null);
+    setImgError(false);
+    if (region !== "ES" || !result.amazonQueryES) return;
+    let cancelled = false;
+
+    const timer = window.setTimeout(async () => {
+      const res = await fetchAmazonBundle({
+        searchQueries: [result.amazonQueryES],
+      });
+      if (cancelled || !res.live) return;
+      const hits = res.searches[result.amazonQueryES] || [];
+      const best = hits.find((x) => x.in_stock) || hits[0] || null;
+      if (best) setLiveNeedle(best);
+    }, 180);
+
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, [region, result.amazonQueryES]);
+
   const selectedMachine = MACHINE_OPTIONS.find((m) => m.id === machineId) || MACHINE_OPTIONS[0];
+  const isESLive = region === "ES" && Boolean(liveNeedle);
+  const liveImage =
+    isESLive && !imgError
+      ? liveNeedle?.image_medium_url || liveNeedle?.image_large_url || null
+      : null;
+  const fetchedLabel =
+    isESLive && liveNeedle?.price_display
+      ? formatAmazonFetchedAt(liveNeedle.fetched_at)
+      : null;
 
   return (
     <section id="selector" className="wrap scroll-mt-24 py-12 sm:py-16">
@@ -207,13 +262,76 @@ export default function NeedleSelectorTool() {
               <p className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
                 Compra el blíster exacto en Amazon:
               </p>
+
+              {/* Optional live ES preview strip — Strict Hybrid Mode (never shown in US or live:false) */}
+              {isESLive && liveNeedle && (
+                <div className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/5 p-2.5">
+                  {liveImage && (
+                    <div className="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-white p-1.5 flex items-center justify-center">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={liveImage}
+                        alt={liveNeedle.title || result.amazonTitle}
+                        loading="lazy"
+                        onError={() => setImgError(true)}
+                        className="h-full w-full object-contain"
+                      />
+                    </div>
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-xs font-bold text-white">
+                      {liveNeedle.title || result.amazonTitle}
+                    </p>
+                    {liveNeedle.price_display && (
+                      <div className="mt-1 flex flex-wrap items-baseline gap-2">
+                        <span className="font-display text-sm font-extrabold text-[#f4e2bc]">
+                          {liveNeedle.price_display}
+                        </span>
+                        {liveNeedle.list_price_display &&
+                          liveNeedle.list_price_display !== liveNeedle.price_display && (
+                            <span className="font-mono text-[10px] text-slate-400 line-through">
+                              {liveNeedle.list_price_display}
+                            </span>
+                          )}
+                        {typeof liveNeedle.savings_percentage === "number" &&
+                          liveNeedle.savings_percentage > 0 && (
+                            <span className="rounded bg-emerald-600 px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">
+                              -{liveNeedle.savings_percentage}%
+                            </span>
+                          )}
+                        {liveNeedle.in_stock && !liveNeedle.is_out_of_stock && (
+                          <span className="font-mono text-[10px] text-emerald-300">
+                            ✓ En stock
+                          </span>
+                        )}
+                      </div>
+                    )}
+                    {liveNeedle.is_out_of_stock && (
+                      <p className="mt-1 font-mono text-[10px] text-amber-300">
+                        ⚠ Temporalmente sin stock
+                      </p>
+                    )}
+                  </div>
+                </div>
+              )}
+
               <AmazonButton
                 spec={{ queryES: result.amazonQueryES, queryUS: result.amazonQueryUS }}
+                liveUrl={isESLive ? liveNeedle?.detail_page_url || null : null}
                 label={`Comprar ${result.amazonTitle}`}
                 variant="primary"
                 size="md"
                 showRegionToggle
+                regionOverride={region}
+                onRegionChange={setRegion}
               />
+
+              {fetchedLabel && (
+                <p className="font-mono text-[10px] text-slate-400">
+                  Precio en Amazon.es actualizado el {fetchedLabel} (hora de España), sujeto a cambios.
+                </p>
+              )}
+
               <div className="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs">
                 <Link
                   href="/agujas-costura/"

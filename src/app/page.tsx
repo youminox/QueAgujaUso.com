@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SartorialHero from "@/components/SartorialHero";
 import NeedleSelectorTool from "@/components/NeedleSelectorTool";
-import AmazonProductCard from "@/components/AmazonProductCard";
-import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedInformationalArticles,
   getFeaturedTransactionalArticlesWithImages,
@@ -319,9 +318,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. FEATURED INFORMATIONAL GUIDES + AMAZON STAR CARD */}
-      <section className="wrap space-y-10 pb-14 reveal">
-        <AmazonProductCard product={FEATURED_AMAZON_CATALOG["agujas-costura"]} />
+      {/* 7. LIVE AMAZON SHOWCASE + FEATURED INFORMATIONAL GUIDES */}
+      <section className="wrap space-y-12 pb-14 reveal">
+        <AmazonHomeShowcase />
 
         {featuredInfo.length > 0 && (
           <div>

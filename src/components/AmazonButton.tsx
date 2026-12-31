@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import {
+  AMAZON_REGION_EVENT,
   buildAmazonUrl,
   detectUserAmazonRegion,
   saveUserAmazonRegion,
@@ -16,6 +17,10 @@ interface AmazonButtonProps {
   size?: "sm" | "md" | "lg";
   className?: string;
   showRegionToggle?: boolean;
+  liveUrl?: string | null;
+  livePriceDisplay?: string | null;
+  regionOverride?: AmazonStoreRegion;
+  onRegionChange?: (region: AmazonStoreRegion) => void;
 }
 
 export default function AmazonButton({
@@ -25,15 +30,30 @@ export default function AmazonButton({
   size = "md",
   className = "",
   showRegionToggle = false,
+  liveUrl = null,
+  livePriceDisplay = null,
+  regionOverride,
+  onRegionChange,
 }: AmazonButtonProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [internalRegion, setInternalRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
+    setInternalRegion(detectUserAmazonRegion());
+    const handleRegionEvent = (ev: Event) => {
+      const custom = ev as CustomEvent<{ region?: AmazonStoreRegion }>;
+      if (custom?.detail?.region === "ES" || custom?.detail?.region === "US") {
+        setInternalRegion(custom.detail.region);
+      }
+    };
+    window.addEventListener(AMAZON_REGION_EVENT, handleRegionEvent);
+    return () => window.removeEventListener(AMAZON_REGION_EVENT, handleRegionEvent);
   }, []);
 
-  const href = buildAmazonUrl(spec, region);
+  const region = regionOverride || internalRegion;
+  const href =
+    region === "ES" && liveUrl ? liveUrl : buildAmazonUrl(spec, region);
   const storeName = region === "ES" ? "Amazon.es" : "Amazon.com";
+  const showLivePrice = region === "ES" && Boolean(livePriceDisplay);
 
   const base =
     "inline-flex items-center justify-center gap-2 rounded-xl font-display font-bold transition-transform duration-200 hover:-translate-y-0.5 active:translate-y-0";
@@ -51,8 +71,9 @@ export default function AmazonButton({
 
   const toggleRegion = () => {
     const next: AmazonStoreRegion = region === "ES" ? "US" : "ES";
-    setRegion(next);
+    setInternalRegion(next);
     saveUserAmazonRegion(next);
+    onRegionChange?.(next);
   };
 
   return (
@@ -63,7 +84,7 @@ export default function AmazonButton({
         rel="nofollow sponsored noopener noreferrer"
         className={`${base} ${sizes} ${variants}`}
       >
-        <span>{label}</span>
+        <span>{showLivePrice ? `${label} · ${livePriceDisplay}` : label}</span>
         <span className="rounded bg-black/10 px-1.5 py-0.5 font-mono text-[10px] font-semibold">
           {storeName}
         </span>
