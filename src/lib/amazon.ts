@@ -19,7 +19,7 @@ export interface AmazonProductRecommendation extends AmazonLinkSpec {
   ctaLabel: string;
 }
 
-const STORAGE_KEY = "qau_amazon_region";
+const STORAGE_KEY = "qau_amazon_region_v2";
 export const AMAZON_REGION_EVENT = "qau-amazon-region-change";
 
 /**
@@ -64,27 +64,14 @@ export function saveUserAmazonRegion(region: AmazonStoreRegion): void {
  * based on saved preference, browser timezone, and locale.
  */
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "ES";
-  }
+  if (typeof window === "undefined") return "ES";
   try {
-    const saved = localStorage.getItem(STORAGE_KEY);
+    const saved = window.localStorage.getItem(STORAGE_KEY);
     if (saved === "ES" || saved === "US") return saved;
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
   } catch {
-    return "ES";
+    // ignore storage errors
   }
+  return "ES";
 }
 
 export const FEATURED_AMAZON_CATALOG: Record<string, AmazonProductRecommendation> = {
